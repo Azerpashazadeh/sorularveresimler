@@ -1,0 +1,24 @@
+{
+    "sorular": [
+        {
+            "numara": 2,
+            "soru": "Общая длина вашего легкового автомобиля с прицепом составляет 8 метров. В каких ситуациях вам разрешено продолжать движение в показанной полосе?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.3.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.4.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.4.jpg"
+            ],
+            "feedback": {
+                "metin": "Вы занимаете правильную полосу в верхней правой и нижней правой ситуациях. В верхней левой ситуации вы едете в третьей (крайней левой) полосе автомагистрали, хотя при длине состава свыше 7 метров разрешается использовать только две крайние правые полосы. В нижней левой ситуации вы недостаточно держитесь правее: открыта полоса для движения в часы пик (spitsstrook), и вы обязаны двигаться по ней.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

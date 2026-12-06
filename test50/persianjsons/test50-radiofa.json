@@ -1,0 +1,670 @@
+{
+  "sorular": [
+    {
+      "numara": 1,
+      "soru": "آیا مجبور هستید در اینجا به چپ بپیچید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/1.jpg",
+      "cevaplar": [
+        "خیر. این یک مسیر انحرافی (جایگزین) است.",
+        "بله. تمام وسایل نقلیه باید در این جهت حرکت کنند.",
+        "خیر. این فقط برای وسایل نقلیه حامل مواد خطرناک اعمال می‌شود."
+      ],
+      "dogruCevap": "خیر. این یک مسیر انحرافی (جایگزین) است.",
+      "feedback": {
+        "metin": "این تابلو یک مسیر انحرافی (جایگزین) را به همراه شماره مسیر نشان می‌دهد. شما ملزم به انتخاب مسیر انحرافی نیستید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 2,
+      "soru": "آیا هنگام تغییر خط باید راهنما بزنید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/2.jpg",
+      "cevaplar": [
+        "بله، این کار همیشه الزامی است.",
+        "بله، در برخی موارد الزامی است.",
+        "خیر، این کار الزامی نیست."
+      ],
+      "dogruCevap": "بله، این کار همیشه الزامی است.",
+      "feedback": {
+        "metin": "تغییر خط یک مانور ویژه است که در آن باید به سایر ترافیک راه بدهید و بلافاصله پیش از تغییر خط، جهت حرکت مورد نظر خود را با راهنما اعلام کنید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 4,
+      "soru": "اگر هنگام رانندگی این چراغ روی داشبورد روشن شود، چه کاری باید انجام دهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/4.jpg",
+      "cevaplar": [
+        "یک نوبت سرویس در تعمیرگاه رزرو کنید.",
+        "فوراً در مکانی ایمن توقف کنید.",
+        "در اسرع وقت به تعمیرگاه بروید."
+      ],
+      "dogruCevap": "فوراً در مکانی ایمن توقف کنید.",
+      "feedback": {
+        "metin": "این چراغ درباره کم بودن روغن ترمز، فرسودگی لنت‌های ترمز، مشکل در سیستم ABS یا بالا بودن ترمز دستی هشدار می‌دهد. فوراً در مکانی ایمن توقف کنید. ابتدا ترمز دستی و سطح روغن ترمز را بررسی کنید. اگر این کار مشکل را برطرف نکرد، با امداد خودرو تماس بگیرید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 6,
+      "soru": "آیا مجاز هستید در اینجا مسافری پیاده کنید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/6.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "شما در منطقه‌ای هستید که پارک کردن در آن ممنوع است. شما مجاز هستید برای پیاده کردن مسافر در اینجا توقف کنید، زیرا این کار پارک محسوب نمی‌شود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 7,
+      "soru": "چه خطری در این مانور سبقت نهفته است؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/7.jpg",
+      "cevaplar": [
+        "دید شما برای سبقت گرفتن کافی نیست.",
+        "دوچرخه‌سوار ممکن است ناگهان به چپ بپیچد.",
+        "رانندگان از سمت راست ممکن است شما را به موقع نبینند."
+      ],
+      "dogruCevap": "دوچرخه‌سوار ممکن است ناگهان به چپ بپیچد.",
+      "feedback": {
+        "metin": "سبقت گرفتن در تقاطع فقط زمانی ممنوع است که باعث ایجاد موقعیت خطرناک شود. بنابراین سبقت گرفتن در تقاطع‌هایی که جریان ترافیک در آن‌ها نامشخص است ممنوع است. این تقاطع نسبتاً منظم است و چون در جاده با حق تقدم رانندگی می‌کنید نیازی نیست به کسی حق تقدم بدهید. با این حال، باید احتمال گردش ناگهانی دوچرخه‌سواران بدون نگاه کردن به پشت سر را در نظر بگیرید. بنابراین در این موقعیت عاقلانه است تا عبور از تقاطع پشت سر دوچرخه‌سوار بمانید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 9,
+      "soru": "آیا در اینجا به درستی پیش‌موضعی (جاگیری) کرده‌اید؟",
+      "video": "https://azerpashazadeh.github.io/sorularveresimler/test50/9.mp4",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "خیر.",
+      "feedback": {
+        "metin": "می‌توانید برای رفتن به خط راست از خط دوچرخه با خط‌چین استفاده کنید، به شرطی که مانع سایر وسایل نقلیه مانند دوچرخه‌سواران یا راکبان اسنورفیتس نشوید. اگر در اینجا وارد خط دوچرخه شوید، راه دوچرخه‌سوار را سد می‌کنید، زیرا مجبور هستید منتظر عابر پیاده بمانید و در نتیجه توقف کنید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 10,
+      "soru": "یک راننده دارای معلولیت باید کدام مدارک را به صورت قابل مشاهده در خودرو قرار دهد؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/10.jpg",
+      "cevaplar": [
+        "کارت پارک معلولان و دیسک پارک.",
+        "دیسک پارک.",
+        "کارت پارک معلولان."
+      ],
+      "dogruCevap": "کارت پارک معلولان و دیسک پارک.",
+      "feedback": {
+        "metin": "در جایگاه پارک معلولان که حداکثر زمان پارک برای آن مشخص شده است، باید از دیسک پارک نیز استفاده کنید. این کار از پارک ماندن بیش از حد طولانی یک خودرو در جایگاه پارک معلولان جلوگیری می‌کند. جایگاه‌های پارک معلولان با حداکثر زمان پارک و استفاده الزامی از دیسک پارک نیازی به داشتن خط آبی ندارند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 11,
+      "soru": "اگر بخواهید مستقیم ادامه دهید، آیا می‌توانید در اینجا به رانندگی ادامه دهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/11.jpg",
+      "cevaplar": [
+        "خیر. برای ادامه مسیر مستقیم باید از خط راست استفاده کنید.",
+        "خیر. فقط در صورتی مجاز به رانندگی در خط چپ هستید که جریان ترافیک را بهبود ببخشد.",
+        "بله. برای ادامه مسیر مستقیم می‌توانید از هر دو خط استفاده کنید."
+      ],
+      "dogruCevap": "بله. برای ادامه مسیر مستقیم می‌توانید از هر دو خط استفاده کنید.",
+      "feedback": {
+        "metin": "حرکت در سمت راست هنگام نزدیک شدن به میدان‌ها یا رانندگی در آن‌ها الزامی نیست. این بدان معناست که صرف‌نظر از میزان شلوغی جاده، می‌توانید از هر خطی که می‌خواهید استفاده کنید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 12,
+      "soru": "آیا در حال رانندگی در داخل محدوده شهری هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/12.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "محل نصب تابلوی حق تقدم B-1 نشان می‌دهد که در داخل محدوده شهری هستید؛ زیرا این تابلو در داخل محدوده شهری «پیش از تقاطع» و در خارج از محدوده شهری «پس از تقاطع» نصب می‌شود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 13,
+      "soru": "در این موقعیت چه کاری باید انجام دهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/13.jpg",
+      "cevaplar": [
+        "بوق بزنید.",
+        "فوراً توقف کنید.",
+        "سرعت خود را کاهش دهید."
+      ],
+      "dogruCevap": "سرعت خود را کاهش دهید.",
+      "feedback": {
+        "metin": "اگر کودکانی در پیاده‌رو در حال بازی هستند، نیازی نیست فوراً توقف کنید، اما باید با احتیاط و متناسب با شرایط رانندگی کنید. این یعنی سرعت خود را کاهش دهید و در نظر بگیرید که کودکان بازیگوش هستند و اغلب توجه نمی‌کنند و ممکن است ناگهان به داخل خیابان بدوند. بوق زدن فقط در صورت وجود خطر مجاز است و تا زمانی که کودکان وارد خیابان نشده‌اند، چنین حالتی وجود ندارد.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 14,
+      "soru": "در این موقعیت چگونه عمل می‌کنید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/14.jpg",
+      "cevaplar": [
+        "هر دو با هم تعیین می‌کنید چه کسی حق تقدم دارد.",
+        "وسیله نقلیه سریع‌تر حق تقدم دارد.",
+        "خودروی پلیس همیشه حق تقدم دارد."
+      ],
+      "dogruCevap": "هر دو با هم تعیین می‌کنید چه کسی حق تقدم دارد.",
+      "feedback": {
+        "metin": "از آنجا که در هر دو طرف مانع وجود دارد، قانونی درباره اینکه چه کسی حق تقدم دارد وجود ندارد. باید با هم تعیین کنید چه کسی ابتدا عبور کند. معمولاً خودرویی که زودتر رسیده عبور می‌کند، اما اگر هم‌زمان برسید با تماس چشمی و در صورت لزوم اشاره دست توافق می‌کنید. از آنجا که خودروی پلیس از علائم نوری و صوتی استفاده نمی‌کند، وسیله نقلیه امدادی محسوب نمی‌شود و در این حالت با شما برابر است.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 15,
+      "soru": "بهترین کار هنگام بالا رفتن از یک سربالایی تند چیست؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/15.jpg",
+      "cevaplar": [
+        "افزایش سرعت.",
+        "معکوس دادن به دنده سنگین‌تر (پایین‌تر).",
+        "رفتن به دنده سبک‌تر (بالاتر)."
+      ],
+      "dogruCevap": "معکوس دادن به دنده سنگین‌تر (پایین‌تر).",
+      "feedback": {
+        "metin": "در سربالایی تند بهتر است به دنده پایین‌تر (سنگین‌تر) معکوس بدهید تا با دور موتور مناسب از قدرت کشش موتور بهتر استفاده شود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 16,
+      "soru": "آیا باید به خودروی سواری دیگر راه بدهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/16.jpg",
+      "cevaplar": [
+        "بله. باید به تمام ترافیک دیگر راه بدهید.",
+        "خیر. او در حال خروج از جاده‌ای با ساختار خروجی است.",
+        "بله. این کار به روان شدن جریان ترافیک کمک می‌کند."
+      ],
+      "dogruCevap": "بله. این کار به روان شدن جریان ترافیک کمک می‌کند.",
+      "feedback": {
+        "metin": "خودروی دیگر در حال خروج از یک جاده فرعی با ساختار ورودی/خروجی است. هنگام ورود یا خروج از یک ساختار ورودی/خروجی باید به تمام ترافیک دیگر راه بدهید. اگرچه هر دو خودرو باید به تمام ترافیک راه بدهند، اما از آنجا که ورودی/خروجی اغلب باریک‌تر از جاده اصلی است، عاقلانه است اجازه دهید خودرویی که در حال خروج است ابتدا عبور کند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 17,
+      "soru": "آیا مجاز به رانندگی در این سمت بلوار هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/17.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "خیر.",
+      "feedback": {
+        "metin": "شما در سمت اشتباه جزیره میانی (رفوژ وسط) رانندگی می‌کنید. هنگامی که خیابان با رفوژ عریض به دو باند تقسیم شده است، حتی در صورت نبود تابلو باید از باند سمت راست استفاده کنید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 18,
+      "soru": "لاستیک زمستانی برای عملکرد بهینه به چه میزان عمق آج نیاز دارد؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/18.jpg",
+      "cevaplar": [
+        "حداقل 1.6 میلی‌متر.",
+        "حداقل 2 میلی‌متر.",
+        "حداقل 4 میلی‌متر."
+      ],
+      "dogruCevap": "حداقل 4 میلی‌متر.",
+      "feedback": {
+        "metin": "برای استفاده بهینه از لاستیک‌های زمستانی، حداقل عمق آج 4 میلی‌متر توصیه می‌شود. برای لاستیک‌های تابستانی این مقدار 2 میلی‌متر است. حداقل قانونی برای تمام لاستیک‌ها 1.6 میلی‌متر است و در قانون تفاوتی بین لاستیک تابستانی و زمستانی قائل نشده است.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "در این جاده باید انتظار چه محدودیت سرعتی را داشته باشید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/19.jpg",
+      "cevaplar": [
+        "80 کیلومتر در ساعت.",
+        "100 کیلومتر در ساعت.",
+        "120 کیلومتر در ساعت."
+      ],
+      "dogruCevap": "100 کیلومتر در ساعت.",
+      "feedback": {
+        "metin": "خط محوری سبز رنگ در وسط سوارهرو نشان‌دهنده بزرگراه (Autoweg) است. حداکثر سرعت مجاز در بزرگراه‌ها 100 کیلومتر در ساعت است، مگر اینکه تابلو سرعت کمتری را نشان دهد.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 20,
+      "soru": "آیا باید به عابران پیاده راه بدهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/20.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "بر اساس این تابلو، رانندگان هنگام وجود ترافیک از روبه‌رو مجاز به ورود به بخش باریک جاده نیستند. عابران پیاده نیز بخشی از «ترافیک» محسوب می‌شوند و باید به هرگونه ترافیک روبه‌رو راه بدهید (پیکان مشکی بر پیکان قرمز اولویت دارد).",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 21,
+      "soru": "آیا هنگام ورود به میدان باید به عابران پیاده راه بدهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/21.jpg",
+      "cevaplar": [
+        "بله. درست مانند هنگام خروج از میدان، این کار الزامی است.",
+        "فقط در صورتی که گذرگاه عابر پیاده وجود داشته باشد.",
+        "خیر. عابران پیاده هرگز در میدان حق تقدم ندارند."
+      ],
+      "dogruCevap": "فقط در صورتی که گذرگاه عابر پیاده وجود داشته باشد.",
+      "feedback": {
+        "metin": "هنگام ورود به میدان، عابر پیاده‌ای که مسیر میدان را دنبال می‌کند، ترافیک عبوری متقاطع است. تابلوهای میدان نشان می‌دهند که باید به رانندگان موجود در جاده متقاطع حق تقدم بدهید. با این حال، عابران پیاده راننده نیستند و بنابراین حق تقدم ندارند. از این رو، هنگام ورود به میدان، عابران پیاده تنها زمانی حق تقدم دارند که از گذرگاه عابر پیاده عبور کنند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 23,
+      "soru": "حد مجاز الکل برای یک راننده طرح 2toDrive چقدر است؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/23.jpg",
+      "cevaplar": [
+        "حداکثر 0 پرومیل.",
+        "حداکثر 0.2 پرومیل.",
+        "حداکثر 0.5 پرومیل."
+      ],
+      "dogruCevap": "حداکثر 0.2 پرومیل.",
+      "feedback": {
+        "metin": "برای راننده تازه‌کار حداکثر حد مجاز 0.2 پرومیل (در هزار) اعمال می‌شود. راننده طرح 2toDrive همیشه راننده تازه‌کار محسوب می‌شود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 24,
+      "soru": "اگر در خط چپ آزادراه خودروی شما خراب شود و دیگر نتوانید با رانندگی به شانه اضطراری برسید، ابتدا چه کاری انجام می‌دهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/24.gif",
+      "cevaplar": [
+        "چراغ فلاشر را روشن می‌کنید و خودرو را به سمت شانه اضطراری هل می‌دهید.",
+        "چراغ فلاشر را روشن می‌کنید، پیاده می‌شوید و در رفیوژ میانی (جدول وسط) می‌ایستید.",
+        "چراغ فلاشر را روشن می‌کنید، پیاده می‌شوید و از عرض جاده به شانه اضطراری می‌روید."
+      ],
+      "dogruCevap": "چراغ فلاشر را روشن می‌کنید، پیاده می‌شوید و در رفیوژ میانی (جدول وسط) می‌ایستید.",
+      "feedback": {
+        "metin": "اگر در خط چپ دچار خرابی شدید و دیگر قادر به راندن خودرو به شانه اضطراری نیستید، چراغ فلاشر را روشن کنید و خودرو را تا حد امکان نزدیک گاردریل یا در رفیوژ میانی قرار دهید. پیاده شوید و در رفیوژ میانی بایستید. سپس فوراً با 112 تماس بگیرید. هرگز از عرض خطوط عبور نکنید و هرگز خودرو را به سمت شانه اضطراری هل ندهید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 25,
+      "soru": "آیا هنگام بکسل کردن خودروی قرمز مجاز به ورود به این جاده هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/25.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "خیر.",
+      "feedback": {
+        "metin": "خودروی بکسل‌شده در دسته تریلرها قرار می‌گیرد. این تابلو نشان می‌دهد که این جاده برای وسایل نقلیه موتوری دارای تریلر بسته است. شما مجاز به رانندگی در اینجا نیستید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 26,
+      "soru": "حداکثر طول یک کامیون دارای این تابلوی علامت‌گذاری چقدر است؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/26.jpg",
+      "cevaplar": [
+        "16.5 متر.",
+        "18.75 متر.",
+        "25.25 متر."
+      ],
+      "dogruCevap": "25.25 متر.",
+      "feedback": {
+        "metin": "این علامت نشان می‌دهد که با یک LZV یعنی ترکیب کامیون طویل‌تر و سنگین‌تر مواجه هستید. حداکثر طول این نوع ترکیب وسیله نقلیه 25.25 متر است. به عنوان راننده خودرو باید این موضوع را مثلاً هنگام سبقت گرفتن یا زمانی که این وسیله قصد گردش دارد در نظر بگیرید. در حالت دوم، این ترکیب حتی بیشتر از یک کامیون معمولی به فضا نیاز دارد.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 27,
+      "soru": "می‌خواهید در این راهبندان یک خط به سمت راست بروید. آیا باید موتورسیکلت‌سوار را در نظر بگیرید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/27.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "در صورت وجود راهبندان، موتورسیکلت‌سواران مجازند از بین خطوط حرکت کنند. آن‌ها فقط بین دو خط سمت چپ مجاز به این کار هستند. اگر می‌خواهید یک خط به سمت راست بروید، باید این موضوع را در نظر بگیرید. در این حالت شما در حال انجام یک مانور ویژه هستید و باید به تمام ترافیک دیگر، از جمله موتورسیکلت‌سوار، راه بدهید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 28,
+      "soru": "اگر این موتورسیکلت بخواهد در راهبندان از شما سبقت بگیرد چه کاری انجام می‌دهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/28.jpg",
+      "cevaplar": [
+        "در همین خط، با احتیاط به سمت چپ متمایل می‌شوید.",
+        "در همین خط، با احتیاط به سمت راست متمایل می‌شوید.",
+        "هیچ کاری نمی‌کنید. آن‌ها مجاز به عبور از میان راهبندان نیستند."
+      ],
+      "dogruCevap": "در همین خط، با احتیاط به سمت راست متمایل می‌شوید.",
+      "feedback": {
+        "metin": "موتورسیکلت‌سواران مجاز به عبور از میان راهبندان هستند. در انجام این کار باید تعدادی قوانین رفتاری را رعایت کنند، برای مثال فقط بین دو خط سمت چپ مجاز به عبور هستند و اختلاف سرعت آن‌ها با ترافیک حداکثر 10 کیلومتر در ساعت باشد. برای اینکه موتورسیکلت‌سوار به صورت ایمن عبور کند، باید در این خط میانی به سمت راست متمایل شوید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 29,
+      "soru": "خودرویی که با سوخت هیدروژن کار می‌کند، چه زمانی باید برای اولین بار معاینه فنی (APK) شود؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/29.jpg",
+      "cevaplar": [
+        "1 سال پس از اولین شماره‌گذاری.",
+        "2 سال پس از اولین شماره‌گذاری.",
+        "3 سال پس از اولین شماره‌گذاری."
+      ],
+      "dogruCevap": "3 سال پس از اولین شماره‌گذاری.",
+      "feedback": {
+        "metin": "خودروهای سواری که با دیزل، گاز یا هیدروژن (احتمالاً در ترکیب با موتور برقی) کار می‌کنند، باید برای اولین بار پس از 3 سال و پس از آن به صورت سالانه معاینه فنی شوند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 30,
+      "soru": "کدام تابلو نشان‌دهنده باریک شدن یا پایان شانه اضطراری است؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/30.jpg",
+      "cevaplar": [
+        "فقط تابلوی A.",
+        "فقط تابلوی B.",
+        "هر دو تابلو."
+      ],
+      "dogruCevap": "فقط تابلوی B.",
+      "feedback": {
+        "metin": "تابلوی B نشان‌دهنده باریک شدن یا پایان شانه اضطراری است. تابلوی A تابلوی شورون (جهت‌نما) است که در دوراهی جاده‌های اصلی، برای مثال محل انشعاب دو بزرگراه یا دو آزادراه نصب می‌شود و چیزی درباره شانه اضطراری نمی‌گوید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 31,
+      "soru": "حداکثر طول مجاز یک یدک (تریلر تک‌محور/چندمحور) به همراه بار چقدر است؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/31.jpg",
+      "cevaplar": [
+        "12 متر.",
+        "18 متر.",
+        "25 متر."
+      ],
+      "dogruCevap": "12 متر.",
+      "feedback": {
+        "metin": "حداکثر طول یک تریلر چه با بار و چه بدون بار (اعم از بار قابل تقسیم یا یکپارچه) 12 متر است.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 33,
+      "soru": "آیا می‌توانید کودک را به این شکل و در حالی که کیسه هوا (ایربگ) فعال است حمل کنید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/33.jpg",
+      "cevaplar": [
+        "بله. با این حال، غیرفعال کردن کیسه هوا توصیه می‌شود.",
+        "خیر. کودکان هرگز نباید در صندلی جلو حمل شوند.",
+        "خیر. کیسه هوا باید غیرفعال شود."
+      ],
+      "dogruCevap": "خیر. کیسه هوا باید غیرفعال شود.",
+      "feedback": {
+        "metin": "تنها در صورتی می‌توانید کودک را به این شکل حمل کنید که کیسه هوای سرنشین غیرفعال شده باشد. اگر این امکان وجود ندارد، کودک فقط باید در صندلی عقب خودرو حمل شود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 36,
+      "soru": "چه چیزی باعث ایجاد شیارهای چرخ (رد چرخ یا rutting) در جاده می‌شود؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/36.jpg",
+      "cevaplar": [
+        "وسایل نقلیه بزرگ و سنگین.",
+        "بارندگی شدید.",
+        "ترمز اضطراری گرفتن."
+      ],
+      "dogruCevap": "وسایل نقلیه بزرگ و سنگین.",
+      "feedback": {
+        "metin": "ایجاد شیارهای چرخ، آسیبی به جاده است که توسط کامیون‌های سنگین ایجاد می‌شود و ردهای عمیقی در آسفالت به جا می‌گذارد. خودروهای سواری به‌ویژه از این شیارها آسیب زیادی می‌بینند زیرا دقیقاً در این شیارها جا نمی‌گیرند و این امر تأثیر منفی بر فرمان‌پذیری خودرو دارد. علاوه بر این، شیارهای چرخ در بارندگی شدید خطر آب‌لغزش (آکواپلنینگ) را افزایش می‌دهند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 37,
+      "soru": "آیا مجاز به ورود به این خیابان هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/37.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "تابلوی C-5 نشان می‌دهد که ورود از هر دو جهت به این خیابان مجاز است؛ بنابراین می‌توانید وارد شوید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 38,
+      "soru": "کدام تابلوی مکمل نشان می‌دهد که تابلوی بالای آن برای 300 متر آینده معتبر است؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/38.jpg",
+      "cevaplar": [
+        "تابلوی مکمل A.",
+        "تابلوی مکمل B.",
+        "هر دو تابلوی مکمل."
+      ],
+      "dogruCevap": "تابلوی مکمل A.",
+      "feedback": {
+        "metin": "تابلوی مکمل A نشان می‌دهد که تابلوی بالای آن برای 300 متر آینده معتبر است. تابلوی مکمل B نشان می‌دهد که تابلوی بالای آن از 300 متر جلوتر معتبر خواهد بود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 39,
+      "soru": "آیا پس از این تابلو باید انتظار کامیون‌های عبوری از روبه‌رو را داشته باشید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/39.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "تابلوی D-4 نشان‌دهنده الزام به حرکت مستقیم است، بنابراین در اینجا مجاز به گردش به چپ یا راست نیستید. تابلوی مکمل نشان می‌دهد که این الزام فقط شامل کامیون‌ها می‌شود. با این حال، این تابلو نشان‌دهنده جاده یک‌طرفه نیست؛ بنابراین باید انتظار هر کاربر جاده‌ای از جهت مقابل، از جمله کامیون‌ها را داشته باشید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 40,
+      "soru": "آیا پس از این تابلو مجاز هستید با سرعت 40 کیلومتر در ساعت رانندگی کنید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/40.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "این تابلو سرعت پیشنهادی را نشان می‌دهد. شما ملزم به رعایت آن نیستید، اما عاقلانه است که رعایت کنید؛ این تابلوها بی‌دلیل نصب نشده‌اند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 41,
+      "soru": "آیا می‌توانید از این اتوبوس سبقت بگیرید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/41.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "خیر.",
+      "feedback": {
+        "metin": "این اتوبوس برای سوار و پیاده کردن مسافران در ایستگاه اتوبوس توقف کرده است. سبقت گرفتن از اتوبوس ممنوع است زیرا مجاز به عبور از خط ممتد نیستید. باید صبر کنید تا اتوبوس از ایستگاه حرکت کند. عبور از خط ممتد برای سبقت فقط زمانی مجاز است که یک وسیله نقلیه برای مدت طولانی، مثلاً به دلیل خرابی، متوقف شده باشد.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 42,
+      "soru": "چه زمانی مجاز به استفاده از چراغ نور بالا هستید؟",
+      "resim": "",
+      "cevaplar": [
+        "فقط در داخل محدوده مسکونی به شرطی که کسی را خیره نکنید.",
+        "فقط در خارج از محدوده مسکونی به شرطی که کسی را خیره نکنید.",
+        "فقط در طول شب هنگامی که کسی را خیره نمی‌کنید."
+      ],
+      "dogruCevap": "فقط در طول شب هنگامی که کسی را خیره نمی‌کنید.",
+      "feedback": {
+        "metin": "از چراغ نور بالا فقط در طول شب و تنها زمانی می‌توان استفاده کرد که سایر کاربران جاده را خیره (نابینا) نکنید. همچنین هنگامی که پشت سر وسایل نقلیه دیگر حرکت می‌کنید مجاز به استفاده از چراغ نور بالا نیستید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 43,
+      "soru": "آیا دوچرخه‌سوار عقبی می‌تواند از دوچرخه‌سوار جلویی سبقت بگیرد؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/43.jpg",
+      "cevaplar": [
+        "بله. تا زمانی که از خط ممتد عبور نکند.",
+        "بله. و برای این کار می‌تواند از خط ممتد نیز عبور کند.",
+        "خیر. دوچرخه‌سواران مجاز به سبقت گرفتن از یکدیگر در خط دوچرخه نیستند."
+      ],
+      "dogruCevap": "بله. و برای این کار می‌تواند از خط ممتد نیز عبور کند.",
+      "feedback": {
+        "metin": "دوچرخه‌سواران می‌توانند از خط ممتد خط دوچرخه عبور کنند و از آن برای سبقت استفاده نمایند. از آنجا که این یک جابه‌جایی جانبی مهم محسوب می‌شود، باید به سایر ترافیک راه بدهند و هنگام سبقت گرفتن از دوچرخه‌سوار دیگر نباید مانع شما شوند. با این حال، دوچرخه‌سواران معمولاً فراموش می‌کنند پشت سر خود را نگاه کنند، بنابراین به عنوان راننده خودرو باید هوشیار باشید. در نهایت، شما به عنوان راننده خودرو مجاز به عبور از خط ممتد نیستید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 45,
+      "soru": "آیا هنگام رانندگی مجاز به استفاده از تلفن همراه در دست هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/45.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "خیر.",
+      "feedback": {
+        "metin": "در دست گرفتن تلفن همراه هنگام رانندگی ممنوع است زیرا به‌طور غیرضروری سایر کاربران جاده را به خطر می‌اندازد. این قانون شامل هر کاری است که برای آن تلفن را در دست می‌گیرید، مانند تغییر موسیقی، بررسی وضعیت ترافیک، تنظیم مسیریاب، برقراری یا پاسخ به تماس و ارسال یا دریافت پیامک.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 46,
+      "soru": "آیا باید فشار باد چرخ زاپاس را نیز بررسی کنید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/46.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "بله.",
+      "feedback": {
+        "metin": "همیشه باید مطمئن شوید که چرخ زاپاس فشار باد صحیح دارد. رانندگی با لاستیک (یا چرخ زاپاس) که فشار باد آن بیش از حد کم است می‌تواند بسیار خطرناک باشد.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 49,
+      "soru": "پیامدهای بار منفی روی مالبند (فشار عمودی منفی روی گوی بکسل) چه می‌تواند باشد؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/49.jpg",
+      "cevaplar": [
+        "اتصال بکسل می‌شکند.",
+        "تریلر شروع به نوسان و تاب خوردن می‌کند.",
+        "خودروی کشنده از عقب پایین می‌افتد."
+      ],
+      "dogruCevap": "تریلر شروع به نوسان و تاب خوردن می‌کند.",
+      "feedback": {
+        "metin": "بار روی مالبند (kogeldruk) وزنی است که تریلر روی گوی بکسل وارد می‌کند. در یک خودروی ایده‌آل، وزن خودرو روی هر چهار چرخ توزیع می‌شود و بار مالبند نباید این تعادل را بیش از حد بر هم بزند. اگر بار مالبند بیش از حد زیاد باشد، وزن زیادی روی چرخ‌های عقب خودرو می‌افتد. در صورت بار مالبند منفی، وزن زیادی روی چرخ‌های جلو قرار می‌گیرد و ممکن است تریلر شروع به نوسان و تاب خوردن کند. حداکثر بار مجاز مالبند را می‌توان در دفترچه راهنما پیدا کرد.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 50,
+      "soru": "آیا مجاز به رانندگی در این وضعیت هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/50.jpg",
+      "cevaplar": [
+        "بله.",
+        "خیر."
+      ],
+      "dogruCevap": "خیر.",
+      "feedback": {
+        "metin": "برخی خودروها دارای قلاب یدک‌کش جداشدنی هستند. قلاب یدک‌کش نباید روی پلاک خودرو را بپوشاند و مانع خوانده شدن آن شود؛ در این حالت فقط زمانی مجاز به نصب قلاب هستید که در حال کشیدن یدک یا استفاده از نگهدارنده دوچرخه مجهز به پلاک سفید کمکی باشید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

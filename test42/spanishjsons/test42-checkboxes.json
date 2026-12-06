@@ -1,0 +1,49 @@
+{
+  "sorular": [
+    {
+      "numara": 7,
+      "soru": "¿Qué no tiene permitido hacer mientras su permiso de conducir está suspendido?",
+      "resim": "",
+      "cevaplar": [
+        "Tomar una clase práctica de conducción.",
+        "Realizar un examen de conducir.",
+        "Conducir una bicicleta eléctrica rápida (speed pedelec).",
+        "Circular en bicicleta."
+      ],
+      "dogruCevap": [
+        "Tomar una clase práctica de conducción.",
+        "Realizar un examen de conducir.",
+        "Conducir una bicicleta eléctrica rápida (speed pedelec)."
+      ],
+      "feedback": {
+        "metin": "Durante la suspensión del permiso de conducir (también llamada inhabilitación para conducir), está prohibido conducir cualquier vehículo de tracción mecánica. No importa de qué forma sea. Por lo tanto, no tiene permitido tomar una clase práctica de conducción ni realizar un examen de conducir. Una bicicleta eléctrica rápida (speed pedelec) también es un vehículo de tracción mecánica, por lo que tampoco puede conducirla. Sin embargo, sí tiene permitido circular en bicicleta.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 11,
+      "soru": "¿Qué iluminación tiene permitido utilizar?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test42/11.jpg",
+      "cevaplar": [
+        "Luces antiniebla delanteras combinadas con luces de cruce.",
+        "Luces antiniebla delanteras combinadas con luces de posición.",
+        "Luz antiniebla trasera.",
+        "Luces de cruce.",
+        "Luces de carretera."
+      ],
+      "dogruCevap": [
+        "Luces antiniebla delanteras combinadas con luces de cruce.",
+        "Luces antiniebla delanteras combinadas con luces de posición.",
+        "Luces de cruce."
+      ],
+      "feedback": {
+        "metin": "La visibilidad está reducida por la niebla. Todavía puede ver al menos 100 metros, ya que el siguiente poste hectométrico sigue siendo visible. En ese caso, puede utilizar las luces de cruce, con o sin luces antiniebla delanteras. También puede combinar las luces antiniebla delanteras con las luces de posición en lugar de las luces de cruce. Las luces de carretera no están permitidas durante el día. Tampoco está permitida la luz antiniebla trasera, que solo puede usarse si la visibilidad es inferior a 50 metros.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

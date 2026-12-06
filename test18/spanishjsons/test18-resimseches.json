@@ -1,0 +1,42 @@
+{
+    "sorular": [
+        {
+            "numara": 9,
+            "soru": "¿En qué situaciones tiene permitido detenerse para cargar o descargar mercancías?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.3.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.4.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/9.4.jpg"
+            ],
+            "feedback": {
+                "metin": "En las situaciones superior izquierda, superior derecha e inferior derecha está permitido detenerse para cargar o descargar mercancías de inmediato: en la superior izquierda solo está prohibido estacionar (señal E-1), y en las zonas de estacionamiento con disco horario (superior derecha e inferior derecha) el disco solo es exigible al estacionar, no durante la carga y descarga inmediata. En cambio, en la situación inferior izquierda (parada de autobús) está prohibido parar salvo para subir o bajar pasajeros al instante, por lo que allí no puede cargar ni descargar mercancías.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 35,
+            "soru": "¿En cuál de las dos situaciones debe ceder el paso al peatón?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/35.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/35.2.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test18/resimdensech/35.1.jpg"
+            ],
+            "feedback": {
+                "metin": "En la situación de la izquierda el peatón camina recto por la misma vía por la que circula usted mientras usted va a girar, por lo que debe cederle el paso. En la situación de la derecha el peatón se aproxima por la vía transversal desde la izquierda sin paso de peatones; los triángulos de prioridad solo obligan a ceder el paso a los conductores de la vía transversal, no a los peatones, así que allí el peatón debe esperar.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

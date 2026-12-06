@@ -1,0 +1,29 @@
+{
+  "sorular": [
+    {
+      "numara": 40,
+      "soru": "¿Con qué conductores debe contar en la calzada aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test44/40.jpg",
+      "cevaplar": [
+        "Conductores de ciclomotor ligero (snorfietsers).",
+        "Ciclistas.",
+        "Conductores de ciclomotores.",
+        "Conductores de bicicletas eléctricas rápidas (speed pedelec).",
+        "Conductores de microcoches (brommobiel)."
+      ],
+      "dogruCevap": [
+        "Conductores de ciclomotor ligero (snorfietsers).",
+        "Ciclistas.",
+        "Conductores de ciclomotores.",
+        "Conductores de bicicletas eléctricas rápidas (speed pedelec).",
+        "Conductores de microcoches (brommobiel)."
+      ],
+      "feedback": {
+        "metin": "Hay un carril bici no obligatorio junto a la calzada. Los ciclistas pueden utilizar ese carril, pero no es obligatorio; pueden elegir entre la calzada y el carril bici. Los conductores de ciclomotor ligero (snorfietsers) solo pueden circular por el carril bici no obligatorio con el motor de combustión apagado. Otros conductores no tienen permitido utilizar ese carril. Al tratarse de un carril no obligatorio, debe contar con todos los conductores mencionados en la calzada.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

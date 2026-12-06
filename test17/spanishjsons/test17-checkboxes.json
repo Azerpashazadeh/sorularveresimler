@@ -1,0 +1,27 @@
+{
+    "sorular": [
+        {
+            "numara": 11,
+            "soru": "¿Con qué conductores debe contar en este carril bici?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test17/11.jpg",
+            "cevaplar": [
+                "Conductores de ciclomotores ligeros (snorfietsers).",
+                "Conductores de un vehículo para personas con discapacidad.",
+                "Ciclistas.",
+                "Conductores de bicicletas eléctricas rápidas (speed pedelecs).",
+                "Conductores de ciclomotores."
+            ],
+            "dogruCevap": [
+                "Conductores de ciclomotores ligeros (snorfietsers).",
+                "Conductores de un vehículo para personas con discapacidad.",
+                "Ciclistas."
+            ],
+            "feedback": {
+                "metin": "Cuando un carril bici está delimitado por una línea continua, solo pueden utilizarlo los ciclistas, los conductores de ciclomotores ligeros (snorfietsers) y los conductores de vehículos para personas con discapacidad. Los conductores de ciclomotores, de speed pedelecs y de vehículos de motor no tienen permitido circular por este carril bici, ni siquiera para preseleccionarse o adelantar.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

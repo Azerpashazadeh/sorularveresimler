@@ -1,0 +1,48 @@
+{
+  "sorular": [
+    {
+      "numara": 4,
+      "soru": "Какими транспортными средствами вам запрещено управлять, если действие вашего водительского удостоверения приостановлено?",
+      "resim": "",
+      "cevaplar": [
+        "Велосипедом.",
+        "Микроавтомобилем (brommobiel).",
+        "Лёгким мопедом (snorfiets).",
+        "Легковым автомобилем."
+      ],
+      "dogruCevap": [
+        "Микроавтомобилем (brommobiel).",
+        "Лёгким мопедом (snorfiets).",
+        "Легковым автомобилем."
+      ],
+      "feedback": {
+        "metin": "Если действие вашего водительского удостоверения приостановлено, вам запрещено управлять любым моторным транспортным средством (motorrijtuig) — то есть не только легковым автомобилем, но и микроавтомобилем (brommobiel), мопедом или лёгким мопедом (snorfiets). Велосипед не является моторным транспортным средством, поэтому ездить на нём по-прежнему разрешено.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 34,
+      "soru": "Каких транспортных средств следует ожидать со встречного направления?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test39/34.jpg",
+      "cevaplar": [
+        "Грузовых автомобилей.",
+        "Мотоциклов.",
+        "Велосипедов.",
+        "Мопедов.",
+        "Легковых автомобилей."
+      ],
+      "dogruCevap": [
+        "Велосипедов.",
+        "Мопедов."
+      ],
+      "feedback": {
+        "metin": "Эта комбинация знаков обозначает улицу с односторонним движением, действие которого распространяется только на транспортные средства, изображённые на дополнительной табличке. На табличке показаны мотоцикл (относится ко всем мотоциклам) и легковой автомобиль спереди (относится ко всем механическим транспортным средствам более чем с двумя колёсами), то есть знак действует на все механические транспортные средства (motorvoertuigen). Их со встречного направления ожидать не следует, а вот велосипедистам и водителям мопедов движение навстречу разрешено, так как они не относятся к motorvoertuigen.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

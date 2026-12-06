@@ -1,0 +1,50 @@
+{
+  "sorular": [
+    {
+      "numara": 9,
+      "soru": "¿En qué situaciones le está permitido detenerse aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/9.jpg",
+      "cevaplar": [
+        "Para descargar un paquete pesado.",
+        "Para dejar bajar a un pasajero.",
+        "Para preguntar una dirección.",
+        "Para leer un mensaje en el teléfono."
+      ],
+      "dogruCevap": [
+        "Para descargar un paquete pesado.",
+        "Para dejar bajar a un pasajero.",
+        "Para preguntar una dirección.",
+        "Para leer un mensaje en el teléfono."
+      ],
+      "feedback": {
+        "metin": "La señal E-1 indica prohibición de estacionar en ese lado de la calzada. Sin embargo, esta señal no se aplica a las partes de la vía destinadas al estacionamiento. Usted se está deteniendo en una plaza de estacionamiento, por lo que aquí está permitido estacionar. Esto significa que todas las situaciones mencionadas están permitidas.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 38,
+      "soru": "¿Con qué conductores debe contar aquí en la calzada?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/38.jpg",
+      "cevaplar": [
+        "Conductores de ciclomotores ligeros (snorfietsers).",
+        "Conductores de cuadriciclos ligeros (brommobielen).",
+        "Conductores de bicicletas eléctricas rápidas (speed pedelecs).",
+        "Conductores de ciclomotores.",
+        "Ciclistas."
+      ],
+      "dogruCevap": [
+        "Conductores de cuadriciclos ligeros (brommobielen).",
+        "Conductores de bicicletas eléctricas rápidas (speed pedelecs).",
+        "Conductores de ciclomotores."
+      ],
+      "feedback": {
+        "metin": "Junto a la calzada hay una vía ciclista obligatoria. Esto significa que únicamente los ciclistas y los conductores de ciclomotores ligeros (snorfietsers) están obligados a utilizar dicha vía en lugar de la calzada. Los demás conductores no tienen permitido circular por la vía ciclista, por lo que debe contar con ellos en la calzada.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

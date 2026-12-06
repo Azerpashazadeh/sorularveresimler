@@ -1,0 +1,53 @@
+{
+  "sorular": [
+    {
+      "numara": 8,
+      "soru": "¿En qué situaciones le está permitido adelantar por la derecha?",
+      "resim": "",
+      "cevaplar": [
+        "Si alguien circula por la izquierda innecesariamente.",
+        "Justo antes de una rotonda y dentro de ella.",
+        "Si circula por el lado derecho de las marcas de bloques.",
+        "Si desea adelantar a un tranvía.",
+        "En una retención de tráfico.",
+        "Si alguien delante de usted señaliza que va a girar a la derecha."
+      ],
+      "dogruCevap": [
+        "Justo antes de una rotonda y dentro de ella.",
+        "Si circula por el lado derecho de las marcas de bloques.",
+        "Si desea adelantar a un tranvía.",
+        "En una retención de tráfico."
+      ],
+      "feedback": {
+        "metin": "Adelantar por la derecha está permitido en una retención de tráfico, al adelantar a un tranvía, al circular por el lado derecho de unas marcas de bloques, justo antes de una rotonda y dentro de ella, y cuando alguien se ha colocado para girar a la izquierda y lo señaliza. No está permitido adelantar por la derecha cuando alguien circula por la izquierda sin necesidad ni cuando alguien señaliza que va a girar a la derecha.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 18,
+      "soru": "¿Qué debe tener en cuenta cuando su vehículo va a ser remolcado?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test36/18.jpg",
+      "cevaplar": [
+        "Que puede activarse el bloqueo de la dirección.",
+        "Que el cable no debe mantenerse tenso de forma continua.",
+        "Que es aconsejable encender las luces de emergencia.",
+        "Que un vehículo eléctrico no puede ser remolcado.",
+        "Que la dirección asistida y el servofreno a menudo no funcionan."
+      ],
+      "dogruCevap": [
+        "Que puede activarse el bloqueo de la dirección.",
+        "Que es aconsejable encender las luces de emergencia.",
+        "Que un vehículo eléctrico no puede ser remolcado.",
+        "Que la dirección asistida y el servofreno a menudo no funcionan."
+      ],
+      "feedback": {
+        "metin": "Si su vehículo va a ser remolcado, debe tener en cuenta que puede activarse el bloqueo del volante; para evitarlo, deje siempre la llave en la posición de contacto. Con el motor apagado, el servofreno y la dirección asistida normalmente no funcionan. Si tiene un vehículo eléctrico, por lo general no está permitido remolcarlo en absoluto. Recuerde también que es aconsejable encender las luces de emergencia y que el cable entre su vehículo y el vehículo tractor debe mantenerse lo más tenso posible.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

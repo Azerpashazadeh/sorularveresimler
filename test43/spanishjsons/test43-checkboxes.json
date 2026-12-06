@@ -1,0 +1,72 @@
+{
+  "sorular": [
+    {
+      "numara": 4,
+      "soru": "¿Cuándo tiene permitido detenerse aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/4.jpg",
+      "cevaplar": [
+        "Cuando desea preguntar por una dirección.",
+        "Cuando desea recoger a un autoestopista.",
+        "Cuando desea reajustar el navegador.",
+        "Cuando desea descargar un paquete pesado.",
+        "Cuando desea dejar a un pasajero."
+      ],
+      "dogruCevap": [
+        "Cuando desea recoger a un autoestopista.",
+        "Cuando desea dejar a un pasajero."
+      ],
+      "feedback": {
+        "metin": "En una parada de autobús solo tiene permitido detenerse para dejar o recoger pasajeros. Esto significa que también puede recoger a un autoestopista. Sin embargo, no está permitido detenerse para descargar un paquete pesado, preguntar por una dirección o reajustar el navegador.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 17,
+      "soru": "¿Qué vehículos pertenecen a la categoría de vehículos de motor?",
+      "resim": "",
+      "cevaplar": [
+        "Ciclomotor.",
+        "Tractor.",
+        "Motocicleta.",
+        "Tranvía.",
+        "Turismo."
+      ],
+      "dogruCevap": [
+        "Tractor.",
+        "Motocicleta.",
+        "Turismo."
+      ],
+      "feedback": {
+        "metin": "Los vehículos de motor son todos los vehículos motorizados, excepto los vehículos sobre raíles (tren, metro, tranvía), los ciclomotores y los vehículos para personas con discapacidad.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 41,
+      "soru": "¿A quién debe ceder el paso al salir de esta calle?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/41.jpg",
+      "cevaplar": [
+        "Peatones.",
+        "Conductores de ciclomotores.",
+        "Conductores de vehículos de motor.",
+        "Ciclistas."
+      ],
+      "dogruCevap": [
+        "Peatones.",
+        "Conductores de ciclomotores.",
+        "Conductores de vehículos de motor.",
+        "Ciclistas."
+      ],
+      "feedback": {
+        "metin": "Al salir de una construcción de salida (uitritconstructie), debe ceder el paso a todo el demás tráfico. Esto incluye no solo a todos los conductores, sino también a los peatones.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

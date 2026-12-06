@@ -1,0 +1,44 @@
+{
+    "sorular": [
+        {
+            "numara": 19,
+            "soru": "¿En qué situación debe dejar pasar primero al otro usuario de la vía?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/19.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/19.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/19.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/19.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/19.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/19.4.gif"
+            ],
+            "feedback": {
+                "metin": "Las situaciones correctas son la superior derecha y la inferior derecha. En la situación superior izquierda debe ceder el paso a los conductores de la vía transversal, pero como el peatón no es un conductor, no tiene que cederle el paso. En la situación superior derecha el peatón avanza de frente por la misma vía mientras usted gira, por lo que se aplica la regla de que quien continúa recto por la misma vía tiene preferencia sobre quien gira, debiendo ceder el paso al peatón. En la situación inferior izquierda se aplica la regla del giro corto antes que el giro amplio: usted gira a la derecha y pasa antes que el coche que viene de frente y gira a la izquierda. En la situación inferior derecha debe ceder el paso al conductor que circula por la vía prioritaria.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 48,
+            "soru": "¿En qué situación está permitido adelantar?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/48.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/48.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/48.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/48.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/48.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test15/resimdensech/48.4.gif"
+            ],
+            "feedback": {
+                "metin": "Está permitido adelantar en la situación superior izquierda y en la inferior derecha. En la situación superior izquierda no hay paso de peatones, por lo que no está prohibido adelantar. En la situación superior derecha la niebla impide tener visibilidad suficiente, haciendo peligroso y prohibido el adelantamiento. En la situación inferior izquierda la señal F-1 prohíbe a los vehículos de motor adelantarse entre sí; como el tractor es un vehículo de motor, no puede adelantarlo. En la situación inferior derecha la línea discontinua está situada en su lado de la línea continua, por lo que sí puede cruzarla para adelantar.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

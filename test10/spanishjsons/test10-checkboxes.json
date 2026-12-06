@@ -1,0 +1,51 @@
+{
+    "sorular": [
+        {
+            "numara": 30,
+            "soru": "¿Con qué conductores debe contar en la calzada aquí?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test10/30.jpg",
+            "cevaplar": [
+                "Conductores de ciclomotores.",
+                "Conductores de cuadriciclos ligeros (brommobielen).",
+                "Conductores de bicicletas eléctricas rápidas (speed pedelecs).",
+                "Ciclistas.",
+                "Conductores de ciclomotores ligeros (snorfietsen)."
+            ],
+            "dogruCevap": [
+                "Conductores de ciclomotores.",
+                "Conductores de cuadriciclos ligeros (brommobielen).",
+                "Conductores de bicicletas eléctricas rápidas (speed pedelecs).",
+                "Ciclistas.",
+                "Conductores de ciclomotores ligeros (snorfietsen)."
+            ],
+            "feedback": {
+                "metin": "Junto a la calzada discurre una vía ciclista no obligatoria («fietspad» en texto). Los ciclistas pueden utilizarla, pero no están obligados a ello, por lo que pueden elegir entre la vía ciclista y la calzada. Los conductores de ciclomotores ligeros (snorfietsen) solo pueden usar una vía ciclista no obligatoria si llevan el motor de combustión apagado (o si son eléctricos silenciosos autorizados, o bien circular por la calzada), mientras que el resto de los conductores indicados tienen prohibido usar esa senda. Al no ser una vía ciclista obligatoria, debe contar con todos estos conductores en la calzada.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 48,
+            "soru": "¿Qué usuarios de la vía tienen prioridad de paso cuando se aproximan por la derecha dentro de una zona residencial (erf)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test10/48.jpg",
+            "cevaplar": [
+                "Un peatón.",
+                "Una persona que guía un caballo.",
+                "Un ciclista.",
+                "El conductor de un turismo."
+            ],
+            "dogruCevap": [
+                "Una persona que guía un caballo.",
+                "Un ciclista.",
+                "El conductor de un turismo."
+            ],
+            "feedback": {
+                "metin": "Dentro de una zona residencial (erf) rigen las mismas normas de prioridad de paso que fuera de ella. En las intersecciones de vías del mismo rango solo debe ceder el paso a los conductores que se aproximen por la derecha. Como los peatones no son conductores, no tienen prioridad por venir de la derecha; en cambio, las personas que guían un caballo, los ciclistas y los conductores de turismos sí tienen la consideración de conductores y gozan de prioridad al aproximarse por la derecha.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

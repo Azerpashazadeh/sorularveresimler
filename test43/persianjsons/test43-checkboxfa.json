@@ -1,0 +1,72 @@
+{
+  "sorular": [
+    {
+      "numara": 4,
+      "soru": "چه زمانی مجاز به توقف در اینجا هستید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/4.jpg",
+      "cevaplar": [
+        "وقتی می‌خواهید آدرس بپرسید.",
+        "وقتی می‌خواهید یک مسافر بین‌راهی (هیچ‌هایکر) سوار کنید.",
+        "وقتی می‌خواهید مسیریاب را دوباره تنظیم کنید.",
+        "وقتی می‌خواهید یک بسته سنگین را تخلیه کنید.",
+        "وقتی می‌خواهید یک مسافر را پیاده کنید."
+      ],
+      "dogruCevap": [
+        "وقتی می‌خواهید یک مسافر بین‌راهی (هیچ‌هایکر) سوار کنید.",
+        "وقتی می‌خواهید یک مسافر را پیاده کنید."
+      ],
+      "feedback": {
+        "metin": "شما فقط برای پیاده یا سوار کردن مسافر مجاز به توقف در ایستگاه اتوبوس هستید. این بدان معناست که برای سوار کردن یک مسافر بین‌راهی نیز مجاز به توقف هستید. اما توقف برای تخلیه یک بسته سنگین، پرسیدن آدرس یا تنظیم مجدد مسیریاب مجاز نیست.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 17,
+      "soru": "کدام وسایل نقلیه در دسته وسایل نقلیه موتوری (motorvoertuigen) قرار می‌گیرند؟",
+      "resim": "",
+      "cevaplar": [
+        "موتورگازی.",
+        "تراکتور.",
+        "موتورسیکلت.",
+        "تراموا.",
+        "خودروی سواری."
+      ],
+      "dogruCevap": [
+        "تراکتور.",
+        "موتورسیکلت.",
+        "خودروی سواری."
+      ],
+      "feedback": {
+        "metin": "وسایل نقلیه موتوری شامل تمام وسایل نقلیه دارای موتور به جز وسایل نقلیه ریلی (قطار، مترو، تراموا)، موتورگازی‌ها و وسایل نقلیه ویژه معلولان هستند.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 41,
+      "soru": "هنگام خروج از این خیابان باید به چه کسانی حق تقدم بدهید؟",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/41.jpg",
+      "cevaplar": [
+        "عابران پیاده.",
+        "راکبان موتورگازی.",
+        "رانندگان وسایل نقلیه موتوری.",
+        "دوچرخه‌سواران."
+      ],
+      "dogruCevap": [
+        "عابران پیاده.",
+        "راکبان موتورگازی.",
+        "رانندگان وسایل نقلیه موتوری.",
+        "دوچرخه‌سواران."
+      ],
+      "feedback": {
+        "metin": "هنگام خروج از یک مسیر خروجی (ساختار خروجی)، باید به تمام ترافیک دیگر راه بدهید. این نه تنها شامل همه رانندگان، بلکه شامل عابران پیاده نیز می‌شود.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

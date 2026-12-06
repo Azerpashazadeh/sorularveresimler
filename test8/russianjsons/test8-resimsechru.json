@@ -1,0 +1,43 @@
+{
+    "sorular": [
+        {
+            "numara": 26,
+            "soru": "На перекрёстке вы поворачиваете налево, а затем продолжаете движение прямо. В каких ситуациях вы правильно заняли полосу перед поворотом?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.4.gif"
+            ],
+            "feedback": {
+                "metin": "Вы правильно заняли полосу в верхней правой и обеих нижних ситуациях. Если для поворота налево отведено несколько полос, по общему правилу следует держаться как можно правее — то есть занимать правую из левоповоротных полос, если нет причины ехать левее. В верхней левой ситуации вы без необходимости заняли крайнюю левую полосу на свободной дороге (тогда как в верхней правой и нижней левой ситуациях вы правильно остались в правой из двух полос для поворота налево). В нижней правой ситуации занять левую полосу оправданно и разрешено, поскольку так вы опередите более медленный грузовик.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 47,
+            "soru": "Кому из этих участников дорожного движения вы обязаны уступить дорогу, если они приближаются справа на равнозначном перекрёстке?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.3.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.2.jpg"
+            ],
+            "feedback": {
+                "metin": "Человек на роликовых коньках приравнивается к пешеходу, так же как и человек, ведущий велосипед в руках. А вот всадник или погонщик, ведущий лошадь либо скот, по ПДД относится к категории водителей. Следовательно, на равнозначном перекрёстке необходимо уступить дорогу ведущему лошадь, приближающемуся справа.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

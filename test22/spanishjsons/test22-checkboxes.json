@@ -1,0 +1,27 @@
+{
+    "sorular": [
+        {
+            "numara": 22,
+            "soru": "¿Quiénes tienen permitido utilizar el carril situado más a la derecha en esta situación?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test22/22.jpg",
+            "cevaplar": [
+                "Conductores de autobuses de línea.",
+                "Conductores de turismos.",
+                "Conductores de vehículos prioritarios de emergencia.",
+                "Conductores de camiones.",
+                "Conductores de autocares."
+            ],
+            "dogruCevap": [
+                "Conductores de autobuses de línea.",
+                "Conductores de vehículos prioritarios de emergencia.",
+                "Conductores de autocares."
+            ],
+            "feedback": {
+                "metin": "El panel luminoso electrónico situado sobre el carril derecho indica que este carril solo puede ser utilizado por conductores de autobuses, lo que incluye tanto a conductores de autobuses de línea como de autocares. Los conductores de vehículos prioritarios de emergencia también están autorizados a utilizar los carriles reservados a determinados usuarios, por lo que también pueden circular por él. Los conductores de turismos y camiones no tienen permitido utilizar aquí el carril situado más a la derecha.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

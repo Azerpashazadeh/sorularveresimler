@@ -1,0 +1,633 @@
+{
+    "sorular": [
+        {
+            "numara": 1,
+            "soru": "¿Cuándo tiene permitido reanudar la marcha?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/1.jpg",
+            "cevaplar": [
+                "Cuando se hayan apagado las luces rojas.",
+                "Cuando las barreras estén levantadas.",
+                "Cuando deje de sonar la campana."
+            ],
+            "dogruCevap": "Cuando se hayan apagado las luces rojas.",
+            "feedback": {
+                "metin": "Este paso a nivel cuenta con barreras y señales luminosas. Cuando va a pasar un tren, se encienden las luces rojas, suena la campana y bajan las barreras; una vez bajadas las barreras, la campana deja de sonar. Cuando el tren ha pasado, suben las barreras y, a continuación, se apagan las luces rojas: solo entonces puede reanudar la marcha.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 2,
+            "soru": "¿Puede transportar pasajeros dentro de una caravana remolcada?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/2.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "Está prohibido transportar personas en una caravana remolcada en movimiento. Las personas solo pueden viajar en vehículos acondicionados y autorizados para el transporte de pasajeros.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 3,
+            "soru": "¿Está adelantando correctamente en esta situación?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/3.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "No está dejando suficiente distancia lateral al adelantar. Al adelantar o rebasar vehículos de dos ruedas como bicicletas, ciclomotores y ciclomotores ligeros (snorfietsen), conviene mantener una separación lateral aproximada de entre uno y un metro y medio.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 5,
+            "soru": "¿Es prudente conducir así?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/5.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "Si lleva las suelas de los zapatos mojadas o cubiertas de nieve, aumenta considerablemente el riesgo de que el pie resbale de los pedales. Limpie y seque siempre el calzado mojado antes de conducir.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 7,
+            "soru": "¿Está obligado a girar a la derecha aquí?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/7.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "En esta situación no está obligado a girar a la derecha. La señal amarilla indica únicamente un itinerario de desvío, que no es de seguimiento obligatorio.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 10,
+            "soru": "Quiere girar a la derecha. ¿Puede cambiarse ya al carril derecho?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/10.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "Una vez que la marca vial de bloques se convierte en una línea continua, ya no está permitido cambiar de carril. Debe permanecer en su carril actual.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 11,
+            "soru": "¿Es una maniobra especial tomar una salida (entrar en el carril de deceleración)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/11.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "Sí.",
+            "feedback": {
+                "metin": "Tanto abandonar la calzada principal por un carril de salida como incorporarse desde un carril de aceleración tienen la consideración de maniobras especiales.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 12,
+            "soru": "¿Cómo debe adelantar a un jinete?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/12.jpg",
+            "cevaplar": [
+                "Lo más rápido y fluido posible.",
+                "Despacio y manteniendo suficiente distancia lateral.",
+                "Tocando brevemente el claxon antes de adelantar."
+            ],
+            "dogruCevap": "Despacio y manteniendo suficiente distancia lateral.",
+            "feedback": {
+                "metin": "Si desea adelantar a un jinete, hágalo a una velocidad moderada y adaptada (por ejemplo, en torno a 15 km/h si está cerca) y guardando una amplia separación lateral. No toque el claxon, ya que podría asustar al caballo.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 13,
+            "soru": "¿Es obligatorio llevar un extintor en el turismo?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/13.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "En los Países Bajos no es obligatorio llevar un extintor en el turismo, aunque aumenta la seguridad. Si lleva un extintor en el coche, asegúrese de que esté bien fijado y al alcance de la mano.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 14,
+            "soru": "¿Puede detenerse aquí brevemente para dejar bajar a un pasajero?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/14.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "Sí.",
+            "feedback": {
+                "metin": "Está prohibido estacionar o esperar sobre la marca vial ajedrezada (de cuadros blancos y negros) de una parada de autobús o, si no existe dicha marca, a menos de 12 metros de la señal de parada. La única excepción es detenerse el tiempo estrictamente necesario para subir o bajar pasajeros de inmediato, lo cual sí está permitido incluso sobre la marca ajedrezada.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 15,
+            "soru": "¿Quién debe rellenar el parte amistoso en caso de accidente con daños materiales?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/15.jpg",
+            "cevaplar": [
+                "La policía.",
+                "Ambas partes implicadas en el accidente.",
+                "Únicamente el causante del accidente."
+            ],
+            "dogruCevap": "Ambas partes implicadas en el accidente.",
+            "feedback": {
+                "metin": "Si se ve implicado en un accidente, las dos partes implicadas deben rellenar conjuntamente el anverso del parte europeo de accidente (Declaración Amistosa de Accidente). Cada parte conserva un ejemplar para remitirlo a su aseguradora, completando el reverso por separado. Si solo hay daños materiales leves, no es necesario llamar a la policía salvo que existan irregularidades, como la negativa a identificarse o mostrar el permiso de conducir, o la falta de seguro.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 16,
+            "soru": "¿Están obligadas las mujeres en avanzado estado de embarazo a llevar puesto el cinturón de seguridad?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/16.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "Sí.",
+            "feedback": {
+                "metin": "Las mujeres embarazadas, al igual que cualquier otro ocupante, deben llevar abrochado el cinturón de seguridad de tres puntos de forma reglamentaria, procurando colocar la banda pélvica lo más baja posible por debajo del abdomen.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 17,
+            "soru": "¿Debe esperar que salgan conductores por la derecha en esta intersección?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/17.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "La señalización indica que la calle transversal es una vía de sentido único (señal C-4) cerrada en sentido contrario para todos los conductores, sin panel de excepción. Por lo tanto, no deben salir conductores por la derecha.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 19,
+            "soru": "¿Debe detenerse aquí al inicio del carril de aceleración y esperar una oportunidad para incorporarse?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/19.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "No debe detenerse al principio del carril de aceleración. Avance a baja velocidad en paralelo a la retención por el carril de aceleración e incorpórese en cuanto se presente el primer hueco seguro.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 20,
+            "soru": "¿A quién debe ceder el paso en esta situación?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/20.jpg",
+            "cevaplar": [
+                "Solo a los conductores.",
+                "A todos los usuarios de la vía.",
+                "Solo a los vehículos de motor."
+            ],
+            "dogruCevap": "A todos los usuarios de la vía.",
+            "feedback": {
+                "metin": "Al realizar una maniobra especial debe ceder el paso a todos los demás usuarios de la vía, incluidos los peatones.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 21,
+            "soru": "¿Tiene permitido adelantar al camión?",
+            "video": "https://azerpashazadeh.github.io/sorularveresimler/test23/21.mp4",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "La niebla es demasiado densa para ver si se aproxima tráfico en sentido contrario. Adelantar aquí no es seguro y, por lo tanto, está prohibido.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 22,
+            "soru": "¿Se aplican en las bifurcaciones en Y las mismas normas de prioridad que en las demás intersecciones?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/22.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "Sí.",
+            "feedback": {
+                "metin": "En una bifurcación en Y confluyen tres tramos de vía y se aplican exactamente las mismas normas de prioridad que en cualquier otra intersección. Si no hay señales de prioridad, tienen preferencia los conductores que se aproximan por la derecha.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 23,
+            "soru": "¿Qué debe hacer si el pedal del freno empieza a vibrar durante una frenada de emergencia en un coche equipado con ABS?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/23.jpg",
+            "cevaplar": [
+                "Soltar por completo el pedal del freno.",
+                "Soltar un instante el pedal del freno y volver a pisarlo.",
+                "Mantener el pedal del freno pisado a fondo."
+            ],
+            "dogruCevap": "Mantener el pedal del freno pisado a fondo.",
+            "feedback": {
+                "metin": "Durante una frenada de emergencia en un vehículo con ABS, notará que el pedal del freno vibra al pisarlo con fuerza. Esto se debe a que el ABS regula la presión de frenado para evitar que las ruedas se bloqueen. Si suelta (aunque sea brevemente) el pedal en ese momento, el coche no frenará al máximo y la distancia de detención aumentará. Mantenga el pedal pisado con firmeza hasta detenerse.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 24,
+            "soru": "¿A qué distancia del coche debe colocar el triángulo de preseñalización de peligro?",
+            "resim": "",
+            "cevaplar": [
+                "15 metros.",
+                "30 metros.",
+                "50 metros."
+            ],
+            "dogruCevap": "30 metros.",
+            "feedback": {
+                "metin": "Si su vehículo queda inmovilizado en la calzada por avería y supone un peligro que los demás conductores no puedan advertir a tiempo, debe señalizarlo con un triángulo de peligro (o bien encendiendo las luces de emergencia). Cuando coloque el triángulo, debe situarlo a unos 30 metros del vehículo en dirección al tráfico que se aproxima.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 25,
+            "soru": "¿Es seguro esperar ayuda aquí tras sufrir una avería?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/25.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "Si sufre una avería y se detiene en el arcén de emergencia, debe situarse detrás de la barrera de seguridad (guardarrail) para esperar al servicio de asistencia.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 26,
+            "soru": "¿En qué lados está obligado un remolque a llevar catadióptricos (reflectantes)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/26.jpg",
+            "cevaplar": [
+                "Solo en la parte trasera.",
+                "Solo en la parte delantera y trasera.",
+                "En la parte delantera, en la trasera y en ambos laterales."
+            ],
+            "dogruCevap": "En la parte delantera, en la trasera y en ambos laterales.",
+            "feedback": {
+                "metin": "Todo remolque debe llevar dos catadióptricos rojos triangulares en la parte trasera, dos catadióptricos blancos en la parte delantera y catadióptricos ámbar en ambos laterales (el último lateral más próximo a la zaga puede ser rojo).",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 27,
+            "soru": "¿En cuál de las dos situaciones tiene prioridad de paso el tractor?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/27.jpg",
+            "cevaplar": [
+                "Solo en la situación A.",
+                "Solo en la situación B.",
+                "En ambas situaciones."
+            ],
+            "dogruCevap": "En ambas situaciones.",
+            "feedback": {
+                "metin": "Usted sale por una construcción de salida (vado o salida de zona residencial/peatonal) y, por lo tanto, debe ceder el paso a todo el tráfico. En este caso no se aplica la norma de «el giro corto va antes que el giro amplio», de modo que el tractor tiene prioridad de paso en ambas situaciones.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 28,
+            "soru": "¿Está obligado a prestar auxilio si presencia un accidente de tráfico?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/28.jpg",
+            "cevaplar": [
+                "Solo si usted mismo está implicado en el accidente.",
+                "Solo si posee un certificado de primeros auxilios o formación sanitaria.",
+                "Es obligatorio si no hay ayuda suficiente en el lugar."
+            ],
+            "dogruCevap": "Es obligatorio si no hay ayuda suficiente en el lugar.",
+            "feedback": {
+                "metin": "Por ley, toda persona que presencie un accidente está obligada a prestar el auxilio que esté a su alcance. Está prohibido dejar desamparada a una persona herida en el lugar de un accidente, aunque usted no haya intervenido en él. Si presencia un siniestro y todavía no hay suficientes personas atendiendo la emergencia, debe detenerse y ayudar, además de facilitar sus datos de contacto si fuera necesario como testigo.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 30,
+            "soru": "¿Puede circular con los limpiaparabrisas averiados?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/30.jpg",
+            "cevaplar": [
+                "Sí, siempre que todavía disponga de visibilidad suficiente.",
+                "No. Tanto el limpiaparabrisas delantero como el trasero deben funcionar correctamente.",
+                "No. Únicamente el limpiaparabrisas trasero puede estar averiado."
+            ],
+            "dogruCevap": "No. Únicamente el limpiaparabrisas trasero puede estar averiado.",
+            "feedback": {
+                "metin": "El parabrisas delantero de todo turismo debe contar con un sistema limpiaparabrisas que funcione correctamente y garantice buena visibilidad al conductor, por lo que no está permitido circular si el limpiaparabrisas delantero no funciona. En cambio, sí está permitido circular aunque el limpia-luneta trasero esté averiado.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 31,
+            "soru": "¿Puede cargar y descargar mercancías aquí?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/31.jpg",
+            "cevaplar": [
+                "Sí. Y no es necesario usar disco de estacionamiento para ello.",
+                "No. Aquí solo se permite subir o bajar pasajeros.",
+                "Sí. Pero debe colocar un disco de estacionamiento."
+            ],
+            "dogruCevap": "Sí. Y no es necesario usar disco de estacionamiento para ello.",
+            "feedback": {
+                "metin": "La línea azul delimita una zona de disco de estacionamiento donde los vehículos de motor de más de dos ruedas deben exhibir el disco para estacionar. Sin embargo, cargar y descargar mercancías de inmediato —al igual que subir o bajar pasajeros— se considera detenerse y no estacionar, por lo que está permitido aquí sin necesidad de colocar el disco de estacionamiento.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 32,
+            "soru": "¿Se aplica también este límite de velocidad cuando no hay operarios trabajando en la vía?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/32.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "Sí.",
+            "feedback": {
+                "metin": "Esta combinación de señales se aplica en todo momento, incluso cuando no haya operarios trabajando en las obras. La calzada puede ser temporalmente más estrecha o presentar gravilla, desniveles u otras alteraciones que exigen moderar la velocidad. Si las señales dejan de ser aplicables temporalmente o aún no han entrado en vigor, se giran o se tapan.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 33,
+            "soru": "¿Qué advertencia indica este testigo?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/33.jpg",
+            "cevaplar": [
+                "Hay una avería en el sistema de airbags.",
+                "El cinturón de seguridad no está abrochado.",
+                "El reposacabezas no está ajustado correctamente."
+            ],
+            "dogruCevap": "Hay una avería en el sistema de airbags.",
+            "feedback": {
+                "metin": "Este testigo luminoso advierte de un fallo o avería en el sistema de airbags.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 35,
+            "soru": "¿En cuál de estos semáforos debe contar con posible tráfico en sentido contrario?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/35.jpg",
+            "cevaplar": [
+                "En el semáforo A.",
+                "En el semáforo B.",
+                "En los semáforos A y B."
+            ],
+            "dogruCevap": "En el semáforo A.",
+            "feedback": {
+                "metin": "En el semáforo A (luz circular), tanto el tráfico de su sentido como el que viene de frente pueden tener luz verde simultáneamente para girar o seguir recto, por lo que las trayectorias pueden cruzarse. En el semáforo B (flecha luminosa), el giro a la izquierda está protegido frente al sentido contrario, de modo que no debe encontrarse con tráfico en conflicto.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 36,
+            "soru": "¿Qué alumbrado debe utilizar de día cuando la lluvia reduce gravemente la visibilidad?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/36.jpg",
+            "cevaplar": [
+                "Luces de circulación diurna.",
+                "Luces de carretera.",
+                "Luces de cruce o luces antiniebla delanteras."
+            ],
+            "dogruCevap": "Luces de cruce o luces antiniebla delanteras.",
+            "feedback": {
+                "metin": "En caso de mala visibilidad por lluvia intensa, reduzca siempre la velocidad, evite adelantar y aumente la distancia de seguridad. Asegúrese de llevar encendidas las luces de cruce y/o las luces antiniebla delanteras. La luz antiniebla trasera está prohibida con lluvia por riesgo de deslumbramiento; solo puede utilizarse con niebla o nevada cuando la visibilidad sea inferior a 50 metros.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 37,
+            "soru": "¿Puede salir de aquí dando marcha atrás?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/37.jpg",
+            "cevaplar": [
+                "No, no puede ni dar la vuelta ni dar marcha atrás.",
+                "Sí, puede dar marcha atrás, pero no dar la vuelta.",
+                "No, puede dar la vuelta, pero no dar marcha atrás."
+            ],
+            "dogruCevap": "No, no puede ni dar la vuelta ni dar marcha atrás.",
+            "feedback": {
+                "metin": "En una autopista o autovía (Autoweg) está prohibido cambiar de sentido (dar la vuelta) y circular marcha atrás. Esta prohibición rige también en los ramales de entrada y salida.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 39,
+            "soru": "¿Está obligado a llevar luz de marcha atrás un remolque con una masa máxima autorizada de 650 kg?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/39.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "Está permitido que un remolque o caravana lleve una o dos luces de marcha atrás, pero no es obligatorio mientras su masa máxima autorizada no supere los 750 kg.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 43,
+            "soru": "¿Qué tipo de alumbrado debe utilizarse aquí?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/43.jpg",
+            "cevaplar": [
+                "Luces de circulación diurna.",
+                "Luces de posición.",
+                "Luces de cruce."
+            ],
+            "dogruCevap": "Luces de cruce.",
+            "feedback": {
+                "metin": "Encienda siempre las luces de cruce con antelación antes de entrar en un túnel. Las luces de posición no iluminan lo suficiente y, con las luces de circulación diurna, las luces traseras no siempre permanecen encendidas.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 44,
+            "soru": "¿Qué indica esta línea central verde?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/44.jpg",
+            "cevaplar": [
+                "Que circula por una reserva natural.",
+                "Que circula por una autovía (Autoweg).",
+                "Que está prohibido adelantar."
+            ],
+            "dogruCevap": "Que circula por una autovía (Autoweg).",
+            "feedback": {
+                "metin": "La franja verde situada entre las dos líneas blancas centrales indica que circula por una autovía regional (Autoweg), donde el límite general de velocidad es de 100 km/h salvo señalización en contrario.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 45,
+            "soru": "¿Cuándo tiene permitido adelantar inmediatamente antes de un paso de peatones?",
+            "resim": "",
+            "cevaplar": [
+                "Cuando haya comprobado que ningún peatón se dispone a cruzar.",
+                "Solo cuando se trate de un vehículo pequeño y lento.",
+                "Nunca está permitido."
+            ],
+            "dogruCevap": "Nunca está permitido.",
+            "feedback": {
+                "metin": "Está prohibido adelantar a otros vehículos inmediatamente antes de un paso de peatones o sobre él, incluidos ciclistas, conductores de ciclomotores y de ciclomotores ligeros (snorfietsen). Incluso aunque vea que no hay peatones a punto de cruzar, no tiene permitido adelantar aquí.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 47,
+            "soru": "¿Qué debe hacer si el turismo rojo le adelanta indebidamente por la derecha?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/47.jpg",
+            "cevaplar": [
+                "Acelerar y tocar el claxon.",
+                "Aumentar la velocidad y cambiarse al carril derecho.",
+                "Dejar pasar al otro conductor."
+            ],
+            "dogruCevap": "Dejar pasar al otro conductor.",
+            "feedback": {
+                "metin": "Por norma general se adelanta por la izquierda. Si otro conductor le adelanta por la derecha donde está prohibido, no intente darle una lección ni obstaculizarle, ya que es demasiado peligroso: permítale completar la maniobra con seguridad. Compruebe además que usted no esté circulando innecesariamente por el carril izquierdo y regrese al carril derecho en cuanto sea seguro hacerlo.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 48,
+            "soru": "¿Se ha situado correctamente para girar en esta intersección?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test23/48.jpg",
+            "cevaplar": [
+                "Sí.",
+                "No."
+            ],
+            "dogruCevap": "No.",
+            "feedback": {
+                "metin": "Mientras espera para girar a la izquierda ya ha girado las ruedas hacia ese lado. Si otro vehículo le golpea por detrás, su coche saldrá proyectado directamente contra el tráfico en sentido contrario. Al esperar en el carril de preselección, mantenga siempre las ruedas rectas mirando hacia delante hasta iniciar el giro.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 49,
+            "soru": "¿En qué consisten las luces de estacionamiento?",
+            "resim": "",
+            "cevaplar": [
+                "La luz de circulación diurna combinada con la luz trasera.",
+                "La luz de posición delantera combinada con la luz trasera.",
+                "Las luces de cruce combinadas con las luces traseras."
+            ],
+            "dogruCevap": "La luz de posición delantera combinada con la luz trasera.",
+            "feedback": {
+                "metin": "El alumbrado de estacionamiento sirve para señalizar la presencia de un vehículo estacionado en la oscuridad. No es una lámpara independiente, sino que consiste en las luces de posición delanteras encendidas en combinación con las luces traseras.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 50,
+            "soru": "¿Quién es responsable cuando se utiliza un vehículo para participar en carreras ilegales en la vía pública?",
+            "resim": "",
+            "cevaplar": [
+                "Únicamente el propietario del vehículo.",
+                "Únicamente el conductor del vehículo.",
+                "Tanto el conductor como el propietario del vehículo."
+            ],
+            "dogruCevap": "Tanto el conductor como el propietario del vehículo.",
+            "feedback": {
+                "metin": "Está prohibido realizar carreras de velocidad con otros conductores en la vía pública. Tanto el conductor como el propietario o titular del vehículo pueden ser considerados responsables.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

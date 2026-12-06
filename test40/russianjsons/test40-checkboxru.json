@@ -1,0 +1,48 @@
+{
+  "sorular": [
+    {
+      "numara": 28,
+      "soru": "Что разрешается делать в этом месте?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test40/28.jpg",
+      "cevaplar": [
+        "Ожидать прибытия пассажира.",
+        "Парковаться с парковочным разрешением для людей с инвалидностью.",
+        "Высаживать пассажира.",
+        "Совершить короткий телефонный звонок.",
+        "Разгружать тяжёлый груз."
+      ],
+      "dogruCevap": [
+        "Высаживать пассажира.",
+        "Разгружать тяжёлый груз."
+      ],
+      "feedback": {
+        "metin": "Этот знак обозначает место для погрузки и разгрузки. Здесь разрешается останавливаться для погрузки или разгрузки грузов значительного веса или габаритов, а также для посадки и высадки пассажиров. Однако парковка здесь запрещена. Поэтому совершение короткого телефонного звонка и ожидание пассажира запрещены, так как всё это считается парковкой. Парковка с разрешением для людей с инвалидностью здесь также запрещена: она допускается в зоне действия знака E-1 (не более 3 часов), но не на месте для погрузки и разгрузки.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 33,
+      "soru": "Каких водителей вам разрешается обгонять за этим знаком?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test40/33.jpg",
+      "cevaplar": [
+        "Велосипедистов.",
+        "Водителей сельскохозяйственных машин.",
+        "Водителей мопедов.",
+        "Водителей грузовых автомобилей.",
+        "Мотоциклистов."
+      ],
+      "dogruCevap": [
+        "Велосипедистов.",
+        "Водителей мопедов."
+      ],
+      "feedback": {
+        "metin": "Этот знак запрещает обгон одних механических транспортных средств другими. Это означает, что обгонять любые механические транспортные средства запрещено. Велосипедисты и водители мопедов не относятся к этой категории, поэтому их обгонять разрешается. Обратите внимание: микроавтомобили (brommobielen) приравниваются в правилах к механическим транспортным средствам, и обгонять их здесь запрещено.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

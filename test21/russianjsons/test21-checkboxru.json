@@ -1,0 +1,49 @@
+{
+    "sorular": [
+        {
+            "numara": 1,
+            "soru": "Где разрешено двигаться всаднику при отсутствии дорожки для верховой езды?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test21/1.jpg",
+            "cevaplar": [
+                "По пешеходной дорожке.",
+                "По велосипедной дорожке.",
+                "По дорожке для велосипедов и мопедов.",
+                "По проезжей части.",
+                "По обочине."
+            ],
+            "dogruCevap": [
+                "По проезжей части.",
+                "По обочине."
+            ],
+            "feedback": {
+                "metin": "При наличии дорожки для верховой езды всадник обязан использовать её. Если такой дорожки нет, всаднику разрешается двигаться по проезжей части или по обочине. Использовать велосипедную дорожку, дорожку для велосипедов и мопедов или пешеходную дорожку всаднику запрещено.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 7,
+            "soru": "Какими транспортными средствами запрещено управлять во время действия запрета на вождение (rijverbod)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test21/7.jpg",
+            "cevaplar": [
+                "Легковым автомобилем.",
+                "Велосипедом.",
+                "Легкомоторным мопедом (snorfiets).",
+                "Микроавтомобилем (brommobiel)."
+            ],
+            "dogruCevap": [
+                "Легковым автомобилем.",
+                "Велосипедом.",
+                "Легкомоторным мопедом (snorfiets).",
+                "Микроавтомобилем (brommobiel)."
+            ],
+            "feedback": {
+                "metin": "Во время действия запрета на вождение (rijverbod) вам запрещено управлять вообще любыми транспортными средствами. Таким образом, запрещено управлять не только легковым автомобилем, но и микроавтомобилем (brommobiel), мопедом или легкомоторным мопедом (snorfiets), и даже ездить на велосипеде не разрешается.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

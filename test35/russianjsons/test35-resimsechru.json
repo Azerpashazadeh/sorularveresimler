@@ -1,0 +1,43 @@
+{
+  "sorular": [
+    {
+      "numara": 5,
+      "soru": "Какой знак разрешает вам повернуть налево?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/5.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/5.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/5.3.gif"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/5.1.gif"
+      ],
+      "feedback": {
+        "metin": "Знак C3 обозначает дорогу с односторонним движением, по которой можно ехать только в указанном направлении; повернуть налево при этом знаке можно. Знак C4 указывает на дорогу с односторонним движением, на которую можно въехать только направо — поворот налево здесь запрещён. Знак D4 предписывает обязательное направление движения только прямо, поэтому поворот налево запрещён.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 23,
+      "soru": "Вы высаживаете пассажира. В какой ситуации это разрешено?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.4.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test35/resimdensech/23.4.jpg"
+      ],
+      "feedback": {
+        "metin": "В ситуациях вверху слева, вверху справа и внизу справа стоянка запрещена, но разрешена остановка для высадки пассажира: рядом с автомобилями, припаркованными параллельно краю проезжей части, перед въездом/выездом и вдоль прерывистой жёлтой линии. Только в нижней левой ситуации запрещены и стоянка, и остановка, так как вдоль бордюра нанесена сплошная жёлтая линия.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

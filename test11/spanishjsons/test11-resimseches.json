@@ -1,0 +1,42 @@
+{
+    "sorular": [
+        {
+            "numara": 7,
+            "soru": "¿En qué situaciones debe dejar pasar primero al otro usuario de la vía?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.4.gif"
+            ],
+            "feedback": {
+                "metin": "En las dos situaciones superiores no tiene que ceder el paso al otro usuario: al salir de un camino sin pavimentar solo debe ceder el paso a los conductores que circulan por la izquierda y por la derecha en la vía transversal pavimentada, por lo que el peatón (que no es conductor) debe esperar; y respecto al tractor que viene de frente por otro camino sin pavimentar y gira, rige la regla de que quien sigue recto en la misma vía pasa antes que quien gira, así que pasa usted primero. En cambio, en las dos situaciones inferiores el ciclista viene por la derecha y el motociclista por la izquierda sobre la vía pavimentada: ambos son conductores y tienen prioridad sobre usted que sale de una vía sin pavimentar.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 24,
+            "soru": "¿Qué señal se aplica siempre a ambos lados de la calzada?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.3.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.2.jpg"
+            ],
+            "feedback": {
+                "metin": "La señal de zona E-1 (la señal central) establece una zona de estacionamiento prohibido y se aplica siempre a ambos lados de la calzada en todas las calles dentro de la zona. En cambio, las señales individuales E-1 (prohibido estacionar) y E-2 (prohibido parar y estacionar) rigen únicamente en el lado de la calzada donde están colocadas.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

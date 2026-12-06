@@ -1,0 +1,51 @@
+{
+    "sorular": [
+        {
+            "numara": 30,
+            "soru": "Каких водителей следует ожидать на проезжей части этой дороги?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test10/30.jpg",
+            "cevaplar": [
+                "Водителей мопедов.",
+                "Водителей микроавтомобилей (brommobielen).",
+                "Водителей скоростных электровелосипедов (speed pedelec).",
+                "Велосипедистов.",
+                "Водителей лёгких мопедов (snorfietsen)."
+            ],
+            "dogruCevap": [
+                "Водителей мопедов.",
+                "Водителей микроавтомобилей (brommobielen).",
+                "Водителей скоростных электровелосипедов (speed pedelec).",
+                "Велосипедистов.",
+                "Водителей лёгких мопедов (snorfietsen)."
+            ],
+            "feedback": {
+                "metin": "Рядом с проезжей частью расположена необязательная велосипедная дорожка (знак G-13 с надписью «fietspad»). Велосипедисты вправе пользоваться ею по желанию, но могут ехать и по проезжей части. Водителям лёгких мопедов (snorfietsen) разрешено заезжать на необязательную велодорожку только с выключенным двигателем внутреннего сгорания (или бесшумным электроприводом), поэтому с работающим ДВС они едут по проезжей части. Остальным перечисленным водителям въезд на эту дорожку запрещён вовсе. Следовательно, на проезжей части можно встретить всех перечисленных водителей.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 48,
+            "soru": "Кто из перечисленных участников дорожного движения имеет преимущество при приближении справа в жилой зоне (Erf)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test10/48.jpg",
+            "cevaplar": [
+                "Пешеход.",
+                "Человек, ведущий лошадь.",
+                "Велосипедист.",
+                "Водитель легкового автомобиля."
+            ],
+            "dogruCevap": [
+                "Человек, ведущий лошадь.",
+                "Велосипедист.",
+                "Водитель легкового автомобиля."
+            ],
+            "feedback": {
+                "metin": "В жилой зоне (Erf) действуют те же правила очерёдности проезда на перекрёстках, что и за её пределами: на равнозначных пересечениях вы обязаны уступать дорогу только водителям, приближающимся справа. Пешеходы к категории водителей не относятся, поэтому преимущества по правилу «помехи справа» не имеют. Ведущий лошадь, велосипедист и водитель легкового автомобиля являются водителями, поэтому при приближении справа имеют преимущество.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

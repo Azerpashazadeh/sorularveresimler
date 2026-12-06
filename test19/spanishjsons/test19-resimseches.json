@@ -1,0 +1,43 @@
+{
+    "sorular": [
+        {
+            "numara": 29,
+            "soru": "¿En qué situaciones está prohibido adelantar?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/29.4.gif"
+            ],
+            "feedback": {
+                "metin": "Está prohibido adelantar en las situaciones superior izquierda, superior derecha e inferior derecha: no se permite adelantar justo antes de una intersección peligrosa sin visibilidad ni en una curva sin visibilidad, y tampoco está permitido adelantar justo antes de un paso de peatones o sobre él. En la situación inferior izquierda sí está permitido adelantar: la señal F-3 prohíbe adelantar únicamente a los camiones (pero sí pueden ser adelantados), y las líneas blancas centrales son discontinuas, por lo que pueden cruzarse aunque haya una franja verde entre ellas.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 45,
+            "soru": "¿Con qué placa debe señalizar una carga que sobresale más de un metro por la parte trasera de un remolque?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/45.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/45.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/45.3.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test19/resimdensech/45.2.jpg"
+            ],
+            "feedback": {
+                "metin": "Cuando una carga indivisible sobresale más de un metro por detrás del remolque, debe señalizarse con un panel cuadrado de franjas diagonales blancas y rojas. El panel blanco y negro indica el estrechamiento o final de un arcén, mientras que el triángulo rojo truncado corresponde a los vehículos lentos (como tractores agrícolas).",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

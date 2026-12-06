@@ -1,0 +1,46 @@
+{
+    "sorular": [
+        {
+            "numara": 28,
+            "soru": "Кого вы обязаны пропустить перед собой в данной ситуации?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test18/28.jpg",
+            "cevaplar": [
+                "Пешехода.",
+                "Водителя мопеда.",
+                "Велосипедиста."
+            ],
+            "dogruCevap": [
+                "Пешехода.",
+                "Водителя мопеда.",
+                "Велосипедиста."
+            ],
+            "feedback": {
+                "metin": "Водитель мопеда и велосипедист движутся по пересекаемой главной дороге, а перед вами установлены знак B-6 и разметка «зубы акулы» — поэтому вы обязаны уступить дорогу им обоим. Пешеход же продолжает движение прямо по той же дороге, с которой вы собираетесь повернуть, поэтому по правилу преимущества прямого направления перед поворотом вы обязаны пропустить и пешехода.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 45,
+            "soru": "Какие сведения указываются на пластиковом свидетельстве о регистрации транспортного средства (kentekencard)?",
+            "resim": "",
+            "cevaplar": [
+                "Сведения о страховании транспортного средства.",
+                "Сведения о периодическом техническом осмотре (APK).",
+                "Сведения о собственнике или владельце (держателе) транспортного средства.",
+                "Технические характеристики двигателя."
+            ],
+            "dogruCevap": [
+                "Сведения о собственнике или владельце (держателе) транспортного средства.",
+                "Технические характеристики двигателя."
+            ],
+            "feedback": {
+                "metin": "В свидетельстве о регистрации транспортного средства содержатся данные о собственнике или владельце (держателе), а также технические данные самого автомобиля (цвет, рабочий объём и мощность двигателя, тип топлива, разрешённая максимальная масса и др.). Сведения о прохождении техосмотра (APK) указываются в отдельном акте техосмотра, а данные о страховке — в страховом полисе (зелёной карте).",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

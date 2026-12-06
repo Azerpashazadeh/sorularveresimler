@@ -1,0 +1,45 @@
+{
+    "sorular": [
+        {
+            "numara": 26,
+            "soru": "Вы хотите повернуть направо. В каких ситуациях вы правильно заняли заблаговременное положение перед поворотом?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.4.gif"
+            ],
+            "feedback": {
+                "metin": "Правильно выполнено перестроение в верхней левой, верхней правой и нижней правой ситуациях. В верхней левой ситуации велосипедная полоса отделена сплошной линией, поэтому заезжать на неё нельзя — как и в нижней левой ситуации (поэтому нижняя левая ситуация является единственной неправильной). В верхней правой ситуации при повороте нужно уступить дорогу пешеходам, и чтобы не перегораживать велополосу во время ожидания, разумнее остановиться левее неё. В нижней правой ситуации велополоса отделена прерывистой линией, поэтому лучше перестроиться на неё, чтобы не ждать за автомобилем, поворачивающим налево.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 30,
+            "soru": "В какой ситуации разрешено опережение справа?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.2.gif"
+            ],
+            "feedback": {
+                "metin": "Правильные ответы — две верхние ситуации. Трамвай разрешается обгонять как слева, так и справа. Также разрешено опережение справа от блок-разметки, если обгоняемый автомобиль движется слева от неё. В двух нижних ситуациях опережение справа запрещено: в нижней левой нельзя опережать справа автомобиль, без необходимости занимающий левую полосу (следует дождаться его перестроения вправо), а в нижней правой вы едете по открытой полосе для движения в часы пик (spitsstrook), которая является обычной полосой движения, где опережение справа без затора запрещено.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

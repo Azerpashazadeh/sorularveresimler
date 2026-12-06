@@ -1,0 +1,43 @@
+{
+    "sorular": [
+        {
+            "numara": 26,
+            "soru": "En la intersección gira a la izquierda y después continúa recto. ¿En qué situaciones se ha colocado correctamente en el carril?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/26.4.gif"
+            ],
+            "feedback": {
+                "metin": "Se ha colocado correctamente en la situación superior derecha y en las dos situaciones inferiores. Cuando hay dos carriles para girar en la misma dirección, debe mantenerse lo más a la derecha posible salvo motivo justificado: en la situación superior izquierda utiliza sin necesidad el carril izquierdo para girar cuando el derecho está libre, mientras que en la superior derecha ocupa correctamente el derecho. En la situación inferior izquierda tampoco hay motivo para situarse a la izquierda, por lo que permanece correctamente en el derecho; en la inferior derecha sí está justificado usar el carril izquierdo, ya que así puede adelantar al camión, que es más lento.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 47,
+            "soru": "¿A quién debe ceder el paso si se aproxima por la derecha en una intersección sin prioridad señalizada?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.3.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test8/resimdensech/47.2.jpg"
+            ],
+            "feedback": {
+                "metin": "Una persona en patines en línea se considera peatón, al igual que alguien que camina llevando una bicicleta de la mano. En cambio, un jinete o una persona que guía caballos o ganado a pie se considera conductor según las normas de tráfico neerlandesas. Por ello, quien guía al caballo tiene prioridad de paso si se aproxima por la derecha en una intersección sin prioridad señalizada.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

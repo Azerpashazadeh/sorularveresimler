@@ -1,0 +1,51 @@
+{
+    "sorular": [
+        {
+            "numara": 30,
+            "soru": "در اینجا باید انتظار حضور کدام رانندگان و راکبان را روی سوارهرو داشته باشید؟",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test10/30.jpg",
+            "cevaplar": [
+                "راکبان موتورگازی (bromfiets).",
+                "رانندگان بروم‌موبیل (brommobiel).",
+                "راکبان دوچرخه برقی سریع (speed pedelec).",
+                "دوچرخه‌سواران.",
+                "راکبان موتورگازی سبک (snorfiets)."
+            ],
+            "dogruCevap": [
+                "راکبان موتورگازی (bromfiets).",
+                "رانندگان بروم‌موبیل (brommobiel).",
+                "راکبان دوچرخه برقی سریع (speed pedelec).",
+                "دوچرخه‌سواران.",
+                "راکبان موتورگازی سبک (snorfiets)."
+            ],
+            "feedback": {
+                "metin": "در کنار سوارهرو یک مسیر دوچرخه غیراجباری قرار دارد. دوچرخه‌سواران مجاز به استفاده از این مسیر هستند اما الزامی به آن ندارند و می‌توانند بین سوارهرو و مسیر دوچرخه انتخاب کنند. راکبان موتورگازی سبک (snorfiets) تنها با موتور بنزینی خاموش مجاز به استفاده از مسیر دوچرخه غیراجباری هستند و سایر راکبان موتوری اصلاً مجاز به ورود به این مسیر نیستند؛ بنابراین باید انتظار حضور تمامی گزینه‌های ذکرشده را در سطح سوارهرو داشته باشید.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 48,
+            "soru": "در داخل منطقه مسکونی (Erf)، کدام کاربران جاده در صورتی که از سمت راست نزدیک شوند حق تقدم دارند؟",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test10/48.jpg",
+            "cevaplar": [
+                "عابر پیاده.",
+                "هدایت‌کننده اسب.",
+                "دوچرخه‌سوار.",
+                "راننده خودروی سواری."
+            ],
+            "dogruCevap": [
+                "هدایت‌کننده اسب.",
+                "دوچرخه‌سوار.",
+                "راننده خودروی سواری."
+            ],
+            "feedback": {
+                "metin": "قوانین حق تقدم در داخل منطقه مسکونی (Erf) دقیقاً مشابه خارج از آن است. در تقاطع‌های هم‌ارزش فقط باید به «رانندگانی» که از سمت راست می‌آیند حق تقدم بدهید. عابران پیاده راننده محسوب نمی‌شوند و حق تقدم ندارند؛ اما هدایت‌کنندگان اسب، دوچرخه‌سواران و رانندگان خودروی سواری همگی راننده محسوب می‌شوند و هنگام آمدن از سمت راست حق تقدم دارند.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

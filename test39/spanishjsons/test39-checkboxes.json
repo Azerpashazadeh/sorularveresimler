@@ -1,0 +1,48 @@
+{
+  "sorular": [
+    {
+      "numara": 4,
+      "soru": "¿Qué vehículos no le está permitido conducir cuando su permiso de conducir está suspendido?",
+      "resim": "",
+      "cevaplar": [
+        "Bicicleta.",
+        "Cuadriciclo ligero (brommobiel).",
+        "Ciclomotor ligero (snorfiets).",
+        "Turismo."
+      ],
+      "dogruCevap": [
+        "Cuadriciclo ligero (brommobiel).",
+        "Ciclomotor ligero (snorfiets).",
+        "Turismo."
+      ],
+      "feedback": {
+        "metin": "Cuando su permiso de conducir está suspendido, no le está permitido conducir ningún vehículo propulsado a motor (motorrijtuig). Por lo tanto, no solo está prohibido conducir un turismo, sino también un cuadriciclo ligero (brommobiel), un ciclomotor o un ciclomotor ligero (snorfiets). Una bicicleta no es un motorrijtuig, por lo que sí puede seguir circulando en bicicleta.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 34,
+      "soru": "¿Qué vehículos debe esperar que vengan en sentido contrario?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test39/34.jpg",
+      "cevaplar": [
+        "Camiones.",
+        "Motocicletas.",
+        "Bicicletas.",
+        "Ciclomotores.",
+        "Turismos."
+      ],
+      "dogruCevap": [
+        "Bicicletas.",
+        "Ciclomotores."
+      ],
+      "feedback": {
+        "metin": "Esta combinación de señales indica una calle de sentido único que solo se aplica a los vehículos mostrados en el panel complementario. Dicho panel muestra dos símbolos: una motocicleta (se aplica a todas las motocicletas) y un turismo de frente (se aplica a todos los vehículos de motor de más de dos ruedas). Esto significa que la señal superior rige para todos los vehículos de motor, por lo que no debe esperar vehículos de motor en sentido contrario. Los ciclistas y los conductores de ciclomotores sí pueden circular en sentido contrario, ya que no son vehículos de motor.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

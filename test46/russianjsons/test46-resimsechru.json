@@ -1,0 +1,61 @@
+{
+  "sorular": [
+    {
+      "numara": 2,
+      "soru": "В какой ситуации разрешается остановиться для погрузки или разгрузки груза?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.4.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/2.4.jpg"
+      ],
+      "feedback": {
+        "metin": "В ситуациях вверху слева, внизу слева и внизу справа разрешается ненадолго остановиться для погрузки или разгрузки груза. В ситуациях вверху слева и внизу слева при парковке требуется парковочный диск, но на погрузку и разгрузку это требование не распространяется. В ситуации внизу справа запрещена только парковка. В ситуации вверху справа остановка запрещена полностью, кроме посадки или высадки пассажиров, поэтому погрузка и разгрузка там запрещены.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 15,
+      "soru": "Какой символ предупреждает о низком напряжении аккумулятора?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/15.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/15.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/15.3.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/15.2.jpg"
+      ],
+      "feedback": {
+        "metin": "Первый символ указывает на неисправную лампу. Второй символ предупреждает о низком напряжении аккумулятора, а третий — о низком уровне охлаждающей жидкости.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 17,
+      "soru": "Где не следует ожидать появления водителей слева?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/17.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/17.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/17.3.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test46/resimdensech/17.1.jpg"
+      ],
+      "feedback": {
+        "metin": "При знаке C-4 не следует ожидать водителей слева: этот знак обозначает улицу с односторонним движением налево, поэтому водители могут приближаться справа. Знак D-5 предписывает обязательное направление движения, но не исключает встречного транспорта. Знак L-9 указывает, что улица слева — тупик, однако водители всё равно могут выезжать оттуда.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

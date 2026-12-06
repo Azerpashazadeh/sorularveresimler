@@ -1,0 +1,650 @@
+{
+  "sorular": [
+    {
+      "numara": 1,
+      "soru": "Можно ли повернуть здесь налево?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/1.jpg",
+      "cevaplar": [
+        "Да, здесь можно повернуть налево.",
+        "Здесь можно повернуть как налево, так и направо.",
+        "Нет, здесь можно повернуть только направо."
+      ],
+      "dogruCevap": "Нет, здесь можно повернуть только направо.",
+      "feedback": {
+        "metin": "Вы подъезжаете к дороге с односторонним движением, движение по которой в направлении, противоположном стрелке, запрещено. Поэтому здесь обязательно повернуть направо.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 2,
+      "soru": "К какой категории участников дорожного движения относится этот человек?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/2.jpg",
+      "cevaplar": [
+        "Погонщики лошадей или скота.",
+        "Пешеходы.",
+        "Водители."
+      ],
+      "dogruCevap": "Пешеходы.",
+      "feedback": {
+        "metin": "Этот участник дорожного движения относится к категории пешеходов: он не управляет транспортным средством и не является погонщиком. Собака не относится к категории лошадей или домашнего скота.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 4,
+      "soru": "Можно ли также управлять мотоциклом с водительским удостоверением на легковой автомобиль?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/4.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Для управления мотоциклом необходимо получить отдельное водительское удостоверение — категории A.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 5,
+      "soru": "Разрешено ли вам въехать на эту дорогу, буксируя красный автомобиль?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/5.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Буксируемый автомобиль по закону относится к категории прицепов. Знак показывает, что эта дорога закрыта для механических транспортных средств с прицепами. Въезд сюда вам запрещён.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 6,
+      "soru": "Нужно ли включать указатель поворота при выезде из этого остановочного кармана?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/6.jpg",
+      "cevaplar": [
+        "Да, это обязательно.",
+        "Только если приближается другой транспорт.",
+        "Нет, это не обязательно."
+      ],
+      "dogruCevap": "Да, это обязательно.",
+      "feedback": {
+        "metin": "Выезд из остановочного кармана у края дороги является особым манёвром. Вы обязаны подать сигнал указателем поворота независимо от того, приближается ли в этот момент другой транспорт.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 8,
+      "soru": "Что вам следует сделать в этой ситуации?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/8.gif",
+      "cevaplar": [
+        "Снизить скорость, подать световой сигнал и осторожно съехать на обочину.",
+        "Подать звуковой сигнал, подать световой сигнал и осторожно съехать на обочину.",
+        "Подать световой сигнал и выехать на противоположную сторону дороги."
+      ],
+      "dogruCevap": "Снизить скорость, подать световой сигнал и осторожно съехать на обочину.",
+      "feedback": {
+        "metin": "Если встречный автомобиль при обгоне неверно оценил дистанцию, предупредите его световыми сигналами. Максимально снизьте скорость в пределах своей полосы и при необходимости на низкой скорости осторожно съезжайте на обочину.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 9,
+      "soru": "Какое освещение следует использовать при стоянке в тёмное время суток на проезжей части вне населённого пункта?",
+      "resim": "",
+      "cevaplar": [
+        "Ближний свет фар.",
+        "Габаритные огни и задние фонари.",
+        "Освещение не требуется."
+      ],
+      "dogruCevap": "Габаритные огни и задние фонари.",
+      "feedback": {
+        "metin": "Водители механических транспортных средств с более чем двумя колёсами обязаны включать габаритные огни и задние фонари при остановке или стоянке на проезжей части вне населённых пунктов. Это правило действует как в тёмное время суток, так и днём при серьёзном ухудшении видимости.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 10,
+      "soru": "Обязаны ли вы уступить дорогу пешеходу?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/10.jpg",
+      "cevaplar": [
+        "Нет, потому что здесь нет пешеходного перехода.",
+        "Да, потому что пешеход продолжает движение прямо по той же дороге.",
+        "Нет, пешеходы никогда не имеют преимущества."
+      ],
+      "dogruCevap": "Да, потому что пешеход продолжает движение прямо по той же дороге.",
+      "feedback": {
+        "metin": "Пешеход движется вам навстречу по той же дороге. Вы собираетесь повернуть, а пешеход продолжает движение прямо. При повороте вы обязаны уступить дорогу всем участникам движения, продолжающим движение прямо по той же дороге, включая пешеходов.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 12,
+      "soru": "Что следует сделать, если загорелся этот индикатор?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/12.jpg",
+      "cevaplar": [
+        "Немедленно остановиться и вызвать службу техпомощи на дороге.",
+        "Остановиться в безопасном месте и проверить освещение.",
+        "Ничего, это означает, что вы включили фары."
+      ],
+      "dogruCevap": "Остановиться в безопасном месте и проверить освещение.",
+      "feedback": {
+        "metin": "Этот индикатор указывает на неисправность в системе освещения. Останавливаться сию же секунду не нужно, но найдите безопасное место — например, парковку — и проверьте световые приборы на наличие перегоревших ламп, заменив их по возможности. Всегда держите в машине запасные лампы. Если заменить лампу самостоятельно невозможно, как можно скорее сделайте это в автосервисе.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 13,
+      "soru": "В каком из вариантов велосипедист имеет преимущество перед вами?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/13.jpg",
+      "cevaplar": [
+        "Только в варианте A.",
+        "Только в варианте B.",
+        "В обоих вариантах."
+      ],
+      "dogruCevap": "В обоих вариантах.",
+      "feedback": {
+        "metin": "Хотя дорожные знаки и разметка имеют приоритет над общими правилами, разметка «зубья акулы» регулирует очерёдность только по отношению к пересекаемой дороге. Поскольку велосипедист движется по одной дороге с вами (навстречу вам), наличие «зубьев акулы» на взаимный приоритет между вами не влияет: здесь продолжает действовать правило «транспорт, движущийся прямо по той же дороге, имеет преимущество перед поворачивающим». Поэтому велосипедист имеет преимущество в обоих вариантах.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 14,
+      "soru": "Следует ли вам ожидать появления скоростных электровелосипедов (speed pedelec) на этой проезжей части?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/14.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Водители скоростных электровелосипедов (speed pedelec) подчиняются правилам для мопедов: они движутся по совмещённой веломопедной дорожке (знак G-12a), а при её отсутствии — по проезжей части. Ездить по обычной велодорожке (знак G-11, как на снимке) им запрещено, поэтому здесь они обязаны двигаться по проезжей части вместе с автомобилями.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 16,
+      "soru": "Для чего полиция может взять тест слюны?",
+      "resim": "",
+      "cevaplar": [
+        "Для проверки на употребление алкоголя.",
+        "Для проверки на употребление наркотиков.",
+        "Для проверки на приём лекарств."
+      ],
+      "dogruCevap": "Для проверки на употребление наркотиков.",
+      "feedback": {
+        "metin": "Полиция может провести тест слюны при подозрении на употребление наркотиков. Если тест показывает, что водитель, возможно, употреблял наркотики, в полицейском участке проводится анализ крови.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 17,
+      "soru": "В каком случае разрешается обгонять только справа, а не слева?",
+      "resim": "",
+      "cevaplar": [
+        "При обгоне трамвая.",
+        "Непосредственно перед круговым перекрёстком или на нём.",
+        "Если водитель впереди собирается повернуть налево."
+      ],
+      "dogruCevap": "Если водитель впереди собирается повернуть налево.",
+      "feedback": {
+        "metin": "Если водитель впереди включил левый указатель поворота и занял положение для поворота налево, объезжать его разрешается только справа — обгон слева в такой ситуации запрещён и опасен для жизни. Трамвай можно обгонять как слева, так и справа в зависимости от наличия места. Перед круговым перекрёстком и на нём также разрешён обгон с обеих сторон.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 18,
+      "soru": "Правильно ли закреплён страховочный (разрывной) трос на автомобиле?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/18.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Страховочный трос никогда нельзя просто набрасывать петлёй на фаркоп — его необходимо крепить к специальной проушине или крюку. В данном примере это требование выполнено, поэтому трос закреплён правильно.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 20,
+      "soru": "Вы хотите проехать прямо. Обязаны ли вы уступить дорогу встречному мотоциклисту?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/20.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Нет: вы с мотоциклистом находитесь на одной дороге, вы продолжаете движение прямо, а мотоциклист собирается повернуть налево. Транспорт, движущийся прямо по той же дороге, имеет преимущество перед поворачивающим.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 21,
+      "soru": "Какое освещение следует использовать в тоннеле в дневное время?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/21.jpg",
+      "cevaplar": [
+        "Габаритные огни.",
+        "Дневные ходовые огни.",
+        "Ближний свет фар."
+      ],
+      "dogruCevap": "Ближний свет фар.",
+      "feedback": {
+        "metin": "В тоннеле всегда необходимо использовать ближний свет фар — как днём, так и ночью.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 22,
+      "soru": "Разрешено ли управлять автомобилем с неисправной выхлопной системой?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/22.jpg",
+      "cevaplar": [
+        "Да, но только если выхлоп не издаёт слишком сильный шум.",
+        "Да, но только если из-за этого двигатель не перегревается.",
+        "Нет, ездить с неисправной выхлопной системой запрещено."
+      ],
+      "dogruCevap": "Нет, ездить с неисправной выхлопной системой запрещено.",
+      "feedback": {
+        "metin": "Если выхлопная система неисправна, управлять автомобилем запрещено. Повреждённый глушитель создаёт сильный лишний шум, его части могут отвалиться на дорогу, а кроме того, в салон или наружу могут выделяться опасные газы. Всегда следите за техническим состоянием автомобиля.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 23,
+      "soru": "Что необходимо сделать перед началом поездки?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/23.jpg",
+      "cevaplar": [
+        "Очистить от снега весь автомобиль.",
+        "Очистить от снега только лобовое стекло и передние боковые стёкла.",
+        "Очистить от снега все стёкла."
+      ],
+      "dogruCevap": "Очистить от снега весь автомобиль.",
+      "feedback": {
+        "metin": "Необходимо очистить от снега весь автомобиль. По закону у вас должен быть свободный обзор через лобовое и передние боковые стёкла рядом с водителем, а фары и номерной знак должны быть хорошо видны. Кроме того, вы не имеете права подвергать опасности других участников движения кусками снега и льда, слетающими с автомобиля во время езды.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 25,
+      "soru": "Какой может быть максимальная высота легкового автомобиля вместе с грузом?",
+      "resim": "",
+      "cevaplar": [
+        "Максимум 2,55 метра.",
+        "Максимум 3,25 метра.",
+        "Максимум 4,00 метра."
+      ],
+      "dogruCevap": "Максимум 4,00 метра.",
+      "feedback": {
+        "metin": "Максимальная высота легкового автомобиля вместе с грузом составляет 4 метра.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 28,
+      "soru": "Правильно ли вы остановились в ожидании возможности проехать?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/28.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Остановиться перед боковым выездом с прилегающей территории, оставив просвет для выезжающего/въезжающего транспорта при стоящем впереди потоке, разрешено и способствует разгрузке движения — при условии, что вы не блокируете перекрёсток и не создаёте опасности или помех другим потокам.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 30,
+      "soru": "Указана ли здесь рекомендуемая скорость?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/30.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Здесь указано ограничение скорости. В данном случае знак A1 размещён на цветном фоне, чтобы лучше привлекать внимание. Рекомендуемая скорость обозначается квадратным синим знаком с белыми цифрами.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 31,
+      "soru": "Какому риску вы подвергаетесь в этой ситуации?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/31.jpg",
+      "cevaplar": [
+        "Вы не сможете увидеть транспорт, приближающийся справа.",
+        "Автомобиль перед вами может откатиться назад и врезаться в ваш автомобиль.",
+        "Вы не увидите, когда загорится зелёный сигнал светофора."
+      ],
+      "dogruCevap": "Автомобиль перед вами может откатиться назад и врезаться в ваш автомобиль.",
+      "feedback": {
+        "metin": "Если вы остановитесь так близко к другому автомобилю на подъёме, существует риск, что перед началом движения он сначала откатится назад и столкнётся с вашим автомобилем. Всегда разумно соблюдать достаточную дистанцию до впереди идущего транспортного средства, даже при остановке. Это важно не только из-за риска отката назад, но и для того, чтобы вы могли объехать этот автомобиль, если он не сможет тронуться из-за поломки.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 32,
+      "soru": "Обязаны ли вы уступить дорогу этому участнику дорожного движения при переходе проезжей части?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/32.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Слепым людям (их можно узнать по белой трости с красными кольцами), переходящим дорогу, необходимо уступать дорогу, даже если нет пешеходного перехода. Это правило распространяется и на людей с ограниченной подвижностью, например, пользующихся тростью, ходунками или роллатором. Однако оно не распространяется на людей в инвалидной коляске или на транспортном средстве для инвалидов.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 33,
+      "soru": "Разрешено ли вам остановиться здесь?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/33.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Остановка и стоянка непосредственно на пешеходном переходе или ближе 5 метров от него запрещены.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 34,
+      "soru": "Разрешено ли управлять автомобилем, если стояночный тормоз работает неисправно?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/34.jpg",
+      "cevaplar": [
+        "Да, но только если остальные тормоза исправны.",
+        "Да, исправный стояночный тормоз не является обязательным.",
+        "Нет, стояночный тормоз всегда должен работать исправно."
+      ],
+      "dogruCevap": "Нет, стояночный тормоз всегда должен работать исправно.",
+      "feedback": {
+        "metin": "Автомобиль всегда должен быть оснащён исправно работающим стояночным тормозом. Если он не работает или работает неисправно, управлять таким автомобилем запрещено.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 36,
+      "soru": "В чём разница между летними и зимними шинами?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/36.jpg",
+      "cevaplar": [
+        "В рисунке протектора и форме шины.",
+        "В составе резиновой смеси и рисунке протектора.",
+        "В составе резиновой смеси и форме шины."
+      ],
+      "dogruCevap": "В составе резиновой смеси и рисунке протектора.",
+      "feedback": {
+        "metin": "Состав резиновой смеси у зимних шин отличается от летних. На холоде резина летней шины твердеет, тогда как резина зимней шины остаётся мягкой при низких температурах, обеспечивая лучшее сцепление с дорогой. Рисунок протектора зимней шины также отличается и разработан для максимального сцепления на снегу. Обратите внимание, что глубина основных канавок протектора зимней шины должна составлять не менее 4 мм.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 37,
+      "soru": "Безопасно ли здесь вливаться в поток со скоростью 60 км/ч?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/37.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Безопасное перестроение с полосы разгона означает выезд со скоростью потока на основной проезжей части. По гектометровому столбику и наличию обочины (аварийной полосы) видно, что вы выезжаете на автомагистраль, где остальной транспорт движется со скоростью около 100–130 км/ч, а заторов нет. Перестроение на слишком низкой скорости может быть опасным для других водителей. Хотя выезд со скоростью 60 км/ч формально не запрещён, в данной ситуации он небезопасен.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 38,
+      "soru": "Разрешено ли вам обогнать мотоцикл справа?",
+      "video": "https://azerpashazadeh.github.io/sorularveresimler/test32/38.mp4",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Обгон как слева, так и справа разрешён непосредственно перед перекрёстком с круговым движением, а также на самом кольце.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 40,
+      "soru": "Можете ли вы считаться начинающим водителем в возрасте 36 лет?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/40.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Каждый, кто получает водительское удостоверение впервые, считается начинающим водителем в течение как минимум 5 лет независимо от возраста. Даже в 36 лет вы можете быть начинающим водителем, если получили права после 31 года.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 41,
+      "soru": "Разрешено ли вам совершать обгон по вторникам в 9:30 утра?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/41.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Запрет обгона в указанные на знаке часы распространяется только на грузовые автомобили. На вас действие этого знака не распространяется.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 42,
+      "soru": "Правильно ли вы припарковались?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/42.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Запрещается парковаться таким образом, чтобы создавать помехи или опасность для других участников движения. В показанной ситуации проезд между вашим и другим припаркованным автомобилем практически заблокирован, что запрещено.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 43,
+      "soru": "Как правильно пользоваться аварийным молотком?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/43.jpg",
+      "cevaplar": [
+        "Ударить в середину лобового стекла.",
+        "Ударить в угол бокового стекла.",
+        "Ударить в нижнюю часть бокового стекла."
+      ],
+      "dogruCevap": "Ударить в угол бокового стекла.",
+      "feedback": {
+        "metin": "Всегда следует разбивать боковое стекло, поскольку лобовое стекло изготовлено из многослойного стекла (триплекса): оно может треснуть, но из-за плёнки между слоями осколки останутся скреплёнными вместе. Самое уязвимое место бокового стекла — его угол. Поэтому наносите сильный удар стальным остриём именно в угол стекла.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 44,
+      "soru": "Нужно ли включать указатель поворота при съезде с кругового перекрёстка?",
+      "resim": "",
+      "cevaplar": [
+        "Нет, включать указатель поворота запрещено.",
+        "Нет, но можно включить правый указатель поворота.",
+        "Да, необходимо включить правый указатель поворота."
+      ],
+      "dogruCevap": "Да, необходимо включить правый указатель поворота.",
+      "feedback": {
+        "metin": "Круговые перекрёстки фактически представляют собой дороги с односторонним движением, на которых возможны только повороты направо. При съезде с кольца необходимо всегда включать правый указатель поворота.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 45,
+      "soru": "Правильно и безопасно ли перевозится этот ребёнок?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/45.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Нет: во-первых, подголовник поднят слишком высоко (его верхний край должен находиться вровень с макушкой головы ребёнка для защиты головы и шеи при ударе); во-вторых, на ребёнке надета толстая зимняя куртка, мешающая плотному прилеганию ремня безопасности.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 46,
+      "soru": "Что считается очень густым туманом?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/46.jpg",
+      "cevaplar": [
+        "Видимость до 50 метров.",
+        "Видимость до 100 метров.",
+        "Видимость до 200 метров."
+      ],
+      "dogruCevap": "Видимость до 50 метров.",
+      "feedback": {
+        "metin": "Очень густым туманом считается видимость менее 50 метров. При видимости от 50 до 100 метров туман считается густым.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 47,
+      "soru": "Какой знак указывает, что вы обязаны всегда остановиться?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/47.jpg",
+      "cevaplar": [
+        "Знак B6.",
+        "Знак B7.",
+        "Оба знака."
+      ],
+      "dogruCevap": "Знак B7.",
+      "feedback": {
+        "metin": "Оба знака означают: уступите дорогу водителям на пересекаемой дороге. При знаке B6 вы можете продолжить движение без остановки, если на пересекаемой дороге нет приближающихся водителей. При знаке B7 вы всегда обязаны сначала полностью остановиться.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 48,
+      "soru": "Рекомендуется ли заменить ремни безопасности после столкновения?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/48.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Да.",
+      "feedback": {
+        "metin": "Защитные свойства ремня безопасности значительно снижаются, если он уже сработал при дорожно-транспортном происшествии. После аварии всегда следует заменить ремни безопасности.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 49,
+      "soru": "Можно ли кататься здесь на роликовых коньках?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/49.jpg",
+      "cevaplar": [
+        "Да, на роликовых коньках можно самостоятельно выбирать часть дороги.",
+        "Нет, кататься на роликовых коньках запрещено на дорогах без тротуара, пешеходной или велосипедной дорожки.",
+        "Да, но только если отсутствует тротуар, пешеходная, велосипедная или вело-мопедная дорожка."
+      ],
+      "dogruCevap": "Да, но только если отсутствует тротуар, пешеходная, велосипедная или вело-мопедная дорожка.",
+      "feedback": {
+        "metin": "Лица, передвигающиеся на средствах, не являющихся транспортными средствами (например, на роликовых коньках, скейтборде или самокате), обязаны пользоваться тротуаром, пешеходной, велосипедной или вело-мопедной дорожкой. Если ничего из этого нет, им разрешается двигаться по проезжей части.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 50,
+      "soru": "Следует ли вам остановиться здесь и ждать возможности встроиться в поток?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/50.jpg",
+      "cevaplar": [
+        "Да.",
+        "Нет."
+      ],
+      "dogruCevap": "Нет.",
+      "feedback": {
+        "metin": "Останавливаться в начале полосы разгона нельзя. Медленно двигайтесь по полосе разгона вдоль затора и плавно перестройтесь при первой подходящей возможности.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

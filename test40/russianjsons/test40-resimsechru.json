@@ -1,0 +1,59 @@
+{
+  "sorular": [
+    {
+      "numara": 8,
+      "soru": "После какого знака вам разрешено выполнить разворот?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.3.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.3.jpg"
+      ],
+      "feedback": {
+        "metin": "Выполнить разворот разрешено только после знака H-2. Этот знак обозначает конец населённого пункта. Знак G-1 обозначает автомагистраль (Autosnelweg), а знак G-3 — дорогу для автомобилей (Autoweg). На дорогах обоих этих типов разворот запрещён.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "В какой ситуации вам разрешено припарковаться на левой стороне проезжей части?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/19.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/19.2.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/19.1.jpg"
+      ],
+      "feedback": {
+        "metin": "На улице с односторонним движением нет запрета на парковку с левой стороны проезжей части — в этом случае вы можете спокойно припарковаться слева. В зоне запрета стоянки парковка запрещена с обеих сторон проезжей части. Если же установлен отдельный знак E-1 (стоянка запрещена) без надписи «zone», то на левой стороне парковка разрешена.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 32,
+      "soru": "Вы останавливаетесь, чтобы совершить телефонный звонок. В какой ситуации это разрешено?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.4.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.4.jpg"
+      ],
+      "feedback": {
+        "metin": "Остановка для телефонного разговора считается не кратковременной остановкой, а парковкой. Она запрещена рядом со сплошной жёлтой линией, как в ситуации вверху слева, а также на расстоянии менее пяти метров от пешеходного перехода, как в ситуации вверху справа. Парковка разрешена на рекомендованной велополосе (suggestiestrook) или на парковочном месте, как в обеих ситуациях внизу.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

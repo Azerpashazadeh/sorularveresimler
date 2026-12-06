@@ -1,0 +1,49 @@
+{
+  "sorular": [
+    {
+      "numara": 3,
+      "soru": "¿Con qué conductores cruzando debe contar aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/3.jpg",
+      "cevaplar": [
+        "Conductores de ciclomotores.",
+        "Conductores de microcoches (brommobiel).",
+        "Ciclistas.",
+        "Conductores de bicicletas eléctricas rápidas (speed pedelec).",
+        "Conductores de ciclomotor ligero (snorfietsers)."
+      ],
+      "dogruCevap": [
+        "Conductores de ciclomotores.",
+        "Ciclistas.",
+        "Conductores de bicicletas eléctricas rápidas (speed pedelec).",
+        "Conductores de ciclomotor ligero (snorfietsers)."
+      ],
+      "feedback": {
+        "metin": "La señal J-24 le advierte de ciclistas y conductores de ciclomotores que cruzan. Esto incluye también a los conductores de ciclomotor ligero (snorfietsers) y de bicicletas eléctricas rápidas (speed pedelec). No debe contar aquí con conductores de microcoches (brommobiel), ya que estos deben seguir las normas de los vehículos de motor en lugar de las de los ciclomotores.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 48,
+      "soru": "Con algunos medicamentos debe tener en cuenta que pueden afectar a su capacidad para conducir. ¿Cuándo debe considerarlo siempre?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/48.jpg",
+      "cevaplar": [
+        "Cuando los medicamentos llevan una etiqueta amarilla de advertencia.",
+        "Cuando así se indica en el prospecto del medicamento.",
+        "Cuando los medicamentos han sido recetados por un médico.",
+        "Si los medicamentos se compraron en la farmacia."
+      ],
+      "dogruCevap": [
+        "Cuando los medicamentos llevan una etiqueta amarilla de advertencia.",
+        "Cuando así se indica en el prospecto del medicamento."
+      ],
+      "feedback": {
+        "metin": "En el caso de medicamentos con una etiqueta amarilla y aquellos en cuyo prospecto se indique, debe tener siempre en cuenta que pueden afectar a su capacidad para conducir. Esto puede ocurrir tanto con medicamentos recetados por un médico como con aquellos que se pueden comprar sin receta en la farmacia o droguería. Sin embargo, no todos los medicamentos recetados por un médico afectan a la capacidad para conducir. También puede consultarlo en internet en www.rijveiligmetmedicijnen.nl.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

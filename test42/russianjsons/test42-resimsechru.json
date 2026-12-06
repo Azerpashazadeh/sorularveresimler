@@ -1,0 +1,63 @@
+{
+  "sorular": [
+    {
+      "numara": 18,
+      "soru": "Общая длина вашего легкового автомобиля с прицепом составляет 8 метров. В каких ситуациях вам разрешено продолжать движение в показанной полосе?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.4.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.4.jpg"
+      ],
+      "feedback": {
+        "metin": "Вы занимаете правильную полосу в верхней правой и нижней правой ситуациях. В верхней левой ситуации вы едете в третьей (крайней левой) полосе автомагистрали, хотя при длине состава свыше 7 метров разрешается использовать только две крайние правые полосы. В нижней левой ситуации вы недостаточно держитесь правее: открыта полоса для движения в часы пик (spitsstrook), и вы обязаны двигаться по ней.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "В какой ситуации следует пропустить встречный автомобиль?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.3.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.4.gif"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.3.gif"
+      ],
+      "feedback": {
+        "metin": "В ситуациях вверху слева, вверху справа и внизу слева необходимо уступить дорогу встречному автомобилю. Если на светофоре горит круглый зелёный сигнал и вы поворачиваете налево, встречному потоку также может гореть зелёный, и действует правило: «транспорт, движущийся прямо по той же дороге, имеет преимущество перед поворачивающим» (ситуация вверху справа). Если светофоры не работают, это правило также действует (обе ситуации слева). Только при подъезде к светофору с зелёной стрелкой можно быть уверенным, что встречный поток пропускать не нужно (ситуация внизу справа).",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 22,
+      "soru": "Какой знак обозначает улицу с односторонним движением?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.3.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.1.jpg"
+      ],
+      "feedback": {
+        "metin": "Знак C-4 обозначает улицу с односторонним движением. Этот знак часто устанавливают напротив бокового выезда Т-образного перекрёстка, если на главной дороге организовано одностороннее движение. Знак D-4 означает обязательное направление движения, а знак C-1 — закрытие дороги для движения.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

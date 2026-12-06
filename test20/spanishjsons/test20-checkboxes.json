@@ -1,0 +1,25 @@
+{
+    "sorular": [
+        {
+            "numara": 22,
+            "soru": "¿Qué vehículos entran en la categoría de vehículos automotores (motorrijtuigen), pero no en la categoría de vehículos de motor (motorvoertuigen)?",
+            "resim": "",
+            "cevaplar": [
+                "Tranvía.",
+                "Tractor.",
+                "Vehículos motorizados para personas con discapacidad.",
+                "Ciclomotor."
+            ],
+            "dogruCevap": [
+                "Vehículos motorizados para personas con discapacidad.",
+                "Ciclomotor."
+            ],
+            "feedback": {
+                "metin": "Los únicos vehículos que entran en la categoría de vehículos automotores (motorrijtuigen), pero no en la categoría de vehículos de motor (motorvoertuigen), son los ciclomotores y los vehículos motorizados para personas con discapacidad.\nTodos los demás vehículos pertenecen a ambas categorías o a ninguna de ellas.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

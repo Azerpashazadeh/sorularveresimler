@@ -1,0 +1,51 @@
+{
+  "sorular": [
+    {
+      "numara": 1,
+      "soru": "Каких водителей вам разрешается обгонять за этим знаком?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test47/1.jpg",
+      "cevaplar": [
+        "Мотоциклистов.",
+        "Велосипедистов.",
+        "Водителей грузовых автомобилей.",
+        "Водителей мопедов.",
+        "Водителей сельскохозяйственных машин."
+      ],
+      "dogruCevap": [
+        "Мотоциклистов.",
+        "Велосипедистов.",
+        "Водителей грузовых автомобилей.",
+        "Водителей мопедов.",
+        "Водителей сельскохозяйственных машин."
+      ],
+      "feedback": {
+        "metin": "Этот знак запрещает обгон механических транспортных средств именно водителям грузовых автомобилей. На водителей легковых автомобилей этот знак не распространяется, поэтому вы можете обгонять любые транспортные средства — включая грузовики — если это безопасно.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 33,
+      "soru": "В каких ситуациях вам разрешается остановиться здесь?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test47/33.jpg",
+      "cevaplar": [
+        "Чтобы разгрузить тяжёлый груз.",
+        "Чтобы спросить дорогу.",
+        "Чтобы перенастроить навигатор.",
+        "Чтобы подождать прибытия пассажира.",
+        "Чтобы высадить пассажира."
+      ],
+      "dogruCevap": [
+        "Чтобы разгрузить тяжёлый груз.",
+        "Чтобы высадить пассажира."
+      ],
+      "feedback": {
+        "metin": "Знак E-1 запрещает парковку на данной стороне проезжей части. Здесь разрешается останавливаться только для немедленной посадки или высадки пассажиров, а также для погрузки или разгрузки грузов значительного веса или габаритов. Остановка для уточнения маршрута, настройки навигатора или ожидания пассажира запрещена, так как всё это считается парковкой.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "sorular": [
+    {
+      "numara": 8,
+      "soru": "¿Después de qué señal tiene permitido realizar un cambio de sentido (media vuelta)?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.3.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/8.3.jpg"
+      ],
+      "feedback": {
+        "metin": "Solo está permitido realizar un cambio de sentido después de la señal H-2, que indica el fin de zona urbana (poblado). La señal G-1 indica una autopista (Autosnelweg) y la señal G-3 indica una autovía (Autoweg); en ambos tipos de vía está prohibido realizar un cambio de sentido.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "¿En qué situación tiene permitido estacionar en el lado izquierdo de la calzada?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/19.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/19.2.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/19.1.jpg"
+      ],
+      "feedback": {
+        "metin": "En una calle de sentido único no está prohibido de por sí estacionar en el lado izquierdo de la calzada. Sin embargo, en una zona de estacionamiento prohibido (señal E-1 con «zone», situación izquierda) está prohibido estacionar a ambos lados de la calzada. Si solo hay una señal E-1 individual (sin la palabra «zone», situación derecha), la prohibición de estacionar rige únicamente para el lado de la calzada donde está colocada la señal, por lo que sí está permitido estacionar en el lado izquierdo.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 32,
+      "soru": "Se detiene para hacer una llamada telefónica. ¿En qué situación está permitido hacerlo?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.4.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test40/resimdensech/32.4.jpg"
+      ],
+      "feedback": {
+        "metin": "Detenerse para hacer una llamada telefónica no se considera una parada momentánea, sino estacionamiento. Esto no está permitido junto a una línea amarilla continua, como en la situación superior izquierda. Tampoco está permitido a menos de cinco metros de un paso de peatones, como en la situación superior derecha. Sí está permitido en un carril sugerido para bicicletas o en una plaza de aparcamiento, como en ambas situaciones inferiores.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

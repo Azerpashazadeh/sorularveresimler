@@ -1,0 +1,75 @@
+{
+  "sorular": [
+    {
+      "numara": 1,
+      "soru": "¿Cuáles de estos vehículos son vehículos prioritarios de emergencia?",
+      "resim": "",
+      "cevaplar": [
+        "Vehículo de la Dirección General de Obras Públicas y Gestión del Agua (Rijkswaterstaat) con señales ópticas y acústicas.",
+        "Tranvía.",
+        "Ambulancia con señales ópticas y acústicas.",
+        "Grúas de auxilio en carretera con luces amarillas intermitentes.",
+        "Ambulancia para animales con luces amarillas intermitentes.",
+        "Vehículo perteneciente a un convoy militar."
+      ],
+      "dogruCevap": [
+        "Vehículo de la Dirección General de Obras Públicas y Gestión del Agua (Rijkswaterstaat) con señales ópticas y acústicas.",
+        "Ambulancia con señales ópticas y acústicas."
+      ],
+      "feedback": {
+        "metin": "Solo los vehículos que llevan activadas señales ópticas azules y señales acústicas son vehículos prioritarios de emergencia. Esto incluye vehículos policiales, camiones de bomberos, ambulancias y también determinados vehículos de Rijkswaterstaat autorizados. Todo vehículo autorizado a usar luces azules intermitentes y sirena bitonal pasa a ser un vehículo prioritario en cuanto lleva activadas ambas señales. Los vehículos con luces amarillas intermitentes no son vehículos prioritarios, ni tampoco lo son los tranvías o los vehículos de un convoy militar, aunque disfruten de normas especiales de prioridad.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 42,
+      "soru": "¿A qué conductores tiene permitido adelantar después de esta señal?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test45/42.jpg",
+      "cevaplar": [
+        "Conductores de vehículos agrícolas.",
+        "Conductores de camiones.",
+        "Conductores de ciclomotores.",
+        "Ciclistas.",
+        "Motociclistas."
+      ],
+      "dogruCevap": [
+        "Conductores de vehículos agrícolas.",
+        "Conductores de camiones.",
+        "Conductores de ciclomotores.",
+        "Ciclistas.",
+        "Motociclistas."
+      ],
+      "feedback": {
+        "metin": "Esta señal prohíbe a los conductores de camiones adelantar a otros vehículos de motor. Esto significa que la prohibición no se le aplica a usted al conducir un turismo: puede adelantar a todos estos vehículos —incluidos los camiones— siempre que sea seguro hacerlo.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 43,
+      "soru": "¿A qué conductores se aplica esta señal?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test45/43.jpg",
+      "cevaplar": [
+        "Conductores de motocicletas con sidecar.",
+        "Conductores de camiones.",
+        "Conductores de ciclomotores.",
+        "Conductores de cuadriciclos ligeros (brommobielen).",
+        "Conductores de motocicletas de dos ruedas."
+      ],
+      "dogruCevap": [
+        "Conductores de motocicletas con sidecar.",
+        "Conductores de camiones.",
+        "Conductores de cuadriciclos ligeros (brommobielen)."
+      ],
+      "feedback": {
+        "metin": "La señal C-6 prohíbe el acceso a todos los vehículos de motor de más de dos ruedas. Además de los turismos, esto incluye a las motocicletas con sidecar, camiones, autobuses y también a los cuadriciclos ligeros (brommobielen). Estos últimos deben cumplir las normas de tráfico aplicables a los vehículos de motor, aunque jurídicamente sean ciclomotores.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

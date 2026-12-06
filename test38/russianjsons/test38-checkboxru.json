@@ -1,0 +1,50 @@
+{
+  "sorular": [
+    {
+      "numara": 9,
+      "soru": "В каких ситуациях вам разрешено остановиться здесь?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/9.jpg",
+      "cevaplar": [
+        "Чтобы выгрузить тяжёлую посылку.",
+        "Чтобы высадить пассажира.",
+        "Чтобы спросить дорогу.",
+        "Чтобы прочитать сообщение на телефоне."
+      ],
+      "dogruCevap": [
+        "Чтобы выгрузить тяжёлую посылку.",
+        "Чтобы высадить пассажира.",
+        "Чтобы спросить дорогу.",
+        "Чтобы прочитать сообщение на телефоне."
+      ],
+      "feedback": {
+        "metin": "Знак E1 запрещает стоянку на соответствующей стороне проезжей части, однако он не распространяется на участки дороги, специально предназначенные для парковки. Вы останавливаетесь в парковочном кармане, где стоянка разрешена, поэтому допустимы все перечисленные ситуации.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 38,
+      "soru": "Каких водителей следует ожидать здесь на проезжей части?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/38.jpg",
+      "cevaplar": [
+        "Водителей лёгких мопедов (snorfietsen).",
+        "Водителей микроавтомобилей (brommobielen).",
+        "Водителей скоростных электровелосипедов (speed pedelecs).",
+        "Водителей мопедов (bromfietsen).",
+        "Велосипедистов."
+      ],
+      "dogruCevap": [
+        "Водителей микроавтомобилей (brommobielen).",
+        "Водителей скоростных электровелосипедов (speed pedelecs).",
+        "Водителей мопедов (bromfietsen)."
+      ],
+      "feedback": {
+        "metin": "Рядом с проезжей частью проходит обязательная велосипедная дорожка. Это означает, что только велосипедисты и водители лёгких мопедов (snorfietsen) обязаны ехать по велодорожке вместо проезжей части. Остальным перечисленным водителям въезд на велодорожку запрещён, поэтому их следует ожидать на проезжей части.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

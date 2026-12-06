@@ -1,0 +1,27 @@
+{
+  "sorular": [
+    {
+      "numara": 50,
+      "soru": "از روی کدام خط‌کشی‌ها مجاز به عبور نیستید؟",
+      "resim": "",
+      "cevaplar": [
+        "خط لاین مقطع.",
+        "خط میانی ممتد.",
+        "خط حاشیه ممتد.",
+        "نقطه انشعاب (جداکننده مسیر).",
+        "خط‌کشی‌های هاشورخورده جاده."
+      ],
+      "dogruCevap": [
+        "خط میانی ممتد.",
+        "نقطه انشعاب (جداکننده مسیر).",
+        "خط‌کشی‌های هاشورخورده جاده."
+      ],
+      "feedback": {
+        "metin": "شما فقط مجاز به عبور از خط مقطع هستید و نباید از خط ممتد عبور کنید. خط حاشیه ممتد از این قاعده مستثنی است؛ می‌توانید از روی خط حاشیه ممتد عبور کنید، برای مثال برای پارک در حاشیه جاده یا ورود به جایگاه پارک یا توقفگاه مجاور. هرگز نباید از روی نقطه انشعاب یا خط‌کشی‌های هاشورخورده جاده عبور کنید.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "sorular": [
+    {
+      "numara": 11,
+      "soru": "¿Qué factores influyen en la distancia de detención?",
+      "resim": "",
+      "cevaplar": [
+        "La distancia de frenado.",
+        "El tiempo de reacción.",
+        "La velocidad inicial de circulación.",
+        "Las condiciones meteorológicas.",
+        "La distancia de seguridad."
+      ],
+      "dogruCevap": [
+        "La distancia de frenado.",
+        "El tiempo de reacción.",
+        "La velocidad inicial de circulación.",
+        "Las condiciones meteorológicas."
+      ],
+      "feedback": {
+        "metin": "La distancia de detención es la distancia recorrida desde que se percibe el peligro hasta que el vehículo queda completamente detenido. Incluye la distancia de reacción y la distancia de frenado. Casi todos los factores indicados influyen en la distancia de reacción o en la distancia de frenado. Únicamente la distancia de seguridad no influye en la distancia de detención. Es al contrario: para determinar la distancia de seguridad, debe tener en cuenta la distancia de detención.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "¿Qué está siempre prohibido en una autovía (autoweg)?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/19.jpg",
+      "cevaplar": [
+        "Adelantar.",
+        "Circular a menos de 50 km/h.",
+        "Estacionar en la berma.",
+        "Circular marcha atrás.",
+        "Realizar un cambio de sentido."
+      ],
+      "dogruCevap": [
+        "Estacionar en la berma.",
+        "Circular marcha atrás.",
+        "Realizar un cambio de sentido."
+      ],
+      "feedback": {
+        "metin": "En una autovía (autoweg) está siempre prohibido realizar un cambio de sentido, circular marcha atrás y detenerse o estacionar en la berma. Circular a menos de 50 km/h no está prohibido salvo que cause peligro o molestias. Sin embargo, su vehículo debe poder alcanzar y tener permitido circular a al menos 50 km/h para utilizar la autovía. Adelantar está permitido cuando existe una línea discontinua en el eje de la calzada, siempre que pueda hacerse de forma segura y no haya señales que lo prohíban.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

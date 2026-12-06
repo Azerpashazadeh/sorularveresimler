@@ -1,0 +1,27 @@
+{
+  "sorular": [
+    {
+      "numara": 50,
+      "soru": "¿Qué marcas viales no tiene permitido cruzar?",
+      "resim": "",
+      "cevaplar": [
+        "Línea discontinua de carril.",
+        "Línea continua longitudinal de eje.",
+        "Línea continua de borde.",
+        "Punto de bifurcación.",
+        "Marcas viales rayadas (cebreado)."
+      ],
+      "dogruCevap": [
+        "Línea continua longitudinal de eje.",
+        "Punto de bifurcación.",
+        "Marcas viales rayadas (cebreado)."
+      ],
+      "feedback": {
+        "metin": "Solo tiene permitido cruzar una línea discontinua; no tiene permitido cruzar una línea continua. La línea continua de borde constituye una excepción, ya que puede cruzarla, por ejemplo, para estacionar en el arcén o acceder a una plaza de estacionamiento o apartadero contiguo. Nunca puede circular sobre un punto de bifurcación ni sobre marcas viales rayadas (cebreado).",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

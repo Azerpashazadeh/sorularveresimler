@@ -1,0 +1,50 @@
+{
+  "sorular": [
+    {
+      "numara": 26,
+      "soru": "¿Qué vehículos tienen permitido circular por todos los carriles aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test30/26.jpg",
+      "cevaplar": [
+        "Turismos.",
+        "Camiones.",
+        "Motocicletas.",
+        "Autobuses.",
+        "Turismos con un remolque de 7 metros de longitud."
+      ],
+      "dogruCevap": [
+        "Turismos.",
+        "Camiones.",
+        "Motocicletas.",
+        "Autobuses.",
+        "Turismos con un remolque de 7 metros de longitud."
+      ],
+      "feedback": {
+        "metin": "Esta autopista está dividida en dos bloques de dos carriles para dos direcciones diferentes y está a punto de bifurcarse en dos autopistas distintas. No debe considerarse como una sola calzada de cuatro carriles en un mismo sentido, lo cual se reconoce por las marcas de bloques y los carteles superiores. Por ello, la norma según la cual los camiones y los conjuntos de vehículos más largos solo pueden utilizar los dos carriles de la derecha no se aplica aquí. Ambas direcciones constan de solo dos carriles, que pueden ser utilizados por los conductores de todos los vehículos enumerados.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 29,
+      "soru": "Su turismo tiene una masa máxima autorizada de 2900 kg. ¿Qué remolques tiene permitido remolcar únicamente con su permiso B?",
+      "resim": "",
+      "cevaplar": [
+        "Un remolque con una masa máxima autorizada de 600 kg.",
+        "Un remolque con una masa máxima autorizada de 750 kg.",
+        "Un remolque con una masa máxima autorizada de 900 kg.",
+        "Un remolque con una masa máxima autorizada de 1100 kg."
+      ],
+      "dogruCevap": [
+        "Un remolque con una masa máxima autorizada de 600 kg.",
+        "Un remolque con una masa máxima autorizada de 750 kg."
+      ],
+      "feedback": {
+        "metin": "Con el permiso B puede remolcar todos los remolques con una masa máxima autorizada de hasta 750 kg. Los remolques más pesados solo están permitidos cuando la masa máxima autorizada combinada del turismo y el remolque no supera los 3500 kg. Por tanto, si su turismo tiene una masa máxima autorizada de 2900 kg, solo puede remolcar remolques con una masa máxima autorizada de hasta 750 kg. Para remolques más pesados necesita el permiso BE.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

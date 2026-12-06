@@ -1,0 +1,49 @@
+{
+    "sorular": [
+        {
+            "numara": 1,
+            "soru": "¿Por dónde tiene permitido circular un jinete si no existe una vía ecuestre?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test21/1.jpg",
+            "cevaplar": [
+                "Por la senda peatonal.",
+                "Por la vía ciclista.",
+                "Por la vía para bicicletas y ciclomotores.",
+                "Por la calzada.",
+                "Por el margen."
+            ],
+            "dogruCevap": [
+                "Por la calzada.",
+                "Por el margen."
+            ],
+            "feedback": {
+                "metin": "Un jinete debe utilizar la vía ecuestre si existe. Si no hay vía ecuestre, puede elegir entre la calzada y el margen. Un jinete no tiene permitido utilizar la vía ciclista, la vía para bicicletas y ciclomotores ni la senda peatonal.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 7,
+            "soru": "¿Qué vehículos no tiene permitido conducir durante una prohibición de conducir?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test21/7.jpg",
+            "cevaplar": [
+                "Turismo.",
+                "Bicicleta.",
+                "Ciclomotor ligero (snorfiets).",
+                "Cuadriciclo ligero (brommobiel)."
+            ],
+            "dogruCevap": [
+                "Turismo.",
+                "Bicicleta.",
+                "Ciclomotor ligero (snorfiets).",
+                "Cuadriciclo ligero (brommobiel)."
+            ],
+            "feedback": {
+                "metin": "Durante una prohibición de conducir no tiene permitido conducir ningún vehículo. Por lo tanto, no solo está prohibido conducir un turismo, sino también un cuadriciclo ligero (brommobiel), un ciclomotor o un ciclomotor ligero (snorfiets). Ni siquiera está permitido circular en bicicleta.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

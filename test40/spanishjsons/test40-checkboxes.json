@@ -1,0 +1,48 @@
+{
+  "sorular": [
+    {
+      "numara": 28,
+      "soru": "¿Qué está permitido aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test40/28.jpg",
+      "cevaplar": [
+        "Esperar a que llegue un pasajero.",
+        "Estacionar con una tarjeta de estacionamiento para personas con discapacidad.",
+        "Dejar a un pasajero.",
+        "Hacer una breve llamada telefónica.",
+        "Descargar un paquete pesado."
+      ],
+      "dogruCevap": [
+        "Dejar a un pasajero.",
+        "Descargar un paquete pesado."
+      ],
+      "feedback": {
+        "metin": "Esta señal indica una zona reservada para carga y descarga. Puede detenerse aquí para cargar o descargar mercancías de peso o volumen considerables. También puede dejar o recoger a un pasajero. Sin embargo, no está permitido estacionar aquí. Por lo tanto, hacer una breve llamada telefónica o esperar a que llegue un pasajero no está permitido, ya que todo ello se considera estacionamiento. Tampoco está permitido estacionar con una tarjeta de estacionamiento para personas con discapacidad. Esto sí está permitido junto a una señal E-1 (durante un máximo de 3 horas), pero no en una zona de carga y descarga.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 33,
+      "soru": "¿A qué conductores tiene permitido adelantar después de esta señal?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test40/33.jpg",
+      "cevaplar": [
+        "Ciclistas.",
+        "Conductores de vehículos agrícolas.",
+        "Conductores de ciclomotores.",
+        "Conductores de camiones.",
+        "Motociclistas."
+      ],
+      "dogruCevap": [
+        "Ciclistas.",
+        "Conductores de ciclomotores."
+      ],
+      "feedback": {
+        "metin": "Esta señal indica la prohibición de que los vehículos de motor se adelanten entre sí. Esto significa que no tiene permitido adelantar a ningún vehículo de motor. Los ciclistas y los conductores de ciclomotores no pertenecen a esta categoría, por lo que pueden ser adelantados. Tenga en cuenta que los microcoches (brommobielen) deben tratarse como vehículos de motor y, por tanto, no pueden ser adelantados aquí.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

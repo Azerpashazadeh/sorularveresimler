@@ -1,0 +1,63 @@
+{
+  "sorular": [
+    {
+      "numara": 18,
+      "soru": "Su turismo y el remolque miden en conjunto 8 metros de longitud. ¿En qué situaciones tiene permitido seguir circulando por ese carril?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.3.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.4.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/18.4.jpg"
+      ],
+      "feedback": {
+        "metin": "En las situaciones superior derecha e inferior derecha circula usted en la posición correcta. En la situación superior izquierda ocupa el tercer carril (el más izquierdo de los tres): cuando el conjunto de turismo y remolque supera los 7 metros de longitud, solo tiene permitido utilizar los dos carriles situados más a la derecha. En la situación inferior izquierda no se mantiene suficientemente a la derecha, ya que el carril adicional para horas punta (spitsstrook) está abierto y debe utilizarlo.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "¿En qué situación debe dejar pasar primero al coche que viene en sentido contrario?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.3.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.4.gif"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/19.3.gif"
+      ],
+      "feedback": {
+        "metin": "En las situaciones superior izquierda, superior derecha e inferior izquierda debe dejar pasar primero al coche que viene en sentido contrario. Cuando un semáforo tiene una lente redonda y usted desea girar a la izquierda, el tráfico en sentido contrario puede tener luz verde al mismo tiempo que usted, y sigue aplicándose la norma de que el tráfico que continúa recto por la misma vía tiene prioridad sobre el que gira (situación superior derecha). Si los semáforos están fuera de servicio, también se aplica esta norma (ambas situaciones de la izquierda). Solo cuando se aproxima a un semáforo con flecha verde puede estar seguro de que no tiene que ceder el paso al tráfico en sentido contrario (situación inferior derecha).",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 22,
+      "soru": "¿Qué señal indica una calle de sentido único?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.1.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.2.jpg",
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.3.jpg"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test42/resimdensech/22.1.jpg"
+      ],
+      "feedback": {
+        "metin": "La señal C-4 indica una calle de sentido único. Esta señal suele colocarse frente a una vía secundaria en una intersección en T cuando hay circulación de sentido único en la vía principal. La señal D-4 significa obligación de seguir la dirección de marcha indicada y la señal C-1 indica prohibición de acceso en ambos sentidos.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+    "sorular": [
+        {
+            "numara": 19,
+            "soru": "Длина вашего прицепа составляет 8 метров. В какой ситуации вам разрешено обогнать грузовик?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/19.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/19.2.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/19.2.jpg"
+            ],
+            "feedback": {
+                "metin": "Обогнать грузовик разрешено только в ситуации B. Если общая длина автомобиля с прицепом превышает 7 метров, на автомагистрали с тремя и более полосами разрешается занимать только две крайние правые полосы. В ситуации A вы находитесь в третьей (крайней левой) полосе, выезд на которую такому автопоезду запрещён.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 26,
+            "soru": "В каких ситуациях вы обязаны пропустить другого участника дорожного движения первым?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.4.gif"
+            ],
+            "feedback": {
+                "metin": "Правильные ответы — верхняя правая и нижняя правая ситуации. Во всех четырёх примерах перед вами разметка «зубы акулы» (треугольники уступи дорогу), обязывающая уступать водителям на пересекаемой дороге. В верхней левой ситуации пешеход идёт вдоль пересекаемой дороги, но пешеход водителем не является, поэтому уступать ему по «зубам акулы» вы не обязаны. В верхней правой ситуации пешеход идёт прямо навстречу по той же дороге, с которой вы поворачиваете — действует правило «движущийся прямо по той же дороге идёт раньше поворачивающего», поэтому вы обязаны уступить пешеходу. В нижней левой ситуации и вы, и встречный автомобиль выезжаете из-за «зубов акулы», но у вас короткий (правый) поворот, поэтому первым едете вы. В нижней правой ситуации автомобиль движется по пересекаемой главной дороге, и вы обязаны уступить ему.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

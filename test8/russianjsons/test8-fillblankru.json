@@ -1,0 +1,28 @@
+{
+    "sorular": [
+        {
+            "numara": 8,
+            "soru": "Какова максимально разрешённая скорость движения после этого знака (в км/ч)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test8/8.jpg",
+            "dogruCevap": "80",
+            "feedback": {
+                "metin": "Знак G-4 обозначает конец дороги для автомобилей (Autoweg). Дальше действует стандартное ограничение скорости вне населённого пункта — 80 км/ч.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 31,
+            "soru": "Какова максимально разрешённая скорость для этого автопоезда на данном участке (в км/ч)?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test8/31.jpg",
+            "dogruCevap": "90",
+            "feedback": {
+                "metin": "Для легковых автомобилей с прицепом (разрешённой максимальной массой до 3 500 кг) максимальная разрешённая скорость на загородных дорогах для автомобилей (Autowegen) и автомагистралях составляет 90 км/ч (а на дорогах для автомобилей в пределах населённого пункта — 50 км/ч, если знаками не указано иное).",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

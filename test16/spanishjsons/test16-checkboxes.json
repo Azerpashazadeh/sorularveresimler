@@ -1,0 +1,25 @@
+{
+    "sorular": [
+        {
+            "numara": 11,
+            "soru": "Se ve implicado en un accidente. ¿En qué casos debe llamar al 112?",
+            "resim": "",
+            "cevaplar": [
+                "Si los vehículos han quedado detenidos en un carril para horas punta (spitsstrook) abierto.",
+                "Si solo hay daños leves de chapa.",
+                "Si la otra parte no puede identificarse.",
+                "Si hay personas heridas."
+            ],
+            "dogruCevap": [
+                "Si los vehículos han quedado detenidos en un carril para horas punta (spitsstrook) abierto.",
+                "Si hay personas heridas."
+            ],
+            "feedback": {
+                "metin": "Solo debe llamarse al 112 en situaciones de urgencia real o peligro vital. Tras un accidente, llame al 112 si hay heridos o si los vehículos han quedado inmovilizados en un punto muy peligroso, como un carril para horas punta (spitsstrook) abierto sin arcén. Si únicamente hay daños materiales leves, retire los vehículos a un lugar seguro fuera de la calzada principal lo antes posible. Si la otra parte no lleva identificación o no colabora sin que exista peligro inmediato, llame al teléfono policial de no urgencia (0900-8844) y anote la matrícula, marca, modelo y color del otro vehículo.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

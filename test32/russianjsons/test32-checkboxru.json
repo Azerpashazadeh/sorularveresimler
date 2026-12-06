@@ -1,0 +1,51 @@
+{
+  "sorular": [
+    {
+      "numara": 11,
+      "soru": "Что влияет на остановочный путь?",
+      "resim": "",
+      "cevaplar": [
+        "Тормозной путь.",
+        "Время реакции.",
+        "Начальная скорость движения.",
+        "Погодные условия.",
+        "Дистанция до впереди идущего автомобиля."
+      ],
+      "dogruCevap": [
+        "Тормозной путь.",
+        "Время реакции.",
+        "Начальная скорость движения.",
+        "Погодные условия."
+      ],
+      "feedback": {
+        "metin": "Остановочный путь — это расстояние, пройденное с момента обнаружения опасности до полной остановки. Он складывается из пути за время реакции и тормозного пути. Почти все перечисленные факторы влияют либо на путь за время реакции, либо на тормозной путь. Только дистанция до впереди идущего автомобиля не влияет на остановочный путь. Наоборот: при выборе безопасной дистанции необходимо учитывать остановочный путь.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 19,
+      "soru": "Что всегда запрещено на дороге для автомобилей (Autoweg)?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/19.jpg",
+      "cevaplar": [
+        "Обгон.",
+        "Движение со скоростью ниже 50 км/ч.",
+        "Стоянка на обочине.",
+        "Движение задним ходом.",
+        "Разворот."
+      ],
+      "dogruCevap": [
+        "Стоянка на обочине.",
+        "Движение задним ходом.",
+        "Разворот."
+      ],
+      "feedback": {
+        "metin": "На дороге для автомобилей (Autoweg) всегда запрещены разворот, движение задним ходом, а также остановка или стоянка на обочине. Движение со скоростью ниже 50 км/ч не запрещено, если это не создаёт опасности или помех, однако ваше транспортное средство должно конструктивно развивать скорость не менее 50 км/ч и иметь право с ней двигаться, чтобы выезжать на Autoweg. Обгон разрешён при прерывистой осевой линии, если его можно выполнить безопасно и нет запрещающих знаков.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

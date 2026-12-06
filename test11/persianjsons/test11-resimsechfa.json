@@ -1,0 +1,42 @@
+{
+    "sorular": [
+        {
+            "numara": 7,
+            "soru": "در کدام موقعیت‌ها باید اجازه دهید کاربر دیگر جاده اول عبور کند؟",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/7.4.gif"
+            ],
+            "feedback": {
+                "metin": "در دو موقعیت بالا نیازی به دادن حق تقدم ندارید: هنگام خروج از جاده خاکی فقط باید به «رانندگان» سمت چپ و راست در جاده آسفالته راه بدهید؛ بنابراین عابر پیاده (بالا چپ) باید صبر کند. در موقعیت بالا راست نیز تراکتور از روبه‌رو در جاده خاکی می‌آید و قصد گردش دارد، پس طبق قانون تقدم حرکت مستقیم بر گردش، شما پیش از تراکتور عبور می‌کنید. اما در دو موقعیت پایین، دوچرخه‌سوار از راست و موتورسوار از چپ در جاده آسفالته حرکت می‌کنند و چون شما از جاده خاکی خارج می‌شوید باید به هر دوی آن‌ها حق تقدم بدهید.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 24,
+            "soru": "کدام تابلو همیشه برای هر دو سمت سوارهرو اعتبار دارد؟",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.3.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test11/resimdensech/24.2.jpg"
+            ],
+            "feedback": {
+                "metin": "تابلوی منطقه‌ای E-1 (تابلوی وسط با عبارت ZONE) ممنوعیت پارک در کل محدوده را نشان می‌دهد و همیشه شامل هر دو طرف سوارهرو در سراسر آن منطقه می‌شود. اما تابلوی عادی E-1 (پارک ممنوع) و تابلوی E-2 (توقف ممنوع) فقط برای همان سمت از سوارهرو که در آن نصب شده‌اند اعتبار دارند.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

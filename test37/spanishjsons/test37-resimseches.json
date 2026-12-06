@@ -1,0 +1,45 @@
+{
+  "sorular": [
+    {
+      "numara": 26,
+      "soru": "Quiere girar a la derecha. ¿En qué situaciones se ha situado (preseleccionado) correctamente?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.3.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.4.gif"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/26.4.gif"
+      ],
+      "feedback": {
+        "metin": "En las situaciones superior izquierda, superior derecha e inferior derecha se ha situado correctamente. En la situación superior izquierda no debe invadir el carril bici porque está delimitado por una línea continua; lo mismo ocurre en la situación inferior izquierda, que es por tanto la única respuesta incorrecta. En la situación superior derecha tiene que esperar a los peatones que cruzan recto por la misma vía, de modo que es mejor esperar al lado del carril bici con línea discontinua para no bloquearlo innecesariamente. En la situación inferior derecha conviene situarse sobre el carril bici con línea discontinua para no quedar retenido detrás del vehículo que espera para girar a la izquierda.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 30,
+      "soru": "¿En qué situación está permitido adelantar por la derecha?",
+      "secenekler": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/30.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/30.2.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/30.3.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/30.4.gif"
+      ],
+      "dogruCevap": [
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/30.1.gif",
+        "https://azerpashazadeh.github.io/sorularveresimler/test37/resimdensech/30.2.gif"
+      ],
+      "feedback": {
+        "metin": "Las dos situaciones superiores son correctas: a un tranvía se le puede adelantar tanto por la izquierda como por la derecha, y también está permitido adelantar por la derecha de una marca vial de bloques al vehículo que circula a la izquierda de dicha marca. En las dos situaciones inferiores no está permitido adelantar por la derecha: en la inferior izquierda no puede adelantar por la derecha a un vehículo que circula innecesariamente por el carril izquierdo (debe esperar a que regrese a la derecha), y en la inferior derecha circula por un carril adicional para horas punta (spitsstrook), que funciona como un carril normal donde solo se puede rebasar por la derecha si hay retención o atasco, lo cual no sucede aquí.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

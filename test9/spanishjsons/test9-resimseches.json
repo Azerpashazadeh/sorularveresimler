@@ -1,0 +1,41 @@
+{
+    "sorular": [
+        {
+            "numara": 19,
+            "soru": "Su remolque mide 8 metros de longitud. ¿En qué situación tiene permitido adelantar al camión?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/19.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/19.2.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/19.2.jpg"
+            ],
+            "feedback": {
+                "metin": "Solo en la situación B tiene permitido adelantar al camión. Con un conjunto de turismo y remolque de más de 7 metros de longitud, en la autopista únicamente puede utilizar los dos carriles situados más a la derecha. En la situación A circula por el tercer carril (el izquierdo de los tres); como tiene prohibido circular por él, tampoco puede usarlo para adelantar.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 26,
+            "soru": "¿En qué situaciones debe dejar pasar primero al otro usuario de la vía?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.1.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.3.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.4.gif"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.2.gif",
+                "https://azerpashazadeh.github.io/sorularveresimler/test9/resimdensech/26.4.gif"
+            ],
+            "feedback": {
+                "metin": "Las situaciones superior derecha e inferior derecha son las correctas. Ante las marcas de ceda el paso debe ceder la prioridad a los conductores de la vía transversal: como el peatón de la situación superior izquierda camina por la vía transversal y no es conductor, no está obligado a cederle el paso; en cambio, en la superior derecha el peatón avanza de frente por la misma vía de la que usted gira, por lo que rige la regla de que quien sigue recto por la misma vía pasa antes que quien gira, y debe dejarle pasar. En la situación inferior izquierda ambos vehículos están sujetos a ceda el paso y entran en la misma vía, de modo que rige el giro corto antes que el giro largo (usted gira a la derecha y pasa antes que el coche que viene de frente y gira a la izquierda). En la situación inferior derecha debe ceder el paso al conductor que circula por la vía con prioridad.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

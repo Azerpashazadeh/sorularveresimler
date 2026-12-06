@@ -1,0 +1,25 @@
+{
+    "sorular": [
+        {
+            "numara": 8,
+            "soru": "Su turismo tiene una masa máxima autorizada de 2.500 kg. ¿Qué remolques tiene permitido arrastrar únicamente con el permiso B?",
+            "resim": "",
+            "cevaplar": [
+                "Un remolque con una masa máxima autorizada de 750 kg.",
+                "Un remolque con una masa máxima autorizada de 900 kg.",
+                "Un remolque con una masa máxima autorizada de 1.100 kg.",
+                "Un remolque con una masa máxima autorizada de 1.500 kg."
+            ],
+            "dogruCevap": [
+                "Un remolque con una masa máxima autorizada de 750 kg.",
+                "Un remolque con una masa máxima autorizada de 900 kg."
+            ],
+            "feedback": {
+                "metin": "Con el permiso B puede arrastrar cualquier remolque cuya masa máxima autorizada no supere los 750 kg. Los remolques más pesados solo están permitidos con el permiso B cuando la suma de las masas máximas autorizadas del turismo y del remolque no supera los 3.500 kg. Por lo tanto, si su turismo tiene una masa máxima autorizada de 2.500 kg, puede arrastrar remolques de hasta 1.000 kg de masa máxima autorizada. Para remolques aún más pesados necesita el permiso BE (o B con código 96 hasta 4.250 kg).",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

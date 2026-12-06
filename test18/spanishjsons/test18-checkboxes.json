@@ -1,0 +1,46 @@
+{
+    "sorular": [
+        {
+            "numara": 28,
+            "soru": "¿Quién o quiénes pueden pasar antes que usted?",
+            "resim": "https://azerpashazadeh.github.io/sorularveresimler/test18/28.jpg",
+            "cevaplar": [
+                "El peatón.",
+                "El conductor del ciclomotor.",
+                "El ciclista."
+            ],
+            "dogruCevap": [
+                "El peatón.",
+                "El conductor del ciclomotor.",
+                "El ciclista."
+            ],
+            "feedback": {
+                "metin": "El conductor del ciclomotor y el ciclista circulan por una vía con prioridad de paso, mientras que usted tiene la señal B-6 y triángulos de prioridad, por lo que debe cederles el paso a ambos. Además, el peatón camina recto por la misma vía de la que usted desea salir girando, y el tráfico que sigue recto por la misma vía tiene preferencia sobre el que gira; por tanto, los tres pasan antes que usted.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        },
+        {
+            "numara": 45,
+            "soru": "¿Qué información consta en la tarjeta del permiso de circulación del vehículo?",
+            "resim": "",
+            "cevaplar": [
+                "Datos relativos al seguro del vehículo.",
+                "Datos relativos a la inspección técnica periódica (APK).",
+                "Datos relativos al propietario o titular del vehículo.",
+                "Información técnica sobre el motor."
+            ],
+            "dogruCevap": [
+                "Datos relativos al propietario o titular del vehículo.",
+                "Información técnica sobre el motor."
+            ],
+            "feedback": {
+                "metin": "En la tarjeta del permiso de circulación figuran los datos del titular o propietario registrado y las características técnicas del vehículo (como color, cilindrada, tipo de combustible y masas máximas). Los datos de la inspección APK constan en el informe de inspección APK, y los datos del seguro en la póliza o carta verde.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

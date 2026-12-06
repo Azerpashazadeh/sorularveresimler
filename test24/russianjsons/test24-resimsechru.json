@@ -1,0 +1,25 @@
+{
+    "sorular": [
+        {
+            "numara": 28,
+            "soru": "Вы останавливаетесь, чтобы выгрузить крупную посылку. В каких ситуациях это разрешено?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.3.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.4.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test24/resimdensech/28.4.jpg"
+            ],
+            "feedback": {
+                "metin": "Выгрузка крупной посылки относится к остановке (немедленной разгрузке), а не к стоянке. Это разрешено вторым рядом вдоль параллельно припаркованных автомобилей (верхняя левая ситуация), перед выездной конструкцией (верхняя правая ситуация), а также у прерывистой жёлтой линии разметки (нижняя правая ситуация). Запрещено это только у сплошной жёлтой линии разметки (нижняя левая ситуация), где запрещена любая остановка.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}

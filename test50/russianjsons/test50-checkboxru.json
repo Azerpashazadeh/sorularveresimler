@@ -1,0 +1,49 @@
+{
+  "sorular": [
+    {
+      "numara": 3,
+      "soru": "Каких пересекающих дорогу водителей следует ожидать здесь?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/3.jpg",
+      "cevaplar": [
+        "Водителей мопедов.",
+        "Водителей микроавтомобилей (brommobiel).",
+        "Велосипедистов.",
+        "Водителей скоростных электровелосипедов (speed pedelec).",
+        "Водителей лёгких мопедов (snorfiets)."
+      ],
+      "dogruCevap": [
+        "Водителей мопедов.",
+        "Велосипедистов.",
+        "Водителей скоростных электровелосипедов (speed pedelec).",
+        "Водителей лёгких мопедов (snorfiets)."
+      ],
+      "feedback": {
+        "metin": "Знак J-24 предупреждает о пересекающих дорогу велосипедистах и водителях мопедов, что также включает водителей лёгких мопедов (snorfiets) и скоростных электровелосипедов (speed pedelec). Появления пересекающих дорогу микроавтомобилей (brommobiel) здесь ожидать не следует, поскольку они подчиняются правилам для механических транспортных средств, а не для мопедов.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 48,
+      "soru": "При приёме некоторых лекарств следует учитывать, что они могут влиять на способность управлять автомобилем. Когда нужно всегда это учитывать?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test50/48.jpg",
+      "cevaplar": [
+        "Когда на лекарствах есть жёлтая предупреждающая наклейка.",
+        "Когда это указано в инструкции-вкладыше к препарату.",
+        "Когда лекарства выписаны врачом.",
+        "Когда лекарства куплены в аптеке."
+      ],
+      "dogruCevap": [
+        "Когда на лекарствах есть жёлтая предупреждающая наклейка.",
+        "Когда это указано в инструкции-вкладыше к препарату."
+      ],
+      "feedback": {
+        "metin": "Если на упаковке лекарства есть жёлтая предупреждающая наклейка или предупреждение указано в инструкции-вкладыше, всегда следует учитывать его возможное влияние на способность к вождению. Это касается как рецептурных препаратов, выписанных врачом, так и безрецептурных средств из аптеки или дрогери. При этом далеко не все лекарства, выписанные врачом, влияют на вождение. Проверить конкретный препарат можно также на сайте www.rijveiligmetmedicijnen.nl.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

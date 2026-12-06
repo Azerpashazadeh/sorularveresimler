@@ -1,0 +1,51 @@
+{
+  "sorular": [
+    {
+      "numara": 1,
+      "soru": "¿A qué conductores tiene permitido adelantar después de esta señal?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test47/1.jpg",
+      "cevaplar": [
+        "Motociclistas.",
+        "Ciclistas.",
+        "Conductores de camiones.",
+        "Conductores de ciclomotores.",
+        "Conductores de vehículos agrícolas."
+      ],
+      "dogruCevap": [
+        "Motociclistas.",
+        "Ciclistas.",
+        "Conductores de camiones.",
+        "Conductores de ciclomotores.",
+        "Conductores de vehículos agrícolas."
+      ],
+      "feedback": {
+        "metin": "Esta señal indica la prohibición para los conductores de camiones de adelantar a otros vehículos de motor. Esto significa que esta señal no se aplica a usted. Puede adelantar a todos los vehículos siempre que sea seguro hacerlo, incluidos los camiones.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 33,
+      "soru": "¿En qué situaciones tiene permitido detenerse aquí?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test47/33.jpg",
+      "cevaplar": [
+        "Para descargar un paquete pesado.",
+        "Para preguntar por una dirección.",
+        "Para reajustar su navegador.",
+        "Para esperar a que llegue un pasajero.",
+        "Para dejar a un pasajero."
+      ],
+      "dogruCevap": [
+        "Para descargar un paquete pesado.",
+        "Para dejar a un pasajero."
+      ],
+      "feedback": {
+        "metin": "La señal E-1 indica prohibición de estacionamiento en ese lado de la calzada. Solo tiene permitido detenerse aquí para dejar o recoger a un pasajero, o para cargar o descargar mercancías de peso o volumen considerables. No tiene permitido detenerse para preguntar por una dirección, reajustar su navegador o esperar a que llegue un pasajero, ya que todo ello se considera estacionamiento.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

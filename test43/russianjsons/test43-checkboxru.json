@@ -1,0 +1,72 @@
+{
+  "sorular": [
+    {
+      "numara": 4,
+      "soru": "В каких случаях вам разрешается остановиться здесь?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/4.jpg",
+      "cevaplar": [
+        "Чтобы спросить дорогу.",
+        "Чтобы посадить попутчика (автостопщика).",
+        "Чтобы перенастроить навигатор.",
+        "Чтобы разгрузить тяжёлый груз.",
+        "Чтобы высадить пассажира."
+      ],
+      "dogruCevap": [
+        "Чтобы посадить попутчика (автостопщика).",
+        "Чтобы высадить пассажира."
+      ],
+      "feedback": {
+        "metin": "На автобусной остановке разрешается останавливаться только для немедленной посадки или высадки пассажиров, что также включает посадку попутчика. Останавливаться для разгрузки тяжёлого груза, уточнения дороги или настройки навигатора запрещено.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 17,
+      "soru": "Какие транспортные средства относятся к категории механических транспортных средств (motorvoertuigen)?",
+      "resim": "",
+      "cevaplar": [
+        "Мопед.",
+        "Трактор.",
+        "Мотоцикл.",
+        "Трамвай.",
+        "Легковой автомобиль."
+      ],
+      "dogruCevap": [
+        "Трактор.",
+        "Мотоцикл.",
+        "Легковой автомобиль."
+      ],
+      "feedback": {
+        "metin": "К механическим транспортным средствам (motorvoertuigen) относятся все моторизованные транспортные средства, за исключением рельсового транспорта (поезда, метро, трамваи), мопедов и транспортных средств для людей с инвалидностью.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    },
+    {
+      "numara": 41,
+      "soru": "Кому вы должны уступить дорогу при выезде с этой улицы?",
+      "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/41.jpg",
+      "cevaplar": [
+        "Пешеходам.",
+        "Водителям мопедов.",
+        "Водителям механических транспортных средств.",
+        "Велосипедистам."
+      ],
+      "dogruCevap": [
+        "Пешеходам.",
+        "Водителям мопедов.",
+        "Водителям механических транспортных средств.",
+        "Велосипедистам."
+      ],
+      "feedback": {
+        "metin": "При выезде с прилегающей территории (uitritconstructie) необходимо уступить дорогу всем остальным участникам дорожного движения — не только всем водителям, но и пешеходам.",
+        "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+        "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+        "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+      }
+    }
+  ]
+}

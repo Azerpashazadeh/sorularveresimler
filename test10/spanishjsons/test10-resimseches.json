@@ -1,0 +1,24 @@
+{
+    "sorular": [
+        {
+            "numara": 2,
+            "soru": "Su turismo y el remolque miden en conjunto 8 metros de longitud. ¿En qué situaciones tiene permitido seguir circulando por ese carril?",
+            "secenekler": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.1.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.3.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.4.jpg"
+            ],
+            "dogruCevap": [
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.2.jpg",
+                "https://azerpashazadeh.github.io/sorularveresimler/test10/resimdensech/2.4.jpg"
+            ],
+            "feedback": {
+                "metin": "En las situaciones superior derecha e inferior derecha circula usted en la posición correcta. En la situación superior izquierda ocupa el tercer carril (el más izquierdo de los tres): cuando el conjunto de turismo y remolque supera los 7 metros de longitud, solo tiene permitido utilizar los dos carriles situados más a la derecha. En la situación inferior izquierda no se mantiene suficientemente a la derecha, ya que el carril adicional para horas punta (spitsstrook) está abierto y debe utilizarlo.",
+                "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
+                "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
+                "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
+            }
+        }
+    ]
+}
