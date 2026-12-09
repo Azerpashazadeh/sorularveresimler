@@ -6,10 +6,10 @@
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test12/1.jpg",
             "cevaplar": [
                 "Evet. Ama yalnızca yük bir işaretle belirtilmişse.",
-                "Hayır. Bu asla izin verilmez.",
+                "Hayır. Buna asla izin verilmez.",
                 "Evet. Ama yalnızca bölünemeyen bir yükle."
             ],
-            "dogruCevap": "Hayır. Bu asla izin verilmez.",
+            "dogruCevap": "Hayır. Buna asla izin verilmez.",
             "feedback": {
                 "metin": "Ne bölünebilir ne de bölünemez yükler aracın arkasından 1 metreden fazla dışarı taşamaz. Eğer römork kullanılıyorsa, bölünemez yükler 1 metreden fazla taşabilir. Ancak bu, binek otomobiller için geçerli değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -210,7 +210,7 @@
             ],
             "dogruCevap": "Kısa farlar.",
             "feedback": {
-                "metin": "Görüşün azaldığı durumlarda, örneğin ormanlık alanlarda, kısa farlar kullanılmalıdır. Bu sayede diğer araçlar sizi görebilir. Gündüz farları da bu işlevi görür, ancak arka farlar her zaman yanmaz. Kısa farlarda ise arka farlar da yanar.",
+                "metin": "Görüşün azaldığı durumlarda, örneğin ormanlık alanlarda, kısa farlar kullanılmalıdır. Bu sayede diğer araçlar sizi görebilir. Gündüz farları da bu işlevi görür, ancak gündüz farları açıkken arka lambalar her zaman kendiliğinden yanmaz. Kısa farlarda ise arka lambalar da yanar.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -307,7 +307,7 @@
             ],
             "dogruCevap": "Bisikletlinin aniden manevra yapabileceğini.",
             "feedback": {
-                "metin": "Bir bisikletliyi geçmek üzeresiniz. Ancak bisikletli, bisiklet yolundaki bir su birikintisine yaklaşıyor. Büyük ihtimalle bunu önlemek için şeridinize doğru kayarak etrafından dolaşacaktır. Bunu dikkate almalı ve bisikletli su birikintisini geçene kadar arkasında kalmalısınız.",
+                "metin": "Bir bisikletliyi geçmek üzeresiniz. Ancak bisikletli, bisiklet yolundaki bir su birikintisine yaklaşıyor. Büyük ihtimalle su birikintisinden kaçınmak için etrafından dolaşırken şeridinize girecektir. Bunu dikkate almalı ve bisikletli su birikintisini geçene kadar arkasında kalmalısınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -594,7 +594,7 @@
         },
         {
             "numara": 46,
-            "soru": "Yaya’ya yol vermek zorunda mısınız?",
+            "soru": "Yayaya yol vermek zorunda mısınız?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test12/46.jpg",
             "cevaplar": [
                 "Evet.",
@@ -602,7 +602,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "B-7 işareti: Duran araç sürücüsü, kavşağa giren araçlara yol vermek zorundadır. Yani siz burada durmak zorundasınız. Ancak yaya kavşakta sürücü sayılmadığı için ona yol vermek zorunda değilsiniz.",
+                "metin": "B-7 işareti şu anlama gelir: Durun ve kesişen yoldaki sürücülere geçiş hakkı verin. Bu işaret durmak zorunda olduğunuzu gösterir. Ancak yaya kesişen yolda sürücü sayılmadığı için ona yol vermek zorunda değilsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -643,7 +643,7 @@
         },
         {
             "numara": 49,
-            "soru": "Bir otoyol kenarındaki park yerleri otoyolun parçası sayılır mı?",
+            "soru": "Bir motorlu taşıt yolu (autoweg) kenarındaki park yerleri motorlu taşıt yolunun parçası sayılır mı?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test12/49.jpg",
             "cevaplar": [
                 "Evet.",
@@ -651,7 +651,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Akaryakıt istasyonları, park yerleri ve otobüs durakları otoyolun bir parçası değildir. Bu alanlarda otoyoldan farklı kurallar geçerlidir.",
+                "metin": "Motorlu taşıt yolu (autoweg) kenarındaki akaryakıt istasyonları, park yerleri ve otobüs durakları motorlu taşıt yolunun bir parçası değildir. Bu alanlarda motorlu taşıt yolundan farklı kurallar geçerlidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -659,7 +659,7 @@
         },
         {
             "numara": 50,
-            "soru": "Arka farı bozuk bir araçla sürebilir misiniz?",
+            "soru": "Arka lambası bozuk bir araçla sürebilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test12/50.jpg",
             "cevaplar": [
                 "Evet.",
@@ -667,7 +667,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Araçtaki her iki arka far da sağlam ve çalışır durumda olmalıdır.",
+                "metin": "Araçtaki her iki arka lamba da hasarsız ve çalışır durumda olmalıdır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

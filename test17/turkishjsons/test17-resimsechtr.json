@@ -2,7 +2,7 @@
     "sorular": [
         {
             "numara": 26,
-            "soru": "Sağa dönmek istiyorsunuz. Hangi durumda doğru şekilde şerit değiştiriyorsunuz?",
+            "soru": "Sağa dönmek istiyorsunuz. Hangi durumda dönüş için doğru şekilde konumlanıyorsunuz (şerit seçiyorsunuz)?",
             "secenekler": [
                 "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.1.gif",
                 "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.2.gif",
@@ -15,7 +15,7 @@
                 "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/26.4.gif"
             ],
             "feedback": {
-                "metin": "Sol üstte, sağ üstte ve sağ alttaki durumlarda doğru şekilde şerit değiştiriyorsunuz. Sol üstteki durumda, bisiklet şeridinin üzerinde düz çizgi olduğu için burada şerit değiştirmemelisiniz. Bu, sol alttaki durum için de geçerlidir. Bu son durum bu nedenle tek yanlış cevaptır. Sağ üstteki durumda, düz devam etmek isteyen yayaları beklemeniz gerekir. Bisiklet şeridinin üzerinde beklememek için, yanında şerit değiştirmek daha iyidir. Sağ alttaki durumda ise sola dönmek için sıralanmış araçların önünde beklemekten kaçınmak amacıyla bisiklet şeridinde şerit değiştirmek en iyisidir.",
+                "metin": "Sol üstte, sağ üstte ve sağ alttaki durumlarda dönüş için doğru şekilde konumlanıyorsunuz. Sol üstteki durumda, bisiklet şeridinde kesintisiz çizgi olduğu için burada konumlanmamalısınız. Bu, sol alttaki durum için de geçerlidir. Bu son durum bu nedenle tek yanlış cevaptır. Sağ üstteki durumda, düz devam etmek isteyen yayaları beklemeniz gerekir. Bisiklet şeridinin üzerinde durmamak için yanında konumlanmak daha iyidir. Sağ alttaki durumda ise sola dönmek için sıralanmış aracın arkasında beklememek amacıyla bisiklet şeridinde konumlanmak en iyisidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -35,7 +35,7 @@
                 "https://azerpashazadeh.github.io/sorularveresimler/test17/resimdensech/30.2.gif"
             ],
             "feedback": {
-                "metin": "Her iki üstteki durum da doğrudur. Bir tramvay hem soldan hem de sağdan sollanabilir. Sollamakta olduğunuz araç işaret bloğunun solunda gidiyorsa, işaret bloğunun sağından sollamaya da izin verilir. \nSağdan sollamaya alttaki iki durumda izin verilmez. Sol altta, gereksiz olarak sol şeritte giden aracı sollayamazsınız, sağ şeride geçmesini beklemeniz gerekir. Sağ altta ise yoğun saat şeridinde gidiyorsunuz. Bunu normal bir şerit olarak değerlendirmelisiniz. Sağdan sollama yalnızca trafik sıkışıklığında serbesttir. Burada böyle bir durum yoktur.",
+                "metin": "Üstteki her iki durum da doğrudur. Bir tramvay hem soldan hem de sağdan geçilebilir. Geçmekte olduğunuz araç blok çizgisinin solunda gidiyorsa, blok çizgisinin sağından geçmeye de izin verilir. \nAlttaki iki durumda sağdan geçmeye izin verilmez. Sol altta, gereksiz yere sol şeritte giden aracı sağdan geçemezsiniz; sağ şeride geçmesini beklemeniz gerekir. Sağ altta ise yoğunluk şeridinde gidiyorsunuz. Bunu normal bir şerit olarak değerlendirmelisiniz. Sağdan geçme yalnızca trafik sıkışıklığında serbesttir. Burada böyle bir durum yoktur.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

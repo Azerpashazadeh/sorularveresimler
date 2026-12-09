@@ -177,7 +177,7 @@
             ],
             "dogruCevap": "Evet, hem ileri hem geri sürüşte takılmalıdır.",
             "feedback": {
-                "metin": "Sürücüler ve yolcular her zaman emniyet kemeri takmak zorundadır. Araçta bulunan koltuk sayısından fazla yolcu taşımak hiçbir durumda yasak değildir.",
+                "metin": "Sürücüler ve yolcular her zaman emniyet kemeri takmak zorundadır. Araçtaki mevcut emniyet kemeri sayısından fazla yolcu taşımaya hiçbir durumda izin verilmez.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -257,11 +257,11 @@
             "soru": "Bu işaret neyi gösterir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test20/20.jpg",
             "cevaplar": [
-                "Yolun sağında sollama alanı.",
+                "Yolun sağında geçiş alanı.",
                 "Yolun sağında cep.",
                 "Dönüş hazırlığı."
             ],
-            "dogruCevap": "Yolun sağında sollama alanı.",
+            "dogruCevap": "Yolun sağında geçiş alanı.",
             "feedback": {
                 "metin": "Bu işaret yolun sağında sollama alanı olduğunu belirtir. Bu alanlar, dar yolların geçiş veya sollama için tehlikeli olduğu yerlerde yapılır. Yavaş araçlar burada hızlı araçlara yol verebilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -355,7 +355,7 @@
         },
         {
             "numara": 33,
-            "soru": "İlerideki çıkışı kullanmak istiyorsunuz. Sağdaki bekleyen araçları sollayarak geçebilir misiniz?",
+            "soru": "İlerideki çıkışı kullanmak istiyorsunuz. Bekleyen araçları sağdan geçebilir misiniz?",
             "resim": "",
             "cevaplar": [
                 "Evet.",

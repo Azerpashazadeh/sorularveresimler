@@ -42,7 +42,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Otoweg üzerinde araçların en az 50 km/s hızla gidebilmesi ve bu hıza izin verilmesi gerekir. Aracın bu hıza ulaşamıyorsa burada kullanamazsın.",
+                "metin": "Autoweg üzerinde araçların en az 50 km/s hızla gidebilmesi ve buna yasal olarak izin verilmesi gerekir. Aracın bu hıza ulaşamıyorsa burada araç kullanamazsın.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -139,12 +139,12 @@
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test46/12.jpg",
             "cevaplar": [
                 "Evet. Böylece diğer sürücüler sana yer açabilir.",
-                "Hayır. Sadece hemen önce sinyal verilir.",
+                "Hayır. Sadece ana yola katılmadan hemen önce sinyal verilir.",
                 "Hayır. Şerit değiştirirken sinyal vermek gerekmez."
             ],
-            "dogruCevap": "Hayır. Sadece hemen önce sinyal verilir.",
+            "dogruCevap": "Hayır. Sadece ana yola katılmadan hemen önce sinyal verilir.",
             "feedback": {
-                "metin": "Ana yoldaki trafiği mümkün olduğunca erken gözlemlemeye çalış ve şerit değiştirme fırsatını belirle. Sinyal sadece gerçekten şerit değiştirmeden hemen önce verilmelidir. Şerit değiştirme özel bir manevradır ve ana yoldaki tüm trafiğe yol vermen, güvenli bir şekilde ve trafik arasına zorla girmeden gerçekleşmesi gerekir.",
+                "metin": "Ana yoldaki trafiği mümkün olduğunca erken gözlemlemeye çalış ve şerit değiştirme fırsatını belirle. Sinyal sadece gerçekten şerit değiştirmeden hemen önce verilmelidir. Ana yola katılma özel bir manevradır; ana yoldaki tüm trafiğe yol vermen ve trafik arasına zorla girmeden güvenli bir şekilde katılman gerekir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -169,7 +169,7 @@
         },
         {
             "numara": 14,
-            "soru": "Taşıma aracı, amacının dışında başka yükler için kullanılabilir mi?",
+            "soru": "Yük taşıyıcı, amacının dışında başka yükler için kullanılabilir mi?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test46/14.jpg",
             "cevaplar": [
                 "Evet.",
@@ -226,7 +226,7 @@
             ],
             "dogruCevap": "Evet. Bunun için park diski gerekmez.",
             "feedback": {
-                "metin": "Mavi çizgi, motorlu taşıtların park edebilmek için park diski göstermesi gereken bir alanı belirtir. Ancak yükleme-boşaltma ve yolcu alıp bırakma duraklama olarak sınıflandırılır ve bu nedenle buraya uygundur. Bu işlemler için park diski gerekli değildir.",
+                "metin": "Mavi çizgi, ikiden fazla tekerlekli motorlu taşıtların park edebilmek için park diski bulundurması gereken bir alanı belirtir. Ancak yükleme-boşaltma ve yolcu alıp bırakma duraklama sayılır ve bu nedenle burada serbesttir. Bu işlemler için park diski gerekli değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -464,7 +464,7 @@
         },
         {
             "numara": 37,
-            "soru": "Bir autoweg (oto yol)'de aynı seviyede kavşaklarla karşılaşır mısın?",
+            "soru": "Bir autoweg (ekspres yol) üzerinde aynı seviyede kavşaklarla karşılaşır mısın?",
             "resim": "",
             "cevaplar": [
                 "Hayır. Sadece çok seviyeli kavşaklar vardır.",
@@ -653,7 +653,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Normalde, 18 yaşından küçük ve boyu 1,35 metreden kısa olan çocuklar, çocuk güvenlik sisteminde taşınmalıdır. 3 yaşın altındaki çocuklar için bu kuralda istisna yoktur. 3 yaşından büyük çocuklar ise sadece nadiren, arka koltukta ve kısa mesafelerde, emniyet kemeriyle taşınabilir. Ancak bu istisna, çocuğu taşıyan kişinin aracı sürmesi, sahibi veya kullanıcı olması durumunda geçerli değildir.",
+                "metin": "Normalde, 18 yaşından küçük ve boyu 1,35 metreden kısa olan çocuklar, çocuk güvenlik sisteminde taşınmalıdır. 3 yaşın altındaki çocuklar için bu kuralda istisna yoktur. 3 yaşından büyük çocuklar ise sadece nadiren, arka koltukta ve kısa mesafelerde, emniyet kemeriyle taşınabilir. Ancak bu istisna, bir ebeveynin aracı sürmesi ya da aracın sahibi veya kullanıcısı olması durumunda geçerli değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

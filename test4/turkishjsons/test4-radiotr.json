@@ -78,7 +78,7 @@
             ],
             "dogruCevap": "Durun ve kesişen yoldaki sürücülere geçiş hakkı verin.",
             "feedback": {
-                "metin": "B-7 işareti, kesişen yoldaki sürücülere geçiş hakkı vermeniz gerektiğini belirtir. Aynı zamanda dur çizgisine tam olarak durmanız zorunludur; yaklaşan araç olmasa bile. Karşıdan karşıya geçen yayalara yol vermek zorunda değilsiniz.",
+                "metin": "B-7 işareti, kesişen yoldaki sürücülere geçiş hakkı vermeniz gerektiğini belirtir. Aynı zamanda yaklaşan yol kullanıcısı olmasa bile dur çizgisinden önce tam olarak durmanız zorunludur. Karşıdan karşıya geçen yayalara yol vermek zorunda değilsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -111,7 +111,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Tüneller genellikle çok karanlıktır, bu nedenle kısa far kullanmanız gerekir. Karanlıkta görüş yetiniz de düşer. Tünelden çıkarken, gözlerinizin gün ışığına yeniden uyum sağlaması biraz zaman alır ve bu ilk anda sizi oldukça kör edebilir.",
+                "metin": "Tüneller genellikle çok karanlıktır, bu nedenle kısa far kullanmanız gerekir. Karanlıkta görüş yetiniz de düşer. Tünelden çıkarken, gözlerinizin gün ışığına yeniden uyum sağlaması biraz zaman alır ve bu durum ilk anda gözlerinizi oldukça kamaştırabilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -136,7 +136,7 @@
         },
         {
             "numara": 13,
-            "soru": "Hangi işaret geçiş üstünlüğünü belirtir?",
+            "soru": "Hangi işaret kimin yol vermesi gerektiğini belirtir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test4/13.jpg",
             "cevaplar": [
                 "Sadece F-6 işareti.",
@@ -211,7 +211,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Ortadaki yeşil çizgi, buranın 100 km/s hız sınırına sahip bir otoyol (autoweg) olduğunu gösterir. Burada sollama yapabilirsiniz çünkü yolun ortasındaki çift çizgi kesikli ve sürekli çizgi değil.",
+                "metin": "Ortadaki yeşil çizgi, buranın 100 km/s hız sınırına sahip bir motorlu taşıt yolu (autoweg) olduğunu gösterir. Yolun ortasındaki çift çizgi sürekli değil kesikli olduğu için burada sollama yapabilirsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -419,13 +419,13 @@
             "soru": "Şiddetli yan rüzgar durumunda en doğru hareket nedir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test4/40.jpg",
             "cevaplar": [
-                "Karşıdan direksiyon hareketi yapmak.",
+                "Ters yöne direksiyon kırmak (karşı direksiyon uygulamak).",
                 "Fren yapmak.",
                 "Sağda kalmak."
             ],
-            "dogruCevap": "Karşıdan direksiyon hareketi yapmak.",
+            "dogruCevap": "Ters yöne direksiyon kırmak (karşı direksiyon uygulamak).",
             "feedback": {
-                "metin": "Şiddetli yan rüzgarın en büyük riski, aracınızı sağa veya sola iterek rotadan çıkarmanıza neden olmasıdır. Bu durumda gazdan ayağınızı çekerek hızınızı azaltın ve yanlardaki mesafenizi artırın. Ani rüzgar darbelerine karşı direksiyonu karşı yönde çevirmeniz gerekebilir. Bu durum özellikle kamyon sollarken veya bir viyadük altından geçerken zor olabilir. Rüzgarlı alanlarda yerleştirilen rüzgar torbaları veya bayraklar, sürücülere rüzgarın yönü ve varlığı konusunda bilgi verir.",
+                "metin": "Şiddetli yan rüzgarın en büyük riski, rüzgarın aracınızı sağa veya sola iterek rotadan çıkmasına neden olmasıdır. Bu durumda gazdan ayağınızı çekerek hızınızı azaltın ve yanlardaki mesafenizi artırın. Ani rüzgar darbelerine karşı direksiyonu karşı yönde çevirmeniz gerekebilir. Bu durum özellikle kamyon sollarken veya bir viyadük altından geçerken zor olabilir. Rüzgarlı alanlarda yerleştirilen rüzgar torbaları veya bayraklar, sürücülere rüzgarın yönü ve varlığı konusunda bilgi verir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -441,7 +441,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Bisiklet yolu, kavşaktan o kadar uzakta ki artık kavşağın bir parçası olarak değerlendirilmez. Bu durumda burası normal bir kavşak haline gelir. Bu nedenle bisikletli de B-6 (kesişen yoldaki araçlara yol ver) işareti ve öncelik üçgenine sahiptir. Bu yüzden bisikletli size yol vermek zorundadır.",
+                "metin": "Bisiklet yolu, döner kavşaktan o kadar uzakta ki artık döner kavşağın bir parçası olarak değerlendirilmez. Bu durumda burası normal bir kavşak haline gelir. Bu nedenle bisikletli de B-6 (kesişen yoldaki araçlara yol ver) işareti ve öncelik üçgenine sahiptir. Bu yüzden bisikletli size yol vermek zorundadır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -490,7 +490,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Normal şartlarda sollama soldan yapılmalıdır. Ancak bazı istisnalar vardır: Önünüzdeki araç sola dönmek üzere sinyal veriyor ve pozisyon almışsa, tramvay sollarken, blok işaretinin sağından geçerken, trafik sıkışıklığında ve kavşaklarda (ve hemen öncesinde) sağdan sollamaya izin verilir. Bu istisnaların hiçbiri burada geçerli değildir.",
+                "metin": "Normal şartlarda sollama soldan yapılmalıdır. Ancak bazı istisnalar vardır: Önünüzdeki araç sola dönmek üzere sinyal veriyor ve pozisyon almışsa, tramvay sollarken, blok çizgisinin sağından geçerken, trafik sıkışıklığında ve döner kavşaklarda (ve hemen öncesinde) sağdan sollamaya izin verilir. Bu istisnaların hiçbiri burada geçerli değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

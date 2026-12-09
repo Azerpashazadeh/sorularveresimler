@@ -5,11 +5,11 @@
             "soru": "كيف تتغير مسافة الفرملة عند مضاعفة سرعتك؟",
             "resim": "",
             "cevaplar": [
-                "مسافة التوقف بتضل نفسها.",
-                "مسافة التوقف بتصير 4 أضعاف.",
+                "مسافة الفرملة بتضل نفسها.",
+                "مسافة الفرملة بتصير 4 أضعاف.",
                 "مسافة التوقف بتصير ضعف."
             ],
-            "dogruCevap": "مسافة التوقف بتصير 4 أضعاف.",
+            "dogruCevap": "مسافة الفرملة بتصير 4 أضعاف.",
             "feedback": {
                 "metin": "تعتمد مسافة الكبح على السرعة التي تسير بها. فكلما زادت سرعتك، طالت مسافة الكبح. وإذا ضاعفت سرعتك، أصبحت مسافة الكبح أربعة أضعاف.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -61,7 +61,7 @@
             ],
             "dogruCevap": "90 كم/س.",
             "feedback": {
-                "metin": "على الأوتوفيه (autoweg) وعلى الطرق السريعة (motorway) خارج المناطق المبنية، يبلغ الحد الأقصى للسرعة المسموح بها للسيارات مع مقطورات 90 كم/ساعة ما لم تشر اللافتات إلى حد أدنى.",
+                "metin": "على الأوتوفيه (autoweg) وعلى الطرق السريعة (motorway) خارج المناطق المبنية، يبلغ الحد الأقصى للسرعة المسموح بها للسيارات مع مقطورات 90 كم/ساعة ما لم تشر اللافتات إلى حد سرعة أقل.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -226,7 +226,7 @@
             ],
             "dogruCevap": "لأ.",
             "feedback": {
-                "metin": "يُسمح بالتجاوز من اليمين في حالات الازدحام المروري. كما يُسمح بالتجاوز من اليمين إذا كنت على الجانب الأيمن من خط الكتلة وكانت المركبة التي تريد تجاوزها مفروزةً مسبقاً ومشيرةً للانعطاف يساراً. غير أنه لا يُسمح أبداً بالسير على الكتف الصلب. في هذه الحالة، لا يمكنك التجاوز من اليمين، ويجب عليك الانتظار حتى يجد السائق أمامك مكاناً في طابور الازدحام.",
+                "metin": "يُسمح بالتجاوز من اليمين في حالات الازدحام المروري. كما يُسمح بالتجاوز من اليمين إذا كنت على الجانب الأيمن من خط الكتلة وكانت المركبة التي تريد تجاوزها متموضعةً مسبقاً في مسار الانعطاف ومشيرةً للانعطاف يساراً. غير أنه لا يُسمح أبداً بالسير على الكتف الصلب. في هذه الحالة، لا يمكنك التجاوز من اليمين، ويجب عليك الانتظار حتى يجد السائق أمامك مكاناً في طابور الازدحام.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -238,7 +238,7 @@
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test31/19.jpg",
             "cevaplar": [
                 "لأ، هتزعج المشاة.",
-                "لأ، بس برا المناطق.",
+                "لأ، بس برا المناطق المبنية.",
                 "إي، مسموح."
             ],
             "dogruCevap": "لأ، هتزعج المشاة.",
@@ -309,7 +309,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "المشاة يواصل السير على الطريق ذاته الذي تسير عليه وتريد الانعطاف عنه. حركة المرور المستمرة لها الأولوية على المنعطفين، وبالتالي يجب عليك إعطاء الأولوية للمشاة.",
+                "metin": "الماشي يواصل السير على الطريق ذاته الذي تسير عليه وتريد الانعطاف عنه. حركة المرور المستمرة لها الأولوية على المنعطفين، وبالتالي يجب عليك إعطاء الأولوية للمشاة.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -341,7 +341,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "المشاة يواصل السير على الطريق ذاته الذي تريد الانعطاف عنه. حركة المرور المستمرة لها الأولوية على المنعطفين يساراً أو يميناً. الأولوية للمشاة.",
+                "metin": "الماشي يواصل السير على الطريق ذاته الذي تريد الانعطاف عنه. حركة المرور المستمرة لها الأولوية على المنعطفين يساراً أو يميناً. الأولوية للمشاة.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -358,7 +358,7 @@
             ],
             "dogruCevap": "خطين أو أكتر.",
             "feedback": {
-                "metin": "يشير هذا التقاطع المزدوج على شكل X إلى مزلق حديدي ذي خطَّين أو أكثر. أما التقاطع المفرد فيشير إلى مزلق حديدي ذي خط واحد.",
+                "metin": "يشير هذا التقاطع المزدوج على شكل X إلى مزلقان حديدي ذي خطَّين أو أكثر. أما التقاطع المفرد فيشير إلى مزلقان حديدي ذي خط واحد.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -442,7 +442,7 @@
             ],
             "dogruCevap": "عندما تكون المقطورة أعرض من 2.10 متر.",
             "feedback": {
-                "metin": "إذا كانت المقطورة أو القافلة أعرض من 2.10 متر، وجب تزويدها بمصباحَين أبيضَين للإشارة إلى العرض في المقدمة ومصباحَين أحمرَين في المؤخرة. تهدف هذه المصابيح إلى إبراز عرض المقطورة أو القافلة.",
+                "metin": "إذا كانت المقطورة أو الكرفان أعرض من 2.10 متر، وجب تزويدها بمصباحَين أبيضَين للإشارة إلى العرض في المقدمة ومصباحَين أحمرَين في المؤخرة. تهدف هذه المصابيح إلى إبراز عرض المقطورة أو الكرفان.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -589,7 +589,7 @@
             ],
             "dogruCevap": "لأ.",
             "feedback": {
-                "metin": "مركبات شركات الإنقاذ ليست مركبات طوارئ. فهي لا تستخدم أضواءً زرقاء وامضة أو مُحرِّكاً ثنائي النبرة، خلافاً للشرطة وسيارات الإطفاء. يُسمح لسائقي المركبات الآلية المرخصين رسمياً للقيام بأعمال كالقطر أو الرفع باستخدام أضواء صفراء وامضة. كما يُسمح لهم عند الحاجة باستخدام الكتف الصلب للوصول إلى مكان الحادث بسرعة وإخلاء الطريق.",
+                "metin": "مركبات شركات الإنقاذ ليست مركبات طوارئ. فهي لا تستخدم أضواءً زرقاء وامضة أو بوقاً ثنائي النبرة، خلافاً للشرطة وسيارات الإطفاء. يُسمح لسائقي المركبات الآلية المرخصين رسمياً للقيام بأعمال كالقطر أو الرفع باستخدام أضواء صفراء وامضة. كما يُسمح لهم عند الحاجة باستخدام الكتف الصلب للوصول إلى مكان الحادث بسرعة وإخلاء الطريق.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -672,7 +672,7 @@
             ],
             "dogruCevap": "لأ.",
             "feedback": {
-                "metin": "يُسمح لك بعبور المزلق الحديدي فقط حين ينطفئ الضوء الأحمر. يُشير التقاطع المزدوج على شكل X إلى أن المزلق الحديدي يضم خطَّين أو أكثر. بعد مرور قطار، قد يأتي قطار آخر من الاتجاه المعاكس.",
+                "metin": "يُسمح لك بعبور المزلقان الحديدي فقط حين ينطفئ الضوء الأحمر. يُشير التقاطع المزدوج على شكل X إلى أن المزلقان الحديدي يضم خطَّين أو أكثر. بعد مرور قطار، قد يأتي قطار آخر من الاتجاه المعاكس.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

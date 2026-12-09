@@ -53,7 +53,7 @@
                 "https://azerpashazadeh.github.io/sorularveresimler/test4/resimdensech/36.3.jpg"
             ],
             "feedback": {
-                "metin": "Sürücü adayı aracının sola döndüğü iki durumda diğer yol kullanıcısına yol vermesi gerekir. Üst sol durumda, 'aynı yoldaki düz devam eden trafik, dönen trafikten önce gelir' kuralı geçerlidir; kurs aracı düz giderken kırmızı araç dönmektedir. Üst sağ durumda, kurs aracı döndüğü için düz giden kırmızı araca yol vermelidir. Alt sol durumda, 'kısa viraj uzun virajdan önce gelir' kuralı uyarınca sağa dönen kırmızı araç önceliklidir. Alt sağda ise sağa dönen kurs aracı önceliklidir.",
+                "metin": "Sürücü adayı aracının sola döndüğü iki durumda diğer yol kullanıcısına yol vermesi gerekir. Üst sol durumda, 'aynı yoldaki düz devam eden trafik, dönen trafikten önce gelir' kuralı geçerlidir; kurs aracı düz giderken kırmızı araç dönmektedir. Üst sağ durumda, kurs aracı döndüğü için düz giden kırmızı araca yol vermelidir. Alt sol durumda, 'kısa dönüş uzun dönüşten önce gelir' kuralı uyarınca sağa dönen kırmızı araç, sola dönen kurs aracından önce geçer. Alt sağda ise sağa dönen kurs aracı önceliklidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

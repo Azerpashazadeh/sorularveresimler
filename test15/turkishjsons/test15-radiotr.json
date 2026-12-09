@@ -69,7 +69,7 @@
         },
         {
             "numara": 7,
-            "soru": "Snorfietser (yavaş motorlu bisiklet) ile aranızdaki hız farkı ne kadar olmalıdır?",
+            "soru": "Snorfietser (yavaş motorlu bisiklet) ile aranızdaki hangi hız farkını dikkate almalısınız?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test15/7.jpg",
             "cevaplar": [
                 "5 km/s fark.",
@@ -268,7 +268,7 @@
         },
         {
             "numara": 22,
-            "soru": "Sola dönmek istiyorsunuz. Burada doğru şekilde şerit değiştirdiniz mi?",
+            "soru": "Sola dönmek istiyorsunuz. Burada dönüş için doğru konumlandınız mı?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test15/22.jpg",
             "cevaplar": [
                 "Evet.",
@@ -276,7 +276,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Burada doğru şekilde şerit değiştirmediniz. Yol çizgileri olmayan bir yolda sola dönmek istiyorsunuz. Bu durumda, yolun ortasındaki hayali eksen hattına yakın bir şekilde sola yanaşmalısınız. Ancak burada çok fazla sağda konumlanmışsınız.",
+                "metin": "Burada dönüş için doğru şekilde konumlanmadınız. Yol çizgileri olmayan bir yolda sola dönmek istiyorsunuz. Bu durumda, yolun ortasındaki hayali eksen hattına yakın bir şekilde sola yanaşmalısınız. Ancak burada çok fazla sağda konumlanmışsınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -390,7 +390,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Bir kavşağın üzerinde ya da 5 metre yakınında park etmek veya beklemek yasaktır; bu durum bisikletliler ve yayalar için tehlike oluşturabilir.",
+                "metin": "Bir yaya veya bisiklet geçidinin üzerinde ya da 5 metre yakınında park etmek veya beklemek yasaktır; bu durum bisikletliler ve yayalar için engel oluşturabilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -529,7 +529,7 @@
         },
         {
             "numara": 44,
-            "soru": "Burada doğru şekilde şerit değiştirmiş misiniz?",
+            "soru": "Burada dönüş için doğru şekilde konumlanmış mısınız?",
             "video": "https://azerpashazadeh.github.io/sorularveresimler/test15/44.mp4",
             "cevaplar": [
                 "Evet.",
@@ -537,7 +537,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Katı çizgi ile belirtilmiş bir bisiklet şeridi üzerinden sağ şeride geçerek şerit değiştirilmez. Bu nedenle burada doğru şekilde şerit değiştirmemişsiniz.",
+                "metin": "Kesintisiz çizgi ile belirtilmiş bir bisiklet şeridi üzerinden sağ şeride geçmek asla izinli değildir. Bu nedenle burada dönüş için doğru şekilde konumlanmamışsınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

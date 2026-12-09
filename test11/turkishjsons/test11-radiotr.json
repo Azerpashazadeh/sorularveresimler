@@ -69,7 +69,7 @@
         },
         {
             "numara": 6,
-            "soru": "Yan römorklu bir motosiklet kullanmak istiyorsunuz. Hangi sürücü belgesine ihtiyacınız var?",
+            "soru": "Sepetli bir motosiklet kullanmak istiyorsunuz. Hangi sürücü belgesine ihtiyacınız var?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test11/6.jpg",
             "cevaplar": [
                 "A sınıfı sürücü belgesi.",
@@ -123,7 +123,7 @@
             "soru": "Araç kullanırken bu gösterge lambası yanıp sönmeye başlıyor. Ne yapmalısınız?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test11/10.gif",
             "cevaplar": [
-                "Garaja kadar sürüp kontrol ettirin.",
+                "Tamirhaneye (servise) kadar sürüp kontrol ettirin.",
                 "Hemen durup yol yardımını arayın.",
                 "Sürmeye devam edip servise gittiğinizde söyleyin."
             ],
@@ -178,7 +178,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Emniyet şeridini kullanarak birleşmek yasaktır. Hızlanma şeritleri, hızı ayarlamak ve bu şerit üzerinden güvenli bir şekilde birleşmek için yeterince uzundur. Emniyet şeridini başka bir aracı geçmek için hiçbir durumda kullanmamalısınız. Bu durumda kamyonun arkasına birleşin. Eğer fren yapmak zorunda kalırsanız, ya dikkatli değildiniz ya da durumu yanlış değerlendirdiniz demektir.",
+                "metin": "Emniyet şeridini kullanarak şeride katılmak yasaktır. Hızlanma şeritleri, hızı ayarlamak ve bu şerit üzerinden güvenli bir şekilde şeride katılmak için yeterince uzundur. Emniyet şeridini başka bir aracı geçmek için hiçbir durumda kullanmamalısınız. Bu durumda kamyonun arkasına geçerek şeride katılın. Eğer fren yapmak zorunda kalırsanız, ya dikkatli değildiniz ya da durumu yanlış değerlendirdiniz demektir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -475,7 +475,7 @@
             ],
             "dogruCevap": "Şeritten çıkan sürücü.",
             "feedback": {
-                "metin": "Örgüleme (weaving) durumunda, aynı şeride hem katılan hem çıkan araçlar aynı anda geçebilir. Katılan sürücünün diğer trafiğe yol verme yükümlülüğü vardır. Bu konuda yasal bir öncelik sıralaması yoktur. Ancak ulusal tavsiyelere göre, genellikle daha hızlı olan ve akışı bozmayan şeritten çıkan sürücü önce geçmelidir.",
+                "metin": "Katılma ve ayrılmanın aynı şeritte kesiştiği (weaving) durumlarda, aynı şeride hem katılan hem çıkan araçlar aynı anda geçebilir. Katılan sürücünün diğer trafiğe yol verme yükümlülüğü vardır. Bu konuda yasal bir öncelik sıralaması yoktur. Ancak ulusal tavsiyelere göre, genellikle daha hızlı olan ve akışı bozmayan şeritten çıkan sürücü önce geçmelidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -598,7 +598,7 @@
         },
         {
             "numara": 47,
-            "soru": "Karşıdan başka araç gelmiyorsa burada durmanız gerekir mi?",
+            "soru": "Yaklaşan başka sürücü yok. Burada durmanız gerekir mi?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test11/47.jpg",
             "cevaplar": [
                 "Hayır.",

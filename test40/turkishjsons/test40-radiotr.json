@@ -218,7 +218,7 @@
         },
         {
             "numara": 17,
-            "soru": "Burada 30 km/sa hız sınırının üzerine çıkabilir misiniz?",
+            "soru": "Burada 30 km/sa’ten daha hızlı gidebilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test40/17.jpg",
             "cevaplar": [
                 "Evet.",
@@ -243,7 +243,7 @@
             ],
             "dogruCevap": "Kamyonun geri kayarak aracınıza çarpması.",
             "feedback": {
-                "metin": "Yokuş yukarı kamyonun çok arkasında durursanız, kamyon hareket etmeden önce geri kayarak aracınıza çarpabilir. Bu yüzden öndeki araçla aranızda her zaman yeterli mesafe bırakmak akıllıcadır. Bu yalnızca geri kayma riskine karşı değil, aynı zamanda araç arıza yaparsa geçiş yapabilmeniz için de önemlidir. Ayrıca bu durumda kamyon şoförü sizi göremez. Trafik ışığının yeşile dönmesini görememeniz bir tehlike oluşturmaz. Egzoz gazları da bu mesafede size doğrudan etki etmez.",
+                "metin": "Yokuş yukarı kamyonun çok yakınında durursanız, kamyon hareket etmeden önce geri kayarak aracınıza çarpabilir. Bu yüzden öndeki araçla aranızda her zaman yeterli mesafe bırakmak akıllıcadır. Bu yalnızca geri kayma riskine karşı değil, aynı zamanda araç arıza yaparsa geçiş yapabilmeniz için de önemlidir. Ayrıca bu durumda kamyon şoförü sizi göremez. Trafik ışığının yeşile dönmesini görememeniz bir tehlike oluşturmaz. Egzoz gazları da bu mesafede size doğrudan etki etmez.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -424,7 +424,7 @@
             ],
             "dogruCevap": "Hemen durup yağ seviyesini kontrol edin.",
             "feedback": {
-                "metin": "Bu ikaz lambası yandığında hemen durmalısınız. Bu, yağ basıncıyla ilgili bir sorun olduğunu gösterir. Sürmeye devam ederseniz motor tamamen arızalanabilir. Güvenli bir yerdeyseniz yağı kendiniz kontrol edin. Eğer güvenli değilse (örneğin acil şeritteyseniz) yol yardımını çağırın.",
+                "metin": "Bu ikaz lambası yandığında hemen durmalısınız. Bu, yağ basıncıyla ilgili bir sorun olduğunu gösterir. Sürmeye devam ederseniz motor tamamen arızalanabilir. Güvenli bir yerdeyseniz yağı kendiniz kontrol edin. Eğer güvenli değilse (örneğin emniyet şeridindeyseniz) yol yardımını çağırın.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -440,7 +440,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Tramvaylar sabit ray üzerinde oldukları için daha az manevra yapabilirler. Bu nedenle tramvaylara özel kurallar uygulanır. Nereden gelirse gelsin, eğer siz ana yolda değilseniz tramvaya yol vermek zorundasınız.",
+                "metin": "Tramvaylar sabit ray üzerinde oldukları için daha az manevra yapabilirler. Bu nedenle tramvaylara özel kurallar uygulanır. Siz öncelikli yolda olup tramvay öncelikli yolda olmadığı durumlar hariç, nereden gelirse gelsin tramvaya her zaman yol vermek zorundasınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -572,7 +572,7 @@
             ],
             "dogruCevap": "Evet. Yayalar burada yolun tamamını kullanabilir.",
             "feedback": {
-                "metin": "Erfte (yerleşim alanı) yayaların yolun tamamını kullanma hakkı vardır. Yani bu yayaların burada yürümelerine izin verilir. Kenarda yürümeleri tercih edilir ama zorunlu değildir.",
+                "metin": "Erf (yaşam alanı) içinde yayaların yolun tamamını kullanma hakkı vardır. Yani bu yayaların burada yürümelerine izin verilir. Kenarda yürümeleri tercih edilir ama zorunlu değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -621,7 +621,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Kesikli çizginin sağından yalnızca trafik akışını iyileştirmek için sollama yapılabilir. Burada sağdan sollama yaparsanız, kamyon ana yolda gereksiz yere uzun süre kalır ve bu da akışı bozacaktır. Bu nedenle kamyonun çıkmasına izin vermelisiniz.",
+                "metin": "Blok işaretlemenin (taralı kare çizgilerin) sağından yalnızca trafik akışını iyileştirmek için sollama yapılabilir. Burada sağdan sollama yaparsanız, kamyon ana yolda gereksiz yere uzun süre kalır ve bu da akışı bozacaktır. Bu nedenle kamyonun çıkmasına izin vermelisiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

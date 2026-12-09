@@ -38,7 +38,7 @@
             "soru": "Burada ne yapmalısınız?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test8/4.gif",
             "cevaplar": [
-                "Durarak yol verip vermeyeceğinizi zamanında görebilmek.",
+                "Yol vermeniz gerekip gerekmediğini zamanında görebilmek için durursunuz.",
                 "Aynı hızla devam edersiniz çünkü önceliğiniz var.",
                 "Kavşağa dikkatli bir şekilde yaklaşırsınız çünkü burası tehlikeli bir noktadır."
             ],
@@ -68,7 +68,7 @@
         },
         {
             "numara": 6,
-            "soru": "Burada bir sakin için bir şey teslim etmek amacıyla bu yola girebilir misiniz?",
+            "soru": "Burada yaşayan birine bir şey teslim etmek amacıyla bu yola girebilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test8/6.jpg",
             "cevaplar": [
                 "Evet.",
@@ -217,16 +217,16 @@
         },
         {
             "numara": 16,
-            "soru": "Çeki topuna takılan bir bisiklet taşıyıcısı en fazla ne kadar yüklü olabilir?",
+            "soru": "Çeki demirine takılan bir bisiklet taşıyıcısı en fazla ne kadar yüklenebilir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test8/16.jpg",
             "cevaplar": [
                 "Azami aks yükü eksi taşıyıcının kendi ağırlığı kadar.",
-                "Azami çeki topu yükü eksi taşıyıcının kendi ağırlığı kadar.",
+                "Azami çeki demiri dikey yükü eksi taşıyıcının kendi ağırlığı kadar.",
                 "Azami çekme yükü eksi taşıyıcının kendi ağırlığı kadar."
             ],
-            "dogruCevap": "Azami çeki topu yükü eksi taşıyıcının kendi ağırlığı kadar.",
+            "dogruCevap": "Azami çeki demiri dikey yükü eksi taşıyıcının kendi ağırlığı kadar.",
             "feedback": {
-                "metin": "Bisiklet taşıyıcısı ve bisikletlerin toplam ağırlığı hiçbir zaman çeki topu için belirlenmiş azami yükü aşmamalıdır. Bu ağırlık genellikle çeki topunun üzerindeki etikette veya taşıyıcıyla birlikte verilen belgelerde belirtilir. Genellikle küçük araçlar için 45 kg, büyük araçlar için 75 kg civarındadır. Üretici azami yük belirtmemişse, azami 75 kg uygulanır.",
+                "metin": "Bisiklet taşıyıcısı ve bisikletlerin toplam ağırlığı hiçbir zaman çeki demiri için belirlenmiş azami dikey yükü aşmamalıdır. Bu ağırlık genellikle çeki demirinin üzerindeki etikette veya çeki demiriyle birlikte verilen belgelerde belirtilir. Genellikle küçük araçlar için 45 kg, büyük araçlar için 75 kg civarındadır. Üretici azami yük belirtmemişse, azami 75 kg uygulanır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -355,7 +355,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Tramvaylar sabit raylara bağlı olduklarından manevra kabiliyetleri daha düşüktür, bu nedenle tramvaylara farklı kurallar uygulanır. Nereden geldikleri fark etmeksizin tramvaylara her zaman yol vermek zorundasınız, eğer öncelikli bir yolda değilseniz ve tramvay da bu yol üzerinde değilse.",
+                "metin": "Tramvaylar sabit raylara bağlı olduklarından manevra kabiliyetleri daha düşüktür, bu nedenle tramvaylara farklı kurallar uygulanır. Nereden geldikleri fark etmeksizin tramvaylara her zaman yol vermek zorundasınız; ancak siz öncelikli bir yoldaysanız ve tramvay öncelikli yolda değilse yol vermek zorunda değilsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -528,16 +528,16 @@
         },
         {
             "numara": 39,
-            "soru": "Şeride girmek istemiyor, ama örme (weaving) şeridini takip etmek istiyorsunuz. Yön sinyalini ne zaman vermelisiniz?",
+            "soru": "Ana yola katılmak istemiyor, katılma-ayrılma (geçiş) şeridini takip etmek istiyorsunuz. Sinyali ne zaman vermelisiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test8/39.jpg",
             "cevaplar": [
                 "Yön belirtmenize gerek yok, sadece şeride girmek istediğinizde sinyal verirsiniz.",
-                "Örme şeridinin yol yüzeyindeki ilk okundan hemen önce.",
-                "Örme şeridi ile ana yol birleşmeden hemen önce."
+                "Geçiş (katılma-ayrılma) şeridinin yol yüzeyindeki ilk okundan hemen önce.",
+                "Geçiş (katılma-ayrılma) şeridi ile ana yol birleşmeden hemen önce."
             ],
-            "dogruCevap": "Örme şeridi ile ana yol birleşmeden hemen önce.",
+            "dogruCevap": "Geçiş (katılma-ayrılma) şeridi ile ana yol birleşmeden hemen önce.",
             "feedback": {
-                "metin": "Örme şeridi, hızlanma ve yavaşlama işlevlerini birleştiren bir şerittir. Bu örme şeridi üzerinden bir yola yaklaşıyorsanız ve şeride girmek istemiyorsanız, sağ sinyalinizi açarsınız. Özellikle örme şeridi ile ana yol birleşmeden önce sinyal vermelisiniz. Bu sayede ana yoldaki trafik sizin şeride girmeyeceğinizi bilir.",
+                "metin": "Geçiş (katılma-ayrılma) şeridi, hızlanma ve yavaşlama işlevlerini birleştiren bir şerittir. Bu geçiş şeridi üzerinden bir yola yaklaşıyorsanız ve ana yola katılmak istemiyorsanız, sağ sinyalinizi yakarsınız. Özellikle geçiş şeridi ile ana yol birleşmeden hemen önce sinyal vermelisiniz. Bu sayede ana yoldaki trafik sizin şeride girmeyeceğinizi bilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -586,7 +586,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Sizin şeridiniz ile sağdaki şerit arasındaki kesikli çizginin yanında düz bir çizgi vardır ve bu düz çizgi sizin tarafınızdadır. Bu durumda çizgiyi geçmeniz yasaktır. Bu çizgi, sürücülerin sağa geçerken ve şeride girenlerle sıkışma yaşamalarını önlemek amacıyla konulmuştur.",
+                "metin": "Sizin şeridiniz ile sağdaki şerit arasındaki kesikli çizginin yanında düz bir çizgi vardır ve bu düz çizgi sizin tarafınızdadır. Bu durumda çizgiyi geçmeniz yasaktır. Bu çizgi, sağa geçen sürücülerin şeride giren araçlarla sıkışma yaşamasını önlemek amacıyla konulmuştur.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

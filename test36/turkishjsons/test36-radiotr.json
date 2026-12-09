@@ -34,7 +34,7 @@
         },
         {
             "numara": 4,
-            "soru": "Bir sakin için bir şey teslim etmek amacıyla bu yola girebilir misiniz?",
+            "soru": "Orada oturan birine bir şey teslim etmek amacıyla bu yola girebilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test36/4.jpg",
             "cevaplar": [
                 "Evet.",
@@ -182,7 +182,7 @@
         },
         {
             "numara": 14,
-            "soru": "Hangi şekilde önceden sıralanma (pre-sorting) yapılabilir?",
+            "soru": "Hangi şekilde dönüş için şerit seçimi (konumlanma) yapılabilir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test36/14.jpg",
             "cevaplar": [
                 "Sadece durum A.",
@@ -192,7 +192,7 @@
             ],
             "dogruCevap": "Sadece durum B.",
             "feedback": {
-                "metin": "Önceden sıralanma sadece B durumunda mümkündür. Kesik çizgili bisiklet yolunda sıralanma yapılabilir. Ancak düz çizgili bisiklet yolunu yalnızca bisikletliler, snorfiets (hafif motorlu bisiklet) sürücüleri ve engelli aracı sürücüleri kullanabilir.",
+                "metin": "Dönüş için şerit seçimine sadece B durumunda izin verilir. Kesik çizgili bisiklet şeridinde şerit seçimi yapılabilir. Ancak düz çizgili bisiklet şeridini yalnızca bisikletliler, snorfiets (hafif motorlu bisiklet) sürücüleri ve engelli aracı sürücüleri kullanabilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -309,7 +309,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Otobüs durağındaki çapraz çizgili veya taralı alanlarda park etmek ya da beklemek yasaktır. Eğer bu işaretler yoksa, dur işaretinden 12 metre mesafeye kadar park etmek veya beklemek yasaktır. Ancak yolcu indirip bindirmek bu kuralın istisnasıdır. Bu durumda, taralı alan olsa bile yolcu indirip bindirmek serbesttir.",
+                "metin": "Otobüs durağındaki blok (damalı) işaretlemelerde park etmek ya da beklemek yasaktır. Eğer bu işaretler yoksa, durak tabelasına 12 metre mesafeye kadar park etmek veya beklemek yasaktır. Ancak yolcu indirip bindirmek bu kuralın istisnasıdır. Bu durumda, damalı alan olsa bile yolcu indirip bindirmek serbesttir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -541,7 +541,7 @@
             ],
             "dogruCevap": "Durum A.",
             "feedback": {
-                "metin": "Dur işareti, hem sola hem sağa gelen araçlara yol vermeniz gerektiğini belirtir. Kamyon size doğru yaklaşıyor. Bu durumda sağa dönen sürücü, sola dönen sürücüye göre önceliğe sahiptir. Durum A’da kamyon sağa dönüyor ve siz sola dönüyorsunuz. Bu durumda kamyona yol vermelisiniz. Durum B’de siz sağa dönüyorsunuz ve kamyon beklemek zorunda.",
+                "metin": "Dur işareti, durmanız ve soldan ve sağdan gelen sürücülere yol vermeniz gerektiğini belirtir. Kamyon size doğru yaklaşıyor. Bu durumda sağa dönen sürücü, sola dönen sürücüye göre önceliğe sahiptir. Durum A’da kamyon sağa dönüyor ve siz sola dönüyorsunuz. Bu durumda kamyona yol vermelisiniz. Durum B’de siz sağa dönüyorsunuz ve kamyon beklemek zorunda.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -549,7 +549,7 @@
         },
         {
             "numara": 44,
-            "soru": "Karşıdan gelen sürücüyü bekletmeli misiniz?",
+            "soru": "Karşıdan gelen sürücünün geçmesine izin vermeli misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test36/44.gif",
             "cevaplar": [
                 "Evet.",

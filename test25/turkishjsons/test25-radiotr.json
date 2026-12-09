@@ -226,7 +226,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Kesintisiz çizgili bisiklet yoluna girmek yasaktır. Bu şeridi sola dönen aracı sollamak için kullanamazsınız.",
+                "metin": "Kesintisiz çizgili bisiklet şeridine girmek yasaktır. Bu şeridi sola dönen aracı sollamak için kullanamazsınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -259,7 +259,7 @@
             ],
             "dogruCevap": "Evet. Her iki şeridi de düz devam etmek için kullanabilirsiniz.",
             "feedback": {
-                "metin": "Kavşaklarda veya döner kavşaklarda sağda kalma zorunluluğu yoktur. Bu nedenle yolun yoğunluğundan bağımsız olarak istediğiniz şeridi kullanabilirsiniz.",
+                "metin": "Döner kavşaklara yaklaşırken veya döner kavşak içinde sürerken sağda kalma zorunluluğu yoktur. Bu nedenle yolun yoğunluğundan bağımsız olarak istediğiniz şeridi kullanabilirsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -288,10 +288,10 @@
             "resim": "",
             "cevaplar": [
                 "Evet. Ama yalnızca çocuk 1,35 metreden uzunsa.",
-                "Hayır. Bu asla izin verilmez.",
+                "Hayır. Buna asla izin verilmez.",
                 "Evet. Ama yalnızca arka koltukta kemer sayısından fazla çocuk varsa."
             ],
-            "dogruCevap": "Hayır. Bu asla izin verilmez.",
+            "dogruCevap": "Hayır. Buna asla izin verilmez.",
             "feedback": {
                 "metin": "Yolcu aracında taşıdığınız herkes belirlenmiş bir koltukta oturmalı ve emniyet kemeri takmalıdır. Çocuk partileri veya diğer özel durumlar için istisna yoktur. Çocuğun 1,35 metreden uzun olması veya kemerden fazla çocuk olması da istisna değildir. Bu durumda başka bir çözüm bulmak zorundasınız. Çocukların bagajda taşınması da yasaktır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -624,7 +624,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Kavşaklarda, hemzemin geçitlerde, tünellerde, bisiklet yolunda veya bisiklet yolu yanındaki yolda durmak yasaktır. Bu nedenle burada yolcu almak için duramazsınız.",
+                "metin": "Kavşaklarda, hemzemin geçitlerde, tünellerde, bisiklet şeridinde veya bisiklet şeridi yanındaki taşıt yolunda durmak yasaktır. Bu nedenle burada yolcu almak için duramazsınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -657,7 +657,7 @@
             ],
             "dogruCevap": "Dikkatlice devam edin.",
             "feedback": {
-                "metin": "Otobüslerin durağa yanaşırken sinyal vererek yola çıkma önceliği kuralı yalnızca yerleşim yerlerinde geçerlidir. Burada otobüs hâlâ yolcu alıp indiriyor. Bu nedenle dikkatli şekilde devam edebilirsiniz, ancak aniden önünüzden veya arkanızdan geçebilecek yayalara karşı dikkatli olun.",
+                "metin": "Duraktan ayrılmak istediğini sinyal vererek bildiren otobüslere yol verme kuralı yalnızca yerleşim yerlerinde geçerlidir. Burada otobüs hâlâ yolcu alıp indiriyor. Bu nedenle dikkatli şekilde devam edebilirsiniz, ancak otobüsün önünden veya arkasından aniden geçebilecek yolculara karşı dikkatli olun.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -681,7 +681,7 @@
         },
         {
             "numara": 47,
-            "soru": "Yol kenarındaki elektronik işaretler (matris panoları) hız sınırı tabelalarını da sona erdirir mi?",
+            "soru": "Yol kenarındaki tabelalarla belirtilen hız sınırı bu matris levhalarından sonra sona erer mi?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test25/47.jpg",
             "cevaplar": [
                 "Evet.",
@@ -739,7 +739,7 @@
             ],
             "dogruCevap": "Hem dersi alan hem de dersi veren.",
             "feedback": {
-                "metin": "Bir motorlu aracı bizzat kullanıyorsanız sürücüsünüzdür. Aynı zamanda aracın sizin gözetiminiz altında kullanılması durumunda da sürücü sayılırsınız. Yasaya göre, sürüş eğitmeni veya sürüş sınavı görevlisi gözetiminde araç kullanan kişi de sürücü kabul edilir.",
+                "metin": "Bir motorlu aracı bizzat kullanıyorsanız sürücüsüsünüzdür. Aynı zamanda aracın sizin gözetiminiz altında kullanılması durumunda da sürücü sayılırsınız. Yasaya göre, sürüş eğitmeni veya sürüş sınavı görevlisi gibi bazı kişiler kendi gözetimleri altında araç kullandırabilirler ve bu durumda sürücü kabul edilirler.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

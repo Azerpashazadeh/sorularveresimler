@@ -10,7 +10,7 @@
             ],
             "dogruCevap": "خیر.",
             "feedback": {
-                "metin": "فقط بلافاصله پیش از ادغام شدن در سوارهرو اصلی راهنما بزنید؛ راهنما زدن در ابتدای خط شتاب‌گیری زودهنگام است. به یاد داشته باشید که ورود از خط شتاب‌گیری مانور ویژه است و باید به تمام رانندگان جاده اصلی حق تقدم بدهید.",
+                "metin": "فقط بلافاصله پیش از ادغام شدن در سواره‌رو اصلی راهنما بزنید؛ راهنما زدن در ابتدای خط شتاب‌گیری زودهنگام است. به یاد داشته باشید که ورود از خط شتاب‌گیری مانور ویژه است و باید به تمام رانندگان جاده اصلی حق تقدم بدهید.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -27,7 +27,7 @@
             ],
             "dogruCevap": "با دور موتور (RPM) بالاتر رانندگی کنید.",
             "feedback": {
-                "metin": "هنگام بارش برف باید سرعت را کاهش دهید، فاصله طولی را افزایش دهید، دوردست را نگاه کنید، به نرمی حرکت را آغاز نمایید، با پایین‌ترین دور موتور ممکن (دنده سنگین‌تر نه، دنده بالاتر با دور موتور پایین) برانید و تا حد امکان از ترمز ناگهانی پرهیز کنید.",
+                "metin": "هنگام بارش برف باید سرعت را کاهش دهید، فاصله طولی را افزایش دهید، دوردست را نگاه کنید، به نرمی حرکت را آغاز نمایید، با پایین‌ترین دور موتور ممکن (در دنده بالاتر با دور موتور پایین) برانید و تا حد امکان از ترمز ناگهانی پرهیز کنید.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -142,7 +142,7 @@
             ],
             "dogruCevap": "بله، اما نباید مانع دوچرخه‌سواران یا راکبان موتورگازی کم‌سرعت (snorfiets) شوید.",
             "feedback": {
-                "metin": "فقط زمانی مجاز به موضع‌گیری روی خط دوچرخه هستید که با خط منقطع از سوارهرو جدا شده باشد و با این کار مانع دوچرخه‌سواران یا راکبان موتورگازی کم‌سرعت نشوید. ورود به خط دوچرخه‌ای که خط ممتد دارد ممنوع است.",
+                "metin": "فقط زمانی مجاز به موضع‌گیری روی خط دوچرخه هستید که با خط منقطع از سواره‌رو جدا شده باشد و با این کار مانع دوچرخه‌سواران یا راکبان موتورگازی کم‌سرعت نشوید. ورود به خط دوچرخه‌ای که خط ممتد دارد ممنوع است.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -330,7 +330,7 @@
         },
         {
             "numara": 27,
-            "soru": "آیا هنگام ادغام شدن در جاده اصلی باید به وسایل نقلیه موجود در سوارهرو اصلی حق تقدم بدهید؟",
+            "soru": "آیا هنگام ادغام شدن در جاده اصلی باید به وسایل نقلیه موجود در سواره‌رو اصلی حق تقدم بدهید؟",
             "resim": "",
             "cevaplar": [
                 "بله.",
@@ -346,7 +346,7 @@
         },
         {
             "numara": 28,
-            "soru": "آیا در اینجا مجاز هستید به سوارهرو اصلی بازگردید؟",
+            "soru": "آیا در اینجا مجاز هستید به سواره‌رو اصلی بازگردید؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test16/28.jpg",
             "cevaplar": [
                 "بله، تا پیش از رسیدن به نوک مثلث جداساز مجاز است.",
@@ -355,7 +355,7 @@
             ],
             "dogruCevap": "خیر، زیرا پیکان‌های روی خط خروجی به سمت راست اشاره می‌کنند.",
             "feedback": {
-                "metin": "به‌طور کلی عبور از خط‌کشی بلوکی مجاز است، اما یک استثنای مهم وجود دارد: به محض اینکه روی خط خروجی پیکان‌های جهت‌دار به سمت راست ظاهر شوند، دیگر مجاز به ترک خط خروجی و بازگشت به سوارهرو اصلی نیستید.",
+                "metin": "به‌طور کلی عبور از خط‌کشی بلوکی مجاز است، اما یک استثنای مهم وجود دارد: به محض اینکه روی خط خروجی پیکان‌های جهت‌دار به سمت راست ظاهر شوند، دیگر مجاز به ترک خط خروجی و بازگشت به سواره‌رو اصلی نیستید.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -593,7 +593,7 @@
         },
         {
             "numara": 44,
-            "soru": "اگر چنین موانعی روی سوارهروِ آزادراه افتاده باشد چه باید بکنید؟",
+            "soru": "اگر چنین موانعی روی سواره‌روِ آزادراه افتاده باشد چه باید بکنید؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test16/44.jpg",
             "cevaplar": [
                 "توقف کنید و سنگ‌ها را جمع کنید.",
@@ -602,7 +602,7 @@
             ],
             "dogruCevap": "در اسرع وقت با شماره 112 تماس بگیرید.",
             "feedback": {
-                "metin": "اگر جسم خطرناکی روی سوارهروِ آزادراه مشاهده کردید، در اسرع وقت (با رعایت قوانین استفاده از تلفن) با 112 تماس بگیرید و محل دقیق را گزارش دهید. تحت هیچ شرایطی خودتان پیاده نشوید و اقدام به جمع کردن آن نکنید، زیرا جان خودتان را به خطر می‌اندازد.",
+                "metin": "اگر جسم خطرناکی روی سواره‌روِ آزادراه مشاهده کردید، در اسرع وقت (با رعایت قوانین استفاده از تلفن) با 112 تماس بگیرید و محل دقیق را گزارش دهید. تحت هیچ شرایطی خودتان پیاده نشوید و اقدام به جمع کردن آن نکنید، زیرا جان خودتان را به خطر می‌اندازد.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

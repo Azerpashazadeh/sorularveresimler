@@ -2,7 +2,7 @@
     "sorular": [
         {
             "numara": 1,
-            "soru": "Önünüzdeki sürücüyü uyarmak için uzun farları selektör yapmanıza izin var mı?",
+            "soru": "Önünüzdeki sürücüyü uyarmak için uzun farlarla selektör yapmanıza izin var mı?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test17/1.jpg",
             "cevaplar": [
                 "Evet.",
@@ -165,7 +165,7 @@
         },
         {
             "numara": 14,
-            "soru": "Hangi işaret snorfietsen (mavi plakalı moped) için yolu kapalı olduğunu gösterir?",
+            "soru": "Hangi işaret yolun snorfietsen (mavi plakalı moped) için kapalı olduğunu gösterir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test17/14.jpg",
             "cevaplar": [
                 "Tüm işaretler.",
@@ -232,7 +232,7 @@
         },
         {
             "numara": 20,
-            "soru": "Yolun hangi kısmı ana taşıttır?",
+            "soru": "Yolun hangi kısmı ana taşıt yoludur?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test17/20.jpg",
             "cevaplar": [
                 "A kısmı.",
@@ -368,7 +368,7 @@
             "cevaplar": [
                 "Önce aracı kenara çekip sonra hasarla ilgilenmek.",
                 "Önce hasarla ilgilenip sonra aracı çekmek.",
-                "Polisi arayıp araç gelene kadar aracı yerinden oynatmamak."
+                "Polisi arayıp polis gelene kadar aracı yerinden oynatmamak."
             ],
             "dogruCevap": "Önce aracı kenara çekip sonra hasarla ilgilenmek.",
             "feedback": {
@@ -607,7 +607,7 @@
         },
         {
             "numara": 46,
-            "soru": "Doğru şekilde şerit değiştirmeye hazırlanıyor musunuz?",
+            "soru": "Dönüş için doğru şekilde konumlandınız mı?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test17/46.jpg",
             "cevaplar": [
                 "Evet.",
@@ -615,7 +615,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Tekerleklerinizi döneceğiniz yöne çevirmişsiniz. Bu, arkadan çarpılmanız halinde sizi karşı şeride fırlatabilir. Şerit değişimine hazırlanırken direksiyon tekerlekleri düz tutulmalıdır.",
+                "metin": "Tekerleklerinizi döneceğiniz yöne çevirmişsiniz. Bu, arkadan çarpılmanız halinde sizi karşıdan gelen trafiğin önüne fırlatabilir. Dönüş için konumlandığınızda ön tekerlekleriniz mümkünse düz ileriye bakmalıdır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

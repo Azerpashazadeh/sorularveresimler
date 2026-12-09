@@ -22,13 +22,13 @@
             "soru": "Bu yol kullanıcısı hangi trafik kategorisine girer?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/2.jpg",
             "cevaplar": [
-                "At veya hayvan bakıcıları.",
+                "At veya çiftlik hayvanı yönlendirenler.",
                 "Yayalar.",
                 "Sürücüler."
             ],
             "dogruCevap": "Yayalar.",
             "feedback": {
-                "metin": "Bu yol kullanıcısı yaya kategorisine girer. Araç kullanmamaktadır ve bakıcı değildir. Bir köpek, at veya hayvan kategorisine dahil değildir.",
+                "metin": "Bu yol kullanıcısı yaya kategorisine girer. Araç kullanmamaktadır ve hayvan yönlendiren kişi değildir. Bir köpek, at veya çiftlik hayvanı kategorisine dahil değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -186,7 +186,7 @@
         },
         {
             "numara": 16,
-            "soru": "Polis tükürük testi yapabilir mi?",
+            "soru": "Polis tükürük testini ne için yapabilir?",
             "resim": "",
             "cevaplar": [
                 "Alkol kullanımı için.",
@@ -203,7 +203,7 @@
         },
         {
             "numara": 17,
-            "soru": "Ne zaman yalnızca soldan değil de sağdan sollamaya izin verilir?",
+            "soru": "Ne zaman soldan değil, yalnızca sağdan geçmeye izin verilir?",
             "resim": "",
             "cevaplar": [
                 "Tramvayı sollarken.",
@@ -435,7 +435,7 @@
         },
         {
             "numara": 37,
-            "soru": "Burada 60 km/s hızla güvenli şekilde birleşebilir misiniz?",
+            "soru": "Burada 60 km/s hızla güvenli şekilde trafiğe katılabilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/37.jpg",
             "cevaplar": [
                 "Evet.",
@@ -443,7 +443,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Güvenli birleşme, ana taşıt yolundaki araçların hızına uyum sağlamaktır. Burada otoyola giriyorsunuz ve araçlar 100–130 km/s hızla seyrediyor. Trafik sıkışıklığı da yok. 60 km/s hızla birleşmek yasak olmasa da bu durumda tehlikelidir.",
+                "metin": "Güvenli katılım, ana taşıt yolundaki araçların hızına uyum sağlamaktır. Burada otoyola giriyorsunuz ve araçlar 100–130 km/s hızla seyrediyor. Trafik sıkışıklığı da yok. 60 km/s hızla trafiğe katılmak yasak olmasa da bu durumda tehlikelidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

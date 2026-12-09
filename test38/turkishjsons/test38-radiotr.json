@@ -11,7 +11,7 @@
             ],
             "dogruCevap": "Evet. Henüz en sağ şeritte gitmenize izin verilmiyor.",
             "feedback": {
-                "metin": "“BUS” yazısı ile işaretlenmiş otobüs şeritleri sadece toplu taşıma otobüsleri veya tur otobüsleri tarafından kullanılabilir. “LIJNBUS” yazısı varsa, sadece toplu taşıma otobüsleri kullanabilir. Sürücüler otobüs şeridinde önceden sıralanamaz veya süremez. Bu nedenle doğru şeritte gidiyorsunuz. Otobüs şeridi önceden sıralanma şeridine dönüştüğü anda sağa geçebilirsiniz.",
+                "metin": "“BUS” yazısı ile işaretlenmiş otobüs şeritleri sadece toplu taşıma otobüsleri veya tur otobüsleri tarafından kullanılabilir. “LIJNBUS” yazısı varsa, sadece toplu taşıma otobüsleri kullanabilir. Sürücüler otobüs şeridinde dönüş için konumlanamaz veya araç süremez. Bu nedenle doğru şeritte gidiyorsunuz. Otobüs şeridi dönüş için şerit seçme şeridine dönüştüğü anda sağa geçebilirsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -22,13 +22,13 @@
             "soru": "Yüksüz ağırlıktan ne anlaşılır?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/2.jpg",
             "cevaplar": [
-                "Yüklü ağırlıktan 100 kg çıkarılmış ağırlık.",
+                "Yürür durumdaki ağırlıktan 100 kg çıkarılmış ağırlık.",
                 "Yüksüz yolcu aracının ağırlığı.",
-                "Azami yüklü ağırlık yük olmadan."
+                "Yük olmadan azami izin verilen ağırlık."
             ],
-            "dogruCevap": "Yüklü ağırlıktan 100 kg çıkarılmış ağırlık.",
+            "dogruCevap": "Yürür durumdaki ağırlıktan 100 kg çıkarılmış ağırlık.",
             "feedback": {
-                "metin": "Yüksüz ağırlık, yüklü ağırlıktan 100 kg çıkarılmış ağırlıktır. Bir aracın yüklü ağırlığı; yük taşımayan aracın ağırlığına, %90 dolu yakıt deposuna, 75 kg ağırlığında bir sürücüye, tüm sıvı ve yağlara ve standart donanımlara (yedek lastik, kriko ve aletler gibi) eklenerek hesaplanır.",
+                "metin": "Yüksüz ağırlık, yürür durumdaki ağırlıktan 100 kg çıkarılmış ağırlıktır. Bir binek aracın yürür durumdaki ağırlığı; yüksüz aracın, %90 dolu yakıt deposunun, 75 kg ağırlığında bir sürücünün, tüm sıvı ve yağların ve standart donanımların (yedek lastik, kriko ve aletler gibi) toplam ağırlığıdır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -44,7 +44,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Bu durumda sağa dönmek zorunda değilsiniz. İşaret bir dolambaçlı güzergâh (detour) gösteriyor. Bu güzergâhı takip etmek zorunlu değildir.",
+                "metin": "Bu durumda sağa dönmek zorunda değilsiniz. İşaret bir alternatif güzergâh (sapma yolu) gösteriyor. Bu güzergâhı takip etmek zorunlu değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -93,7 +93,7 @@
             ],
             "dogruCevap": "Bankette veya taşıt yolunda.",
             "feedback": {
-                "metin": "Atlıların öncelikle at yolu (briddle path) kullanması gerekir. Böyle bir yol yoksa banketi veya taşıt yolunu kullanabilirler.",
+                "metin": "Atlıların öncelikle at yolunu kullanması gerekir. Böyle bir yol yoksa banketi veya taşıt yolunu kullanabilirler.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -104,11 +104,11 @@
             "soru": "Karşıdan gelen aracın uzun farları sizi kör ederse ne yapmalısınız?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/7.jpg",
             "cevaplar": [
-                "Ona uzun far yakıp selektör yaparak uyarın.",
+                "Onu uzun far yakıp selektör yaparak uyarın.",
                 "Sesli sinyal vererek uyarın.",
                 "Dörtlülerinizi yakarak uyarın."
             ],
-            "dogruCevap": "Ona uzun far yakıp selektör yaparak uyarın.",
+            "dogruCevap": "Onu uzun far yakıp selektör yaparak uyarın.",
             "feedback": {
                 "metin": "Uzun farlar yalnızca gece kullanılabilir, ancak diğer trafiği engellememelidir. Gün içinde, başka araçlarla karşılaşırken veya kısa mesafeden başka aracın arkasında seyrederken uzun far kullanmak yasaktır. Eğer karşıdan gelen aracın uzun farları sizi kör ederse, kendi uzun farınızla selektör yaparak sürücüyü uyarın.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -154,13 +154,13 @@
             "soru": "Bu durumda neyi dikkate almalısınız?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test38/12.jpg",
             "cevaplar": [
-                "Direksiyon kilidinin devrede olabileceğini ve hidrolik direksiyon ile frenlerin çalışmayabileceğini.",
+                "Direksiyon kilidinin devrede olabileceğini ve hidrolik direksiyon ile fren destek sisteminin çalışmayabileceğini.",
                 "Araçlar arasındaki mesafenin en az beş metre olması gerektiğini.",
                 "Çekme halatını sürekli gergin tutmamanız gerektiğini."
             ],
-            "dogruCevap": "Direksiyon kilidinin devrede olabileceğini ve hidrolik direksiyon ile frenlerin çalışmayabileceğini.",
+            "dogruCevap": "Direksiyon kilidinin devrede olabileceğini ve hidrolik direksiyon ile fren destek sisteminin çalışmayabileceğini.",
             "feedback": {
-                "metin": "Başka bir aracı çekmek yalnızca acil durumlarda yapılmalıdır; farklı bir çözüm bulabiliyorsanız bu her zaman tercih edilmelidir. Araç çekilirken iki araç arasındaki mesafe hiçbir zaman 5 metreden fazla olmamalıdır. 5 metreden daha az olabilir. Çekme halatını da mümkün olduğunca gergin tutmaya çalışmalısınız. Çekilen araçta genellikle hidrolik direksiyon ve frenler çalışmaz. Ayrıca kontak kapalı olduğunda direksiyon kilidinin devreye girebileceğini unutmamalısınız.",
+                "metin": "Başka bir aracı çekmek yalnızca acil durumlarda yapılmalıdır; farklı bir çözüm bulabiliyorsanız bu her zaman tercih edilmelidir. Araç çekilirken iki araç arasındaki mesafe hiçbir zaman 5 metreden fazla olmamalıdır. 5 metreden daha az olabilir. Çekme halatını da mümkün olduğunca gergin tutmaya çalışmalısınız. Çekilen araçta genellikle hidrolik direksiyon ve fren destek sistemi çalışmaz. Ayrıca kontak kapalı olduğunda direksiyon kilidinin devreye girebileceğini unutmamalısınız.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -311,7 +311,7 @@
             ],
             "dogruCevap": "Sakin olun ve mümkünse sağa geçin.",
             "feedback": {
-                "metin": "Arkadan yakın takip (makas) yapmak yasaktır. Biri sizi yakın takip ediyorsa sakin olun, hızınızı koruyun ve mümkünse sağa geçin. Fren yaparak uyarmaya veya korkutmaya çalışmayın. Bu bir kazaya yol açarsa cezai işlem uygulanır.",
+                "metin": "Arkadan yakın takip yapmak yasaktır. Biri sizi yakın takip ediyorsa sakin olun, hızınızı koruyun ve mümkünse sağa geçin. Fren yaparak uyarmaya veya korkutmaya çalışmayın. Bu bir kazaya yol açarsa cezai işlem uygulanır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -341,9 +341,9 @@
             "cevaplar": [
                 "Hayır. Çünkü otobüs sağdaki kesintisiz çizginin yanında.",
                 "Hayır. Otobüs özel bir manevra yapıyor.",
-                "Evet. Bu otobüs durağından çıkmak istediğini sinyal ile bildiriyor."
+                "Evet. Bu otobüs sürücüsü duraktan çıkmak istediğini sinyal ile bildiriyor."
             ],
-            "dogruCevap": "Evet. Bu otobüs durağından çıkmak istediğini sinyal ile bildiriyor.",
+            "dogruCevap": "Evet. Bu otobüs sürücüsü duraktan çıkmak istediğini sinyal ile bildiriyor.",
             "feedback": {
                 "metin": "Yerleşim yerlerinde, sinyal verdiği sürece otobüs ve tur otobüsü sürücülerinin duraktan çıkmasına izin vermelisiniz. Bu kural sadece sürücü sinyal verdiğinde ve yalnızca yerleşim içindeyken geçerlidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -377,7 +377,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Polis gibi yetkili bir görevli sizi durdurduysa, alkol kontrolünde işbirliği yapmak zorundasınız. Hiç alkol almamış olsanız bile bu geçerlidir. Nefes, kan veya idrar testine işbirliği yapmazsanız polis ehliyetinize el koymak zorundadır.",
+                "metin": "Polis gibi yetkili bir görevli sizi durdurduysa, alkol kontrolünde işbirliği yapmak zorundasınız. Hiç alkol almamış olsanız bile bu geçerlidir. Nefes, kan veya idrar testinde işbirliği yapmazsanız polis ehliyetinize el koymak zorundadır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -620,7 +620,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Ön camdaki buğuyu çözmek için kullanılan üfleyici düzgün çalışmıyorsa araç süremezsiniz. Bu durumda gerekirse camı açamazsınız.",
+                "metin": "Ön camdaki buğuyu çözmek için kullanılan üfleyici düzgün çalışmıyorsa araç süremezsiniz. Bu durumda gerekirse ön camın buğusunu gideremezsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

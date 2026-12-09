@@ -82,7 +82,7 @@
         },
         {
             "numara": 6,
-            "soru": "İbraz belgesi (indemnity certificate) nedir?",
+            "soru": "İbra (sorumluluktan muafiyet) belgesi nedir?",
             "resim": "",
             "cevaplar": [
                 "Motorlu taşıt vergisini ödediğinizi gösteren belge.",
@@ -91,7 +91,7 @@
             ],
             "dogruCevap": "Bir aracın plaka kaydının artık adınıza olmadığını gösteren belge.",
             "feedback": {
-                "metin": "Bir aracı sattığınızda, aracın plaka kaydını alıcının adına devredersiniz. Sonrasında, kaydın artık adınıza olmadığını gösteren bir ibraz belgesi alırsınız. Bu belgeyle artık araçtan sorumlu olmadığınızı kanıtlayabilirsiniz.",
+                "metin": "Bir aracı sattığınızda, aracın plaka kaydını alıcının adına devredersiniz. Sonrasında, kaydın artık adınıza olmadığını gösteren bir ibra (sorumluluktan muafiyet) belgesi alırsınız. Bu belgeyle artık araçtan sorumlu olmadığınızı kanıtlayabilirsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -118,13 +118,13 @@
             "soru": "Buradan geri çıkabilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test13/8.jpg",
             "cevaplar": [
-                "Geri gidebilirsiniz ama dönemiyorsunuz.",
+                "Geri gidebilirsiniz ama dönemezsiniz.",
                 "Dönebilirsiniz ama geri gidemezsiniz.",
                 "Ne geri gidebilir ne de dönebilirsiniz."
             ],
             "dogruCevap": "Ne geri gidebilir ne de dönebilirsiniz.",
             "feedback": {
-                "metin": "Karayollarında ve otobanlarda geri gitmek, dönmek veya beklemek yasaktır. Sadece acil durumlarda emniyet şeridi, cep ya da banket kullanılabilir.",
+                "metin": "Motorlu taşıt yollarında (autoweg) ve otoyollarda geri gitmek, dönmek veya beklemek yasaktır. Sadece acil durumlarda emniyet şeridi, cep ya da banket kullanılabilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -488,7 +488,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Avrupa kaza tespit tutanağı arabada bulundurmak zorunlu değildir. Ancak kazaya karışıldığında taraflardan birinde bu formun bulunması faydalıdır. Böylece sigorta işlemleri daha kolay yapılır. Her kaza için orijinal ve kopyadan oluşan tek bir form yeterlidir. Ön taraf birlikte doldurulmalı, her iki sürücü de imzalamalıdır. Her iki taraf birer kopya alır. Formun arka kısmı ise evde doldurularak sigortaya gönderilir.",
+                "metin": "Arabada Avrupa kaza tespit tutanağı bulundurmak zorunlu değildir. Ancak kazaya karışıldığında taraflardan birinde bu formun bulunması faydalıdır. Böylece sigorta işlemleri daha kolay yapılır. Her kaza için orijinal ve kopyadan oluşan tek bir form yeterlidir. Ön taraf birlikte doldurulmalı, her iki sürücü de imzalamalıdır. Her iki taraf birer kopya alır. Formun arka kısmı ise evde doldurularak sigortaya gönderilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -521,7 +521,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "2toDrive programına tabiiyseniz sadece Hollanda’da gözetim altında araç kullanabilirsiniz. Bu durumda ehliyetiniz yurtdışında geçerli değildir.",
+                "metin": "2toDrive programına tabiyseniz sadece Hollanda’da gözetim altında araç kullanabilirsiniz. Bu durumda ehliyetiniz yurtdışında geçerli değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -605,7 +605,7 @@
             ],
             "dogruCevap": "Hiçbir şey. Yolcu hava yastığı devre dışı bırakılmıştır.",
             "feedback": {
-                "metin": "Bu ışık, yolcu hava yastığı devre dışı bırakıldığında yanar. Bu durum, öne arkaya dönük çocuk koltuğu yerleştirildiğinde zorunludur. Yani ışık yanarken araç kullanmak güvenlidir. Ancak koltuğu bir yetişkin kullanacaksa hava yastığını yeniden etkinleştirin.",
+                "metin": "Bu ışık, yolcu hava yastığı devre dışı bırakıldığında yanar. Bu durum, yolcu koltuğuna sürüş yönünün tersine (arkaya) dönük bir çocuk koltuğu yerleştirildiğinde zorunludur. Yani ışık yanarken araç kullanmak güvenlidir. Ancak koltuğu bir yetişkin kullanacaksa hava yastığını yeniden etkinleştirin.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -637,7 +637,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Üç noktalı emniyet kemeri, sadece lap belt (bel kemeri) olarak kullanılmaz. 1,35 metreden kısa çocuklar onaylı bir çocuk koltuğu veya yükseltici koltuk kullanmak zorundadır. 1,35 metreden uzun çocuklar ise yükseltici koltuk kullanıp kullanmamasına bakılmaksızın emniyet kemeri takmak zorundadır. Kemerin üst kısmı göğüs üzerinden ve omuz üzerinden geçmelidir.",
+                "metin": "Üç noktalı emniyet kemeri yalnızca bel kemeri olarak kullanılamaz. 1,35 metreden kısa çocuklar onaylı bir çocuk koltuğu veya yükseltici koltuk kullanmak zorundadır. 1,35 metreden uzun çocuklar ise yükseltici koltuk kullanıp kullanmamalarına bakılmaksızın emniyet kemeri takmak zorundadır. Kemerin üst kısmı göğüs ve omuz üzerinden geçmelidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -649,7 +649,7 @@
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test13/49.jpg",
             "cevaplar": [
                 "Sadece trafik sıkışıklığında.",
-                "Hayır. Sağdan sollama asla yasaldır.",
+                "Hayır. Sağdan sollama hiçbir zaman serbest değildir.",
                 "Evet. Bu şeritte sollama yapılabilir."
             ],
             "dogruCevap": "Evet. Bu şeritte sollama yapılabilir.",

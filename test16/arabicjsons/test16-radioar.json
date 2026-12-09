@@ -93,7 +93,7 @@
             ],
             "dogruCevap": "لأ.",
             "feedback": {
-                "metin": "إذا كنت تقود سيارةً تجرّ قافلة (Caravan)، فيجب استخدام مرايا الأجنحة للنظر إلى ما وراء القافلة. وإن كان ذلك غير ممكنٍ، فمرايا الأجنحة الإضافية العريضة (Caravan Mirrors) إلزامية. وبعض القوافل بعرض السيارة تقريباً، وفي هذه الحالة عادةً لا تكون مراياٍ إضافية ضرورية.",
+                "metin": "إذا كنت تقود سيارةً تجرّ عربةً متنقلة (Caravan)، فيجب استخدام المرايا الجانبية للنظر إلى ما وراء العربة المتنقلة. وإن كان ذلك غير ممكنٍ، فمرايا الأجنحة الإضافية العريضة (Caravan Mirrors) إلزامية. وبعض العربات المتنقلة بعرض السيارة تقريباً، وفي هذه الحالة عادةً لا تكون مرايا إضافية ضرورية.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -158,7 +158,7 @@
             ],
             "dogruCevap": "لأ.",
             "feedback": {
-                "metin": "يجب في الأصل التجاوز من الجانب الأيسر. وثمة استثناءاتٌ يجوز فيها بل ويتعين أحياناً التجاوز من اليمين، كأن يُشغّل السائق أمامك إشارة الانعطاف يساراً ويكون في وضعٍ مسبق لذلك. ويجوز أيضاً التجاوز من اليمين عند تجاوز الترامواي، وعلى يمين الخط المتقطع، وفي حالات التقاطعات المزدحمة، وعند الدوّار (Rotonde) وقُبيله. ولا يتحقق أيٌّ من هذه الاستثناءات هنا.",
+                "metin": "يجب في الأصل التجاوز من الجانب الأيسر. وثمة استثناءاتٌ يجوز فيها بل ويتعين أحياناً التجاوز من اليمين، كأن يُشغّل السائق أمامك إشارة الانعطاف يساراً ويكون في وضعٍ مسبق لذلك. ويجوز أيضاً التجاوز من اليمين عند تجاوز الترامواي، وعلى يمين الخط المتقطع، وفي حالات الازدحام المروري، وعند الدوّار (Rotonde) وقُبيله. ولا يتحقق أيٌّ من هذه الاستثناءات هنا.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -240,7 +240,7 @@
             ],
             "dogruCevap": "1.6 ملم.",
             "feedback": {
-                "metin": "تسري على إطارات المقطورة أو القافلة القواعد ذاتها المطبّقة على إطارات السيارة. يجب أن يبلغ عمق المداس في الأخاديد الرئيسية للإطار 1.6 ملم على الأقل على امتداد محيطه بأكمله.",
+                "metin": "تسري على إطارات المقطورة أو العربة المتنقلة (Caravan) القواعد ذاتها المطبّقة على إطارات السيارة. يجب أن يبلغ عمق المداس في الأخاديد الرئيسية للإطار 1.6 ملم على الأقل على امتداد محيطه بأكمله.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -283,11 +283,11 @@
             "soru": "ما اسم النظام الذي يوقف محرك الاحتراق الداخلي تلقائياً أثناء التوقف لتوفير الوقود؟",
             "resim": "",
             "cevaplar": [
-                "Fuel assist system.",
-                "Start-stop system.",
-                "Adaptive cruise control."
+                "نظام مساعدة الوقود.",
+                "نظام الإيقاف والتشغيل التلقائي (Start-stop).",
+                "نظام التحكم التكيفي في السرعة."
             ],
-            "dogruCevap": "Start-stop system.",
+            "dogruCevap": "نظام الإيقاف والتشغيل التلقائي (Start-stop).",
             "feedback": {
                 "metin": "في نظام الإيقاف والتشغيل التلقائي (Start-Stop)، يتوقف محرك الاحتراق عن العمل عند التوقف. وعادةً يجب وضع ناقل الحركة في وضع المحايد وتحرير دواسة الكلتش. وبمجرد الضغط على دواسة الكلتش مجدداً، يعود المحرك للعمل. وبهذه الطريقة يُوفَّر الوقود. كما يُوفّر نظام التحكم التكيفي في السرعة (Adaptive Cruise Control) في الطاقة عبر الحفاظ على ثبات السرعة وكفاية مسافة الأمان. أما نظام مساعدة الوقود فلا وجود له.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -322,7 +322,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "تشير لافتة E-6 إلى أن هذا موقفٌ خاص بذوي الإعاقة. لا يجوز الوقوف هنا ما لم تكن تحمل بطاقة وقوفٍ خاصة بالإعاقة. غير أن إنزال الركاب وإصطحابهم لا يُصنَّف وقوفاً وهو مسموحٌ به شريطة المغادرة الفورية بعد ذلك.",
+                "metin": "تشير لافتة E-6 إلى أن هذا موقفٌ خاص بذوي الإعاقة. لا يجوز الوقوف هنا ما لم تكن تحمل بطاقة وقوفٍ خاصة بالإعاقة. غير أن إنزال الركاب واصطحابهم لا يُصنَّف وقوفاً وهو مسموحٌ به شريطة المغادرة الفورية بعد ذلك.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -355,7 +355,7 @@
             ],
             "dogruCevap": "لأ. لأن الأسهم عاليمين بمخرج الطريق.",
             "feedback": {
-                "metin": "يجوز تخطي الخط المتقطع. وعليه يجوز الدخول إلى مسار السير الرئيسي والخروج منه من وإلى مسار الخروج. غير أن ثمة استثناءً واحداً؛ فإذا وُجدت أسهمٌ على مسار الخروج بجانب المسار الرئيسي، فلا يجوز مغادرة المسار. وهذا لمنع المركبات من تفادي التقاطعات المزدحمة عبر مسار الخروج.",
+                "metin": "يجوز تخطي الخط المتقطع. وعليه يجوز الدخول إلى مسار السير الرئيسي والخروج منه من وإلى مسار الخروج. غير أن ثمة استثناءً واحداً؛ فإذا وُجدت أسهمٌ على مسار الخروج بجانب المسار الرئيسي، فلا يجوز مغادرة المسار. وهذا لمنع المركبات من تفادي الازدحام المروري عبر مسار الخروج.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -568,7 +568,7 @@
             ],
             "dogruCevap": "لأ.",
             "feedback": {
-                "metin": "لا يجوز الوقوف أو الانتظار بجانب الخط الأصفر المتصل، ولا يجوز هنا تحميل البضائع أو تفريغها أو إنزال الركاب أو إصطحابهم. هذا الأخير مسموحٌ به فقط بجانب الخط الأصفر المتقطع.",
+                "metin": "لا يجوز الوقوف أو الانتظار بجانب الخط الأصفر المتصل، ولا يجوز هنا تحميل البضائع أو تفريغها أو إنزال الركاب أو اصطحابهم. هذا الأخير مسموحٌ به فقط بجانب الخط الأصفر المتقطع.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -585,7 +585,7 @@
             ],
             "dogruCevap": "إذا في مجال انتقل عاليسار.",
             "feedback": {
-                "metin": "إذا كان المسار الأيمن ومسار التسارع مزدحمَين، فأفضل ما يمكنك فعله لتوفير مساحةٍ هو الانتقال إلى المسار الأيسر. غير أنك لا تفعل ذلك إلا إذا لم تُعيق السائقين على المسار الأيسر. وإذا كان المسار الأيسر مزدحماً أيضاً، فيمكنك توفير مساحةٍ بالإفراج عن دواسة الوقود أو التسارع. ولا تفرمل دون مسوّغٍ مطلقاً.",
+                "metin": "إذا كان المسار الأيمن ومسار التسارع مزدحمَين، فأفضل ما يمكنك فعله لتوفير مساحةٍ هو الانتقال إلى المسار الأيسر. غير أنك لا تفعل ذلك إلا إذا لم تُعِق السائقين على المسار الأيسر. وإذا كان المسار الأيسر مزدحماً أيضاً، فيمكنك توفير مساحةٍ بالإفراج عن دواسة الوقود أو التسارع. ولا تفرمل دون مسوّغٍ مطلقاً.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

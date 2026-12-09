@@ -19,7 +19,7 @@
         },
         {
             "numara": 3,
-            "soru": "هل أنت في موضع الفرز المسبق الصحيح للانعطاف يساراً؟",
+            "soru": "هل أنت في موضع الاصطفاف المسبق الصحيح للانعطاف يساراً؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/3.jpg",
             "cevaplar": [
                 "إي.",
@@ -76,7 +76,7 @@
             ],
             "dogruCevap": "إي. هالشي إجباري.",
             "feedback": {
-                "metin": "إذا كانت المركبة شاملةً المرايا أضيق من القافلة التي تقطرها، فلن تتمكن أبداً من الرؤية الكافية حول القافلة بهذه المرايا. وفي هذه الحالة، يُلزَم باستخدام مرايا إضافية.",
+                "metin": "إذا كانت المركبة شاملةً المرايا أضيق من المقطورة السكنية (الكرافان) التي تقطرها، فلن تتمكن أبداً من الرؤية الكافية حولها بهذه المرايا. وفي هذه الحالة، يُلزَم باستخدام مرايا إضافية.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -125,7 +125,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "المشاة يواصل السير على الطريق ذاته الذي تريد الانعطاف عنه. حركة المرور المستمرة لها الأولوية على المنعطفين، وبالتالي يجب إعطاء الأولوية للمشاة.",
+                "metin": "الماشي يواصل السير على الطريق ذاته الذي تريد الانعطاف عنه. حركة المرور المستمرة لها الأولوية على المنعطفين، وبالتالي يجب إعطاء الأولوية للمشاة.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -237,11 +237,11 @@
             "soru": "أي وثائق يجب أن تكون قادراً على إبرازها عند نقطة تفتيش مروري؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test43/22.jpg",
             "cevaplar": [
-                "رخصة سواقة سارية وموافقة تسجيل السيارة.",
+                "رخصة سواقة سارية ووثيقة تسجيل السيارة السارية.",
                 "بس ورقة تسجيل السيارة.",
                 "بس رخصة السواقة."
             ],
-            "dogruCevap": "رخصة سواقة سارية وموافقة تسجيل السيارة.",
+            "dogruCevap": "رخصة سواقة سارية ووثيقة تسجيل السيارة السارية.",
             "feedback": {
                 "metin": "يجب على سائق السيارة حمل رخصة قيادة سارية وبطاقة تسجيل السيارة في جميع الأوقات، ويجب أن يكون بإمكانه تقديمهما عند أي نقطة تفتيش مروري.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
@@ -341,7 +341,7 @@
             ],
             "dogruCevap": "80 كم/ساعة.",
             "feedback": {
-                "metin": "الحد الأقصى لسرعة سائق الشاحنة هو 80 كم/ساعة خارج المناطق المبنية ما لم تشر اللافتات إلى حد أدنى. ينطبق ذلك أيضاً على الأوتوفيه (autoweg) والطرق السريعة (motorway).",
+                "metin": "الحد الأقصى لسرعة سائق الشاحنة هو 80 كم/ساعة خارج المناطق المبنية ما لم تشر اللافتات إلى سرعة أقل. ينطبق ذلك أيضاً على الأوتوفيه (autoweg) والطرق السريعة (motorway).",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -423,7 +423,7 @@
             ],
             "dogruCevap": "بتزيد.",
             "feedback": {
-                "metin": "عند قيادة سيارة تقطر قافلة، يتعين عليك إيقاف وزن أكبر عند التوقف. الوزن الأكبر يعني مسافة كبح أطول وبالتالي مسافة توقف أكبر. وعلى الرغم من أن القوافل الكبيرة غالباً ما تكون مزودة بفرامل، إلا أن هذه الفرامل لا تُفعَّل إلا حين تكبح السيارة القافلة. عند الكبح مع قافلة، تزداد دائماً القوة الأمامية على السيارة، مما يُطيل مسافة التوقف.",
+                "metin": "عند قيادة سيارة تقطر عربة متنقلة (كرافان)، يتعين عليك إيقاف وزن أكبر عند التوقف. الوزن الأكبر يعني مسافة كبح أطول وبالتالي مسافة توقف أكبر. وعلى الرغم من أن العربات المتنقلة الكبيرة غالباً ما تكون مزودة بفرامل، إلا أن هذه الفرامل لا تُفعَّل إلا حين تكبح السيارة. عند الكبح مع عربة متنقلة، تزداد دائماً القوة الأمامية على السيارة، مما يُطيل مسافة التوقف.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -447,7 +447,7 @@
         },
         {
             "numara": 39,
-            "soru": "من مستخدمي الطريق المُلزَمون بالإشارة قبل الانعطاف؟",
+            "soru": "من هم مستخدمو الطريق المُلزَمون بالإشارة قبل الانعطاف؟",
             "resim": "",
             "cevaplar": [
                 "بس سائقي المركبات.",

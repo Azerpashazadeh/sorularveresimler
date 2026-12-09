@@ -26,7 +26,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "تشير هذه اللافتة إلى أن الطريق على اليمين ينتهي بمسدود. يُسمح لك بالدخول إلى هذا الطريق.",
+                "metin": "تشير هذه اللافتة إلى أن الطريق على اليمين ينتهي بطريق مسدود. يُسمح لك بالدخول إلى هذا الطريق.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -135,7 +135,7 @@
             "soru": "ما الذي يجب مراعاته هنا؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test27/9.jpg",
             "cevaplar": [
-                "إنو الراكب عالدراجة ممكن يفرمل فجأة.",
+                "إنو الدراج ممكن يفرمل لأنه مو متوقع تعطيه الأولوية.",
                 "إنو ما بتشوفه لأنه بمنطقة العمى عندك.",
                 "إنو الراكب فجأة يلف يمين."
             ],
@@ -388,7 +388,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "في معظم الحالات، يجب التجاوز من اليسار. غير أن ثمة استثناءات تُجيز التجاوز من اليمين، كالسير على الجانب الأيمن من خط الكتلة.",
+                "metin": "في معظم الحالات، يجب التجاوز من اليسار. غير أن ثمة استثناءات تُجيز التجاوز من اليمين، كالسير على الجانب الأيمن من علامات التقسيم المتقطعة العريضة.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -421,7 +421,7 @@
             ],
             "dogruCevap": "إي.",
             "feedback": {
-                "metin": "يُسمح للدراجين النارين بالسير بين السيارات في حالات الازدحام البطيء أو المتوقف إذا لم يتجاوز الفارق في السرعة 10 كم/ساعة وتم ذلك بحذر. ولا يُسمح بذلك إلا بين المسارين الأيسرَين فقط.",
+                "metin": "يُسمح للدراجين الناريين بالسير بين السيارات في حالات الازدحام البطيء أو المتوقف إذا لم يتجاوز الفارق في السرعة 10 كم/ساعة وتم ذلك بحذر. ولا يُسمح بذلك إلا بين المسارين الأيسرَين فقط.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -438,7 +438,7 @@
             ],
             "dogruCevap": "وقف فوراً بمكان آمن.",
             "feedback": {
-                "metin": "يحذّر هذا المصباح من انخفاض مستوى سائل الفرامل، أو تآكل تقاطيع الفرامل، أو خلل في نظام ABS، أو تفعيل فرامل الانتظار. توقف فوراً في مكان آمن. تحقق أولاً من فرامل الانتظار ومستوى سائل الفرامل. وإن لم يُحل ذلك المشكلة، اتصل بخدمة المساعدة على الطريق.",
+                "metin": "يحذّر هذا المصباح من انخفاض مستوى سائل الفرامل، أو تآكل بطانات الفرامل، أو خلل في نظام ABS، أو تفعيل فرامل الانتظار. توقف فوراً في مكان آمن. تحقق أولاً من فرامل الانتظار ومستوى سائل الفرامل. وإن لم يُحل ذلك المشكلة، اتصل بخدمة المساعدة على الطريق.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -446,7 +446,7 @@
         },
         {
             "numara": 31,
-            "soru": "زجاجك الخلفي الأمامي معطل. هل يُسمح لك بالقيادة؟",
+            "soru": "ماسحة الزجاج الخلفي معطلة. هل يُسمح لك بالقيادة؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test27/31.jpg",
             "cevaplar": [
                 "لأ.",
@@ -528,7 +528,7 @@
         },
         {
             "numara": 36,
-            "soru": "انزلق عجلتك الأمامية اليمنى فجأة إلى الحافة الترابية. ما أول شيء يجب فعله؟",
+            "soru": "انزلقت عجلتك الأمامية اليمنى فجأة إلى الحافة الترابية. ما أول شيء يجب فعله؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test27/36.jpg",
             "cevaplar": [
                 "فرمل فوراً.",
@@ -602,7 +602,7 @@
             ],
             "dogruCevap": "وقف وأعطي أولوية للمشاة.",
             "feedback": {
-                "metin": "أنت تنعطف. يبدو أن المشاة يرغب في مواصلة السير على الطريق ذاته. حركة المرور المستمرة لها الأولوية على المنعطفين، وبالتالي يجب عليك التوقف وإعطاء الأولوية للمشاة.",
+                "metin": "أنت تنعطف. يبدو أن أحد المشاة يرغب في مواصلة السير على الطريق ذاته. حركة المرور المستمرة لها الأولوية على المنعطفين، وبالتالي يجب عليك التوقف وإعطاء الأولوية للمشاة.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -635,7 +635,7 @@
             ],
             "dogruCevap": "إنك ما تشوف مشاة عم يقطعو.",
             "feedback": {
-                "metin": "الحافلة تحجب رؤيتك للجانب الأيسر من ممر المشاة. لا تستطيع رؤية ما إذا كان مشاة يعبر بالفعل أو على وشك العبور، مما يعني أنك قد لا تتمكن من الكبح في الوقت المناسب إذا صادفت مشاةً. الحافلة تنعطف يساراً ومن غير المرجح أن تغير مسارها في هذه المرحلة. أما إذا تجاوزك دراج من اليمين، فلن يُشكّل ذلك خطراً وشيكاً بفضل مسار الدراجات المتاح، وسيكون الدراج بأمان طالما لم تدخل مسار الدراجات.",
+                "metin": "الحافلة تحجب رؤيتك للجانب الأيسر من ممر المشاة. لا تستطيع رؤية ما إذا كان أحد المشاة يعبر بالفعل أو على وشك العبور، مما يعني أنك قد لا تتمكن من الكبح في الوقت المناسب إذا صادفت أحد المشاة. الحافلة تنعطف يساراً ومن غير المرجح أن تغير مسارها في هذه المرحلة. أما إذا تجاوزك دراج من اليمين، فلن يُشكّل ذلك خطراً وشيكاً بفضل مسار الدراجات المتاح، وسيكون الدراج بأمان طالما لم تدخل مسار الدراجات.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -669,7 +669,7 @@
             ],
             "dogruCevap": "25 كم/س.",
             "feedback": {
-                "metin": "الحد الأقصى لسرعة البناء للسنورفيتس (snorfiets) هو 25 كم/ساعة، مما يعني أنه يجب ألا يتجاوز هذه السرعة في أي حال من الأحوال.",
+                "metin": "السرعة التصميمية القصوى للسنورفيتس (snorfiets) هي 25 كم/ساعة، مما يعني أنه يجب ألا يتجاوز هذه السرعة في أي حال من الأحوال.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -696,7 +696,7 @@
             "soru": "ماذا يجب أن تفعل إذا تعرضت لاصطدام على الطريق السريع دون وقوع إصابات وكلتا المركبتين لا تزالان صالحتين للسير؟",
             "resim": "",
             "cevaplar": [
-                "وقف عالطريق الطوارئ مع الباقي واملوا الأوراق.",
+                "وقف ع مسرب الطوارئ مع الباقي واملوا الأوراق.",
                 "استنوا الشرطة ليكتبوا تقرير.",
                 "روحوا عأول مخرج مع الباقي واملوا الأوراق."
             ],

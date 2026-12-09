@@ -2,7 +2,7 @@
     "sorular": [
         {
             "numara": 1,
-            "soru": "Burada bir otobüs şoförü araç sürebilir mi?",
+            "soru": "Burada bir tur otobüsü şoförü araç sürebilir mi?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test7/1.jpg",
             "cevaplar": [
                 "Evet.",
@@ -10,7 +10,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Bu şeridi yalnızca otobüs şoförleri kullanabilir. Bir otobüs, aynı zamanda bir otobüs türüdür, bu nedenle izin verilir.",
+                "metin": "Bu şeridi yalnızca otobüs şoförleri kullanabilir. Tur otobüsü de bir otobüs türüdür, bu nedenle izin verilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -59,7 +59,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Dur tabelası, denetleyiciye sağdan yaklaşan trafik için geçerlidir. Siz soldan yaklaştığınız için ilerlemeye devam edebilirsiniz.",
+                "metin": "Dur işareti, trafik görevlisine sağdan yaklaşan trafik için geçerlidir. Siz soldan yaklaştığınız için ilerlemeye devam edebilirsiniz.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -93,7 +93,7 @@
             ],
             "dogruCevap": "A ve B durumlarında.",
             "feedback": {
-                "metin": "Dur tabelası, yolcu aracının kavşaktaki tüm sürücülere öncelik vermesi gerektiğini belirtir. Bu, aynı yolda yürüyen yayalar için geçerli değildir. \"Aynı yoldaki geçiş üstünlüğüne sahip trafik, dönüş yapan trafikten önce geçer\" kuralı hala geçerlidir. Yaya düz yürüdüğü ve araç dönüş yaptığı için, her iki durumda da yaya önce geçebilir.",
+                "metin": "Dur tabelası, binek aracın kesişen yoldaki tüm sürücülere öncelik vermesi gerektiğini belirtir. Bu durum, aynı yolda yürüyen yayalar için geçerli değildir. \"Aynı yolda düz devam eden trafik, dönüş yapan trafikten önce geçer\" kuralı hâlâ geçerlidir. Yaya düz yürüdüğü ve araç dönüş yaptığı için, her iki durumda da yaya önce geçebilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -109,7 +109,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Acil bir durum olmadıkça bankette durmanıza izin verilmez. Otostop yapan birini almak acil bir durum değildir.",
+                "metin": "Acil bir durum olmadıkça emniyet şeridinde durmanıza izin verilmez. Otostop yapan birini almak acil bir durum değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -142,7 +142,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Kesintisiz yol çizgisini geçmek serbesttir, bu nedenle tabelalar tarafından yasaklanmadıkça yol kenarına park edebilirsiniz. Otoyol veya bölünmüş karayolu sığınma şeridine park etmek yasaktır; bu alanlar yalnızca acil durumlar için kullanılabilir. Ancak burası bir otoyol veya bölünmüş karayolu değildir. Bilgi tabelasının varlığı burada park etmenin serbest olduğuna dair önemli bir göstergedir. Beklemek, haritaya bakmak ve telefon kullanmak park etme sayılır.",
+                "metin": "Kesintisiz kenar çizgisini geçmek serbesttir, bu nedenle tabelalar tarafından yasaklanmadıkça yol kenarına park edebilirsiniz. Otoyol emniyet şeridine veya ekspres yol (autoweg) sığınma cebine park etmek yasaktır; bu alanlar yalnızca acil durumlar için kullanılabilir. Ancak burası bir otoyol veya ekspres yol değildir. Bilgi tabelasının varlığı burada park etmenin serbest olduğuna dair önemli bir göstergedir. Beklemek, haritaya bakmak ve telefon kullanmak park etme sayılır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -155,7 +155,7 @@
             "cevaplar": [
                 "Yalnızca motorlu bisiklet sürücüleri için.",
                 "Motorlu bisiklet ve hızlı elektrikli bisiklet (speed pedelec) sürücüleri için.",
-                "Motorlu bisiklet, hızlı elektrikli bisiklet ve düşük hızlı elektrikli bisiklet (snorfiets) sürücüleri için."
+                "Motorlu bisiklet, hızlı elektrikli bisiklet (speed pedelec) ve düşük hızlı motorlu bisiklet (snorfiets) sürücüleri için."
             ],
             "dogruCevap": "Motorlu bisiklet ve hızlı elektrikli bisiklet (speed pedelec) sürücüleri için.",
             "feedback": {
@@ -291,7 +291,7 @@
             ],
             "dogruCevap": "80 km/s.",
             "feedback": {
-                "metin": "Ortasında yeşil şerit bulunmayan çift yol çizgili yollar, 80 km/s tasarlanmıştır. Bu merkez çizgileri kesikli veya düz olabilir. Merkez çizgi tek de olabilir. Genellikle kenar çizgileri kesiklidir.",
+                "metin": "Ortasında yeşil şerit bulunmayan çift orta çizgili yollar, 80 km/s hız sınırı için tasarlanmıştır. Bu orta çizgiler kesikli veya düz olabilir. Orta çizgi tek de olabilir. Genellikle kenar çizgileri kesiklidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -299,7 +299,7 @@
         },
         {
             "numara": 25,
-            "soru": "Araç arızası yaşadığınızda burada durmak en güvenli yer midir?",
+            "soru": "Araç arızası yaşadığınızda durmak için en güvenli yer burası mıdır?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test7/25.jpg",
             "cevaplar": [
                 "Evet.",
@@ -356,7 +356,7 @@
             ],
             "dogruCevap": "B bölgesi.",
             "feedback": {
-                "metin": "Bir şerit, katı ya da kesikli çizgilerle işaretlenmiş taşıt yolunun bir bölümüdür. Bir şerit, bir otomobilin sığabileceği genişlikte olmalıdır. Bu da bisiklet yollarının ayrı bir şerit sayılmadığı anlamına gelir.",
+                "metin": "Bir şerit, taşıt yolunun düz ya da kesikli çizgilerle sınırlandırılmış bir bölümüdür. Bir şerit, bir otomobilin sığabileceği genişlikte olmalıdır. Bu da bisiklet şeritlerinin ayrı bir şerit sayılmadığı anlamına gelir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -481,7 +481,7 @@
             "soru": "Ön cama takılan ayrı bir navigasyon sisteminin riskleri nelerdir?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test7/38.jpg",
             "cevaplar": [
-                "Sistemi takarken ön camı zarar verebilirsiniz.",
+                "Sistemi takarken ön cama zarar verebilirsiniz.",
                 "Ek bir kör nokta oluşturabilirsiniz.",
                 "Dahili bir sisteme kıyasla daha fazla dikkat dağınıklığı yaşayabilirsiniz."
             ],
@@ -512,12 +512,12 @@
         },
         {
             "numara": 40,
-            "soru": "Römorka el yazısıyla yazılmış bir plaka ile araç kullanabilir misiniz?",
+            "soru": "Römorkta el yazısıyla yazılmış bir plaka ile araç kullanabilir misiniz?",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test7/40.jpg",
             "cevaplar": [
                 "Hayır. Bu yasaktır.",
                 "Evet. Plaka net okunuyorsa.",
-                "Sadece azami yüklü ağırlığı 750 kg olan römorklarla."
+                "Sadece azami yüklü ağırlığı 750 kg'a kadar olan römorklarla."
             ],
             "dogruCevap": "Hayır. Bu yasaktır.",
             "feedback": {
@@ -620,7 +620,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Katı çizgi olmasına rağmen, bu kamyonu sollayabilirsiniz. Yoğun saatler şeridi (rush hour lane) açık olduğunda, bu şeridi ana yola ayıran katı çizgi dikkate alınmaz. Bu nedenle çizgiyi geçmenize izin verilir.",
+                "metin": "Düz çizgi olmasına rağmen, bu kamyonu sollayabilirsiniz. Yoğun saatler şeridi (rush hour lane) açık olduğunda, bu şeridi ana yoldan ayıran düz çizgi dikkate alınmaz. Bu nedenle çizgiyi geçmenize izin verilir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

@@ -60,7 +60,7 @@
             ],
             "dogruCevap": "Beyaz otomobilin kırmızı otomobili görmemesi.",
             "feedback": {
-                "metin": "Sıralanmış kamyon, beyaz otomobilin görüşünü engellediğinden, kırmızı otomobili göremez. Beyaz otomobil kırmızıya yol vermelidir. Sürücü, kırmızı aracı göremediği için yolu boş zannedip devam edebilir, bu da çarpışma riskini artırır.",
+                "metin": "Dönüş için konumlanmış kamyon beyaz otomobilin görüşünü engellediğinden, beyaz otomobil kırmızı otomobili göremez. Beyaz otomobil kırmızıya yol vermelidir. Sürücü, kırmızı aracı göremediği için yolu boş zannedip devam edebilir, bu da çarpışma riskini artırır.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -158,7 +158,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Sollama normalde sol taraftan yapılmalıdır. Sadece birkaç istisnai durumda sağdan sollama yapılabilir ya da yapılması gerekir; örneğin öndeki araç sola dönmek istediğini sinyalle bildirip buna göre pozisyon aldıysa, bir tramvayı sağdan solluyorsanız, trafik sıkışıklığında ve kavşaklarda (örneğin dönel kavşaklarda) gibi durumlarda. Bu istisnalardan hiçbiri burada geçerli değildir.",
+                "metin": "Sollama normalde sol taraftan yapılmalıdır. Sadece birkaç istisnai durumda sağdan sollama yapılabilir ya da yapılması gerekir; örneğin öndeki araç sola dönmek istediğini sinyalle bildirip buna göre pozisyon aldıysa, bir tramvayı sollarken, blok çizgilerin sağında, trafik sıkışıklığında ve dönel kavşakların hemen öncesinde veya içinde. Bu istisnalardan hiçbiri burada geçerli değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -206,7 +206,7 @@
             ],
             "dogruCevap": "Hayır.",
             "feedback": {
-                "metin": "Yeşil üzerine beyaz çizgili tabela bir şerit ayrımını gösterir. Bu tabela, iki eşdeğer yolun (örneğin iki otoyol veya otoweg) çatallanmasını belirtir. Otoyolda kalırsınız, çıkış yapmazsınız. Otoyol çıkışlarında ‘uit’ yazılı bir tabela bulunur.",
+                "metin": "Yeşil üzerine beyaz çizgili tabela bir şerit ayrımını gösterir. Bu tabela, iki eşdeğer yolun (örneğin iki otoyol veya ekspres yol/autoweg) çatallanmasını belirtir. Otoyolda kalırsınız, çıkış yapmazsınız. Otoyol çıkışlarında ‘uit’ yazılı bir tabela bulunur.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -272,7 +272,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Dar yapılı ve sınırlı hıza sahip motorlu taşıtlar – örneğin küçük yol süpürücüleri ve motorlu çim biçme makineleri – tescil numarasına sahip olmak zorunda değildir. Bu araçların genişliği maksimum 1,30 metredir. Ayrıca engelli araçları ve segway gibi özel tip motosikletler de tescil numarası taşımak zorunda değildir.",
+                "metin": "Dar yapılı ve sınırlı hıza sahip motorlu taşıtlar – örneğin küçük yol süpürücüleri ve motorlu çim biçme makineleri – tescil numarasına sahip olmak zorunda değildir. Bu araçların genişliği maksimum 1,30 metredir. Ayrıca engelli araçları ve segway gibi özel mopedler de kendi tescil numarasına sahip olmak zorunda değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -289,7 +289,7 @@
             ],
             "dogruCevap": "Start-stop sistemi.",
             "feedback": {
-                "metin": "Start-stop sisteminde, içten yanmalı motor duraklama esnasında otomatik olarak kapanır. Genellikle, aracı boşa alıp debriyajı bıraktığınızda sistem devreye girer. Debriyaja tekrar bastığınızda motor yeniden çalışır. Bu sayede yakıt tasarrufu sağlanır. Adaptif hız sabitleyici de enerji tasarrufu sağlar, ancak bunu sabit hızda gitmeyi ve takip mesafesini koruyarak yapar. Yakıt destek sistemi diye bir sistem mevcut değildir.",
+                "metin": "Start-stop sisteminde, içten yanmalı motor duraklama esnasında otomatik olarak kapanır. Genellikle, aracı boşa alıp debriyajı bıraktığınızda sistem devreye girer. Debriyaja tekrar bastığınızda motor yeniden çalışır. Bu sayede yakıt tasarrufu sağlanır. Adaptif hız sabitleyici de enerji tasarrufu sağlar, ancak bunu hızı mümkün olduğunca sabit ve takip mesafesini yeterince geniş tutarak yapar. Yakıt destek sistemi diye bir sistem mevcut değildir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -306,7 +306,7 @@
             ],
             "dogruCevap": "Hayır. Kısa farlar.",
             "feedback": {
-                "metin": "Tünellerde park lambaları yetersizdir. Kısa farlar sayesinde hem kendinizi daha iyi görürsünüz hem de diğer sürücülere karşı daha görünür olursunuz. Tünele girmeden önce kısa farlarınızı zamanında açmanız gerekir.",
+                "metin": "Tünellerde park lambaları yetersizdir. Kısa farlar sayesinde hem siz yolu daha iyi görürsünüz hem de diğer sürücülere karşı daha görünür olursunuz. Tünele girmeden önce kısa farlarınızı zamanında açmanız gerekir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -322,7 +322,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "E-6 levhası, buranın engelli kişiler için ayrılmış bir park alanı olduğunu gösterir. Engelli park kartınız yoksa burada park etmeniz yasaktır. Ancak bir yolcuyu almak veya bırakmak park etme sayılmaz ve bu nedenle, araçtan hemen ayrılmanız koşuluyla bu durum izinlidir.",
+                "metin": "E-6 levhası, buranın engelli kişiler için ayrılmış bir park alanı olduğunu gösterir. Engelli park kartınız yoksa burada park etmeniz yasaktır. Ancak bir yolcuyu almak veya bırakmak park etme sayılmaz ve bu nedenle, hemen ardından oradan ayrılmanız koşuluyla bu durum izinlidir.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -371,7 +371,7 @@
             ],
             "dogruCevap": "Evet.",
             "feedback": {
-                "metin": "Bisikletliye yol vermeniz gerekir. Siz ve bisikletli aynı yoldasınız. Aynı yol üzerindeki geçiş hakkı olan trafik, dönüş yapan trafikten önce geçer. Bu yüzden bisikletli önce geçer.",
+                "metin": "Bisikletliye yol vermeniz gerekir. Siz ve bisikletli aynı yoldasınız. Aynı yol üzerinde düz giden trafik, dönüş yapan trafikten önce geçer. Bu yüzden bisikletli önce geçer.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"

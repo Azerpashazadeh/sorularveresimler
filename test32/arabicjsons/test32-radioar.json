@@ -22,9 +22,9 @@
             "soru": "في أي فئة مرورية يندرج هذا المستخدم للطريق؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/2.jpg",
             "cevaplar": [
-                "لمسكين الخيل أو المواشي.",
+                "لممسكي الخيل أو المواشي.",
                 "للمشاة.",
-                "للسوايق."
+                "للسائقين."
             ],
             "dogruCevap": "للمشاة.",
             "feedback": {
@@ -128,7 +128,7 @@
             ],
             "dogruCevap": "أي. لأنو المشاة بنفس الطريق وماشيين دغري.",
             "feedback": {
-                "metin": "المشاة يسير في الاتجاه المعاكس لك، وأنت تريد الانعطاف بينما يريد المشاة مواصلة السير مستقيماً. وعند الانعطاف يجب إعطاء الأولوية لجميع المرور المستمر بمن فيهم المشاة.",
+                "metin": "يسير عابر الطريق (المشاة) في الاتجاه المعاكس لك، وأنت تريد الانعطاف بينما يريد مواصلة السير مستقيماً. وعند الانعطاف يجب إعطاء الأولوية لجميع المرور المستمر بمن فيهم المشاة.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -220,7 +220,7 @@
         },
         {
             "numara": 18,
-            "soru": "هل سلك كسر الاقتران متصل بالسيارة بشكل صحيح؟",
+            "soru": "هل كابل الانفصال الطارئ متصل بالسيارة بشكل صحيح؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/18.jpg",
             "cevaplar": [
                 "أي.",
@@ -228,7 +228,7 @@
             ],
             "dogruCevap": "أي.",
             "feedback": {
-                "metin": "يجب ألا تتدلى كابل الانفصال الطارئ بشكل حر فوق قضيب الاقتران بل يجب ربطه بالحلقة أو الخطاف المخصص له، وهو ما هو الحال في هذا المثال، فالكابل مثبّت بشكل صحيح.",
+                "metin": "يجب ألا يتدلى كابل الانفصال الطارئ بشكل حر فوق قضيب الاقتران بل يجب ربطه بالحلقة أو الخطاف المخصص له، وهو الحال في هذا المثال، فالكابل مثبّت بشكل صحيح.",
                 "dogruCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/dogrucevap.png",
                 "yanlisCevapResim": "https://azerpashazadeh.github.io/sorularveresimler/yanlishcevap.png",
                 "cevaplanmamisResim": "https://azerpashazadeh.github.io/sorularveresimler/cevaplanmamish.png"
@@ -401,7 +401,7 @@
         },
         {
             "numara": 34,
-            "soru": "هل يُسمح لك بالقيادة إذا كان فرامل الوقوف لا تعمل بشكل صحيح؟",
+            "soru": "هل يُسمح لك بالقيادة إذا كانت فرامل الوقوف لا تعمل بشكل صحيح؟",
             "resim": "https://azerpashazadeh.github.io/sorularveresimler/test32/34.jpg",
             "cevaplar": [
                 "أي. إذا باقي الفرامل شغالة.",
